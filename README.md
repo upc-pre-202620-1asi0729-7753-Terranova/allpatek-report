@@ -150,6 +150,7 @@
 | TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Conclusiones y recomendaciones en lenguaje de producto |
 | TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Retiro de TS05, US17 y SP01 del backlog; US09 como depósito de demostración |
 | TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de enlaces internos e índice; ajuste de la referencia de contraste WCAG AA; corrección de rótulos, imagen del frontend y descripciones de evidencias de Swagger del Sprint 4. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la hipótesis de alertas climáticas a partir del supuesto funcional existente y de la introducción de Student Outcome 3 indicada en el enunciado. |
 
 
 ## Project Report Collaboration Insights
@@ -371,6 +372,12 @@ Repositorios del proyecto:
   * [I. Usuarios de Prueba](#anexo-i-usuarios-de-prueba)
 
 # Student Outcome 3
+
+El curso contribuye al cumplimiento del Student Outcome ABET:
+ABET – EAC - Student Outcome 3
+
+Criterio: Capacidad de comunicarse efectivamente con un rango de audiencias.
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
 
 <div align="center">
   <table style="width:100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px;">
@@ -673,7 +680,7 @@ Los supuestos salen de los problemas y outcomes de 1.2.2.1, y de los dos segment
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-Cada hipótesis une un outcome con una solución: *creemos que lograremos [resultado] si [quién] puede [hacer X] mediante [la plataforma]*. Hay nueve, de catálogo a trazabilidad.
+Cada hipótesis une un outcome con una solución: *creemos que lograremos [resultado] si [quién] puede [hacer X] mediante [la plataforma]*. Hay diez, de catálogo a alertas climáticas.
 
 **Hipótesis 1: Catálogo de parcelas y temporadas**
 
@@ -710,6 +717,10 @@ Creemos que lograremos un ahorro de al menos el 25 % para los comerciantes urban
 **Hipótesis 9: Registro de trazabilidad del origen agrícola**
 
 Creemos que lograremos disponer de registros completos de trazabilidad en al menos el 80 % de las temporadas agrícolas finalizadas si los comerciantes urbanos pueden consultar información verificable sobre el origen y desarrollo de los productos contratados, mediante un registro digital que integre los datos de la parcela, el agricultor responsable, las evidencias de los hitos agrícolas y la fecha de cosecha.
+
+**Hipótesis 10: Alertas climáticas para la prevención de riesgos agrícolas**
+
+Creemos que lograremos una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas si los agricultores familiares pueden identificar condiciones climáticas adversas y tomar decisiones preventivas durante la temporada agrícola, mediante un sistema de alertas climáticas basado en información meteorológica de sus parcelas.
 
 #### 1.2.2.4. Lean UX Canvas
 
