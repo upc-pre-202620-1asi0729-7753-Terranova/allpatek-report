@@ -151,6 +151,7 @@
 | TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Retiro de TS05, US17 y SP01 del backlog; US09 como depósito de demostración |
 | TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de enlaces internos e índice; ajuste de la referencia de contraste WCAG AA; corrección de rótulos, imagen del frontend y descripciones de evidencias de Swagger del Sprint 4. |
 | TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la hipótesis de alertas climáticas a partir del supuesto funcional existente y de la introducción de Student Outcome 3 indicada en el enunciado. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Revisión del informe con la rúbrica de TB2: corrección de una nota obsoleta, cierre de formato HTML, incorporación de textos alternativos y unificación de la descripción de los cuatro hitos agrícolas. |
 
 
 ## Project Report Collaboration Insights
@@ -807,10 +808,10 @@ Llevar a cabo un análisis competitivo es clave para reconocer oportunidades y r
     <tr>
     <td rowspan="3" class="sub">PERFIL</td>
     <td rowspan="2" class="sub">Overview</td>
-    <td> Allpatek <img src="./assets/chapter-02/logo-startup-terranova.jpg" width="160"></td>
-    <td> Agromercado (MIDAGRI) <img src="./assets/chapter-02/agromercado.jpg" width="140"></td>
-    <td> VeryAgro <img src="./assets/chapter-02/veryagro.jpg" width="140"></td>
-    <td> Procesadora Perú <img src="./assets/chapter-02/procesadora-peru.jpg" width="140"></td>
+    <td> Allpatek <img src="./assets/chapter-02/logo-startup-terranova.jpg" alt="TerraNova" width="160"></td>
+    <td> Agromercado (MIDAGRI) <img src="./assets/chapter-02/agromercado.jpg" alt="Agromercado" width="140"></td>
+    <td> VeryAgro <img src="./assets/chapter-02/veryagro.jpg" alt="VeryAgro" width="140"></td>
+    <td> Procesadora Perú <img src="./assets/chapter-02/procesadora-peru.jpg" alt="Procesadora Perú" width="140"></td>
 </tr>
     <tr>
         <td>Modelo Agro-as-a-Service (AaaS): el comerciante alquila una parcela y contrata la labor del agricultor por una temporada, con formalización contractual y notificaciones automatizadas.</td>
@@ -1035,7 +1036,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Duración | 09:28 |
 | URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG">Video Evidencia</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-agricultor-2.png" alt="Captura de la entrevista a Gustavo Adolfo Suyo" width="300"></div> |
-| **Resumen de la entrevista** | Entrevista realizada a Gustavo Adolfo Suyo, agricultor de 48 años del distrito de Yauyos. Indicó que cultiva paltas en una parcela de aproximadamente 1000 m². El enlace del video se incorporará cuando esté disponible. |
+| **Resumen de la entrevista** | Entrevista realizada a Gustavo Adolfo Suyo, agricultor de 48 años del distrito de Yauyos. Indicó que cultiva paltas en una parcela de aproximadamente 1000 m². |
 
 
 
@@ -1056,7 +1057,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Inicio de la entrevista | 00:00 |
 | Duración | 7:27 |
 | URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F">Video evidencia</a> |
-| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-1.png" width="300"></div> |
+| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-1.png" alt="Captura de la entrevista a Irma Barreto Castro" width="300"></div> |
 | **Resumen de la entrevista** | Irma Barreto, dueña y administradora de un pequeño restaurante familiar, comentó que actualmente compra frutas y verduras principalmente a proveedores conocidos, mercados mayoristas y mediante pedidos por WhatsApp. Sus principales dificultades son la variación frecuente de precios, la incertidumbre sobre la calidad y frescura de los productos y la falta de información sobre su origen. Mostró interés en conocer directamente al agricultor, la ubicación de la parcela y el avance de los cultivos antes de realizar una compra. También consideró atractiva la posibilidad de pagar por adelantado una temporada a un precio fijo, siempre que exista un contrato claro y garantías de cumplimiento. Para Irma, las notificaciones sobre el progreso de los cultivos y la fecha estimada de cosecha serían útiles, prefiriendo WhatsApp como principal medio de comunicación. Además, señaló que confiaría más en la plataforma si los agricultores estuvieran verificados, existieran calificaciones de otros comerciantes y se ofrecieran mecanismos de respaldo ante incumplimientos. En general, la entrevista evidencia que el comerciante busca reducir la incertidumbre en precio, calidad, origen y cumplimiento, además de contar con un proceso de compra directo, rápido y transparente. |
 
 #### Entrevista 2: César Hugo Egocheaga
@@ -1093,7 +1094,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Inicio de la entrevista | 00:00 |
 | Duración | 9:40 |
 | URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ">Video evidencia</a> |
-| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-3.png" width="300"></div> |
+| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-3.png" alt="Captura de la entrevista a Carolin Solsol" width="300"></div> |
 | **Resumen de la entrevista** | La entrevista realizada a Carolin, dueña de un restaurante familiar en Lima, revela que realiza sus compras de insumos agrícolas principalmente por WhatsApp con proveedores de confianza, valorando más la calidad y la seguridad que el costo más bajo. Sus principales dolores de cabeza son la inestabilidad semanal de los precios, la incertidumbre sobre la frescura y peso de la mercadería, y los retrasos en las entregas. Ante una posible aplicación de compra directa al agricultor o modelos de precios fijos por temporada, se mostraría interesada siempre y cuando la plataforma garantice transparencia, verificación de identidad de los productores, soporte ante problemas y un canal de comunicación ágil como WhatsApp. |
 
 ### 2.2.3. Análisis de entrevistas
@@ -1180,7 +1181,7 @@ Los Empathy Maps se elaboraron en UXPressia a partir de las entrevistas a Gustav
 ### User Agricultor:
 
 <p align="center">
-  <img src="./assets/chapter-02/user-agricultor-empathy.png" width="600">
+  <img src="./assets/chapter-02/user-agricultor-empathy.png" alt="Empathy Map del agricultor Gustavo Adolfo Suyo" width="600">
 </p>
 
 Gustavo es un agricultor de 48 años de Yauyos que cultiva paltas en una parcela de aproximadamente 1000 m². Necesita cuidar su cultivo sin perderlo por un evento climático, encontrar comprador antes de que la cosecha pierda calidad y cerrar la temporada con un ingreso estable. Hoy se informa del clima por radio y por comentarios de otros agricultores, y vende a intermediarios que fijan el precio el día de la entrega. Sus esfuerzos principales son no poder anticipar heladas o sequías, depender de intermediarios sin poder de negociación y no tener garantía de que el pago se cumpla. Sus ganancias esperadas son recibir una alerta anticipada, tener un ingreso predecible y vender sin intermediarios. Siente incertidumbre por depender del clima y del comprador, y desconfía de formalizar acuerdos digitales que no maneja del todo.
@@ -1188,7 +1189,7 @@ Gustavo es un agricultor de 48 años de Yauyos que cultiva paltas en una parcela
 ### User Comprador Urbano:
 
 <p align="center">
-  <img src="./assets/chapter-02/user-comprador-empathy.png" width="600">
+  <img src="./assets/chapter-02/user-comprador-empathy.png" alt="Empathy Map de la compradora urbana Irma Barreto Castro" width="600">
 </p>
 
 Irma es una mujer de 40 años que administra un restaurante familiar en La Molina y compra entre 30 y 40 kg de frutas y verduras por semana. Necesita conseguir insumos frescos sin quedarse sin stock, mantener un costo predecible y confirmar que lo que recibe corresponde a lo acordado. Hoy contacta a varios proveedores por WhatsApp para comparar precio y disponibilidad, revisa el pedido a simple vista y anota en una hoja de cálculo cuánto gastó. Sus esfuerzos principales son la variación de precios entre semanas, no poder verificar el origen del producto y no tener respaldo formal más allá del chat. Sus ganancias esperadas son un costo fijo por temporada, verificar de forma remota el origen y el avance, y un acuerdo respaldado formalmente. Piensa si el proveedor realmente va a entregar lo que promete y siente desconfianza al no poder verificar el origen.
@@ -1246,7 +1247,7 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 | Direct Production Cost (Costo Directo de Producción) | Costo que paga el comprador al contratar la temporada, equivalente al costo de producción sin intermediarios. |
 | Escrow Custody (Custodia Escrow) | Bóveda financiera donde se retienen los fondos depositados por el comprador, liberándose de forma progresiva conforme se cumplen los hitos de la temporada. |
 | Field Evidence (Evidencia de Campo) | Registro fotográfico georreferenciado y fechado del estado del cultivo, utilizado para verificar el cumplimiento de un hito. |
-| Milestone (Hito) | Etapa predefinida del ciclo de la temporada (firma del contrato, siembra, desarrollo del cultivo, validación de cosecha, entrega final) que determina cuándo se libera una porción de los fondos en custodia Escrow. |
+| Milestone (Hito) | Una de las cuatro etapas del ciclo agrícola (preparación del suelo, siembra, desarrollo del cultivo y cosecha) que determina cuándo se libera una porción de los fondos en custodia Escrow. |
 | Plot (Parcela) | Unidad de tierra agrícola registrada en la plataforma, disponible para ser contratada por un comprador durante una temporada. |
 | Production Plan (Plan de Producción) | Modalidad de suscripción (Básico, Pro o Empresarial) que define cuántas parcelas puede gestionar un comprador y qué funcionalidades de seguimiento y alertas tiene disponibles. |
 | Progress Notification (Notificación de Avance) | Mensaje automatizado que informa al comprador sobre hitos de siembra, cuidado y fecha estimada de cosecha de su parcela contratada. |
@@ -1263,7 +1264,7 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 
 ## 3.1. User Stories
 
-Las historias salen de las personas, la task matrix y los journeys de 2.3. Van en formato Como / quiero / para, con Given–When–Then. EP06 es la landing; EP01–EP05, la app. TS01–TS04 son las URLs y verbos HTTP del API (**REST/HATEOAS**).
+Las historias salen de las personas, la task matrix y los journeys de 2.3. Van en formato Como / quiero / para, con Given–When–Then. EP06 es la landing; EP01–EP05, la app. TS01–TS04 describen las operaciones del API REST, con sus URLs, verbos HTTP y criterios de aceptación.
 
 ## Epics
 
@@ -2041,7 +2042,7 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 * **User Goal:** Publicar una nueva parcela en el catálogo para ponerla a disposición de comerciantes, garantizando la carga correcta de datos técnicos, coordenadas GPS y fotos del terreno.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow01.png" width="800" />
+  <img src="assets/chapter-04/UserFlow01.png" alt="Flujo de registro y publicación de una parcela agrícola" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -2065,7 +2066,7 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 * **User Goal:** Revisar y firmar digitalmente un contrato de arrendamiento agrícola para proceder al bloqueo e inicio de la custodia de fondos en la Bóveda de Pagos.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow02.png" width="800" />
+  <img src="assets/chapter-04/UserFlow02.png" alt="Flujo de formalización y firma del contrato de temporada" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -2088,7 +2089,7 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 * **User Goal:** Evaluar las métricas ambientales de sus parcelas y revisar detalles de alertas críticas para tomar decisiones preventivas sobre sus cultivos.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow03.png" width="800" />
+  <img src="assets/chapter-04/UserFlow03.png" alt="Flujo de consulta del monitoreo climático y las alertas" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -2853,7 +2854,7 @@ El Sprint 1 se enfocó en el desarrollo e implementación de la Landing Page de 
   </tr>
   <tr>
     <td colspan="5">Sprint 1 Goal</td>
-    <td colspan="8"><strong>Nuestro enfoque está en dar a conocer la propuesta de producción agrícola garantizada de Allpatek y sus planes comerciales. Creemos que esto aporta credibilidad y claridad comercial a agricultores y comerciantes urbanos. Esto se confirmará cuando el 100 % de los visitantes puedan comparar los planes y solicitar una propuesta en menos de 3 pasos.</td>
+    <td colspan="8"><strong>Nuestro enfoque está en dar a conocer la propuesta de producción agrícola garantizada de Allpatek y sus planes comerciales. Creemos que esto aporta credibilidad y claridad comercial a agricultores y comerciantes urbanos. Esto se confirmará cuando el 100 % de los visitantes puedan comparar los planes y solicitar una propuesta en menos de 3 pasos.</strong></td>
   </tr>
   <tr>
     <td colspan="5">Sprint 1 Velocity</td>
@@ -5403,7 +5404,7 @@ Video **About-the-Product**: demo de Allpatek (catálogo de parcelas, clima, ace
 
 
 
-Allpatek conecta a agricultores familiares con comerciantes urbanos durante la temporada de cultivo. El comerciante reserva la parcela y el agricultor recibe su pago por etapas, a medida que se cumplen los hitos: firma del contrato, siembra, desarrollo, cosecha y entrega. Así, el pago se asocia al trabajo validado.
+Allpatek conecta a agricultores familiares con comerciantes urbanos durante la temporada de cultivo. El comerciante reserva la parcela y el agricultor recibe su pago por etapas, a medida que se cumplen los cuatro hitos: preparación del suelo, siembra, desarrollo del cultivo y cosecha. Así, el pago se asocia al trabajo validado.
 
 La landing page explica el modelo por hitos y deja al pie los Términos y Condiciones y la Política de Privacidad. En la aplicación, cada usuario entra con su propia cuenta, publica o contrata, firma el acuerdo, sube evidencias y revisa las alertas climáticas de su parcela. La bóveda muestra el dinero reservado para cada hito. En esta versión, los movimientos de dinero son de prueba.
 
