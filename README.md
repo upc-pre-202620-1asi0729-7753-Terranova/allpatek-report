@@ -680,8 +680,6 @@ Los supuestos salen de los problemas y outcomes de 1.2.2.1, y de los dos segment
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-Cada hipótesis une un outcome con una solución: *creemos que lograremos [resultado] si [quién] puede [hacer X] mediante [la plataforma]*. Hay diez, de catálogo a alertas climáticas.
-
 **Hipótesis 1: Catálogo de parcelas y temporadas**
 
 Creemos que lograremos un incremento del 25 % en la tasa de conversión de visitantes a reservas de parcelas si los comerciantes urbanos pueden acceder a información transparente y comparable sobre la ubicación de las parcelas, los tipos de cultivo, la duración de las temporadas y los costos de producción, mediante un catálogo digital que facilite la búsqueda y evaluación de las alternativas disponibles.
