@@ -233,7 +233,7 @@ Repositorios del proyecto:
 
 <p align="center">
   <a href="assets/chapter-05/insights-04-tb2-web.png">
-    <img src="assets/chapter-05/sprint02.png" alt="Captura histórica de GitHub Contributors de allpatek-webapp con los cinco integrantes del equipo" width="700" />
+    <img src="assets/chapter-05/insights-04-tb2-web.png" alt="Captura histórica de GitHub Contributors de allpatek-webapp con los cinco integrantes del equipo" width="700" />
   </a>
 </p>
 
