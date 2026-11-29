@@ -4773,6 +4773,12 @@ Antes de automatizar los despliegues, el equipo preparó un servidor Ubuntu con 
 
 El usuario entra a la landing publicada en GitHub Pages y desde allí abre la aplicación web alojada en Netlify. Por ejemplo, cuando la aplicación necesita consultar parcelas, el navegador envía una solicitud HTTPS al dominio de Proyecta. Nginx la entrega al backend, que verifica la autenticación antes de consultar MySQL y devolver el resultado al navegador. Durante la revisión se comprobó que la aplicación publicada apuntaba a ese dominio y que el servidor autorizaba al navegador a comunicarse desde Netlify en la consulta previa de permisos (CORS). Quedó pendiente probar el recorrido completo con una cuenta e identificar el commit exacto del frontend desplegado. [Landing page](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) · [Aplicación web](https://terranova-allpatek.netlify.app/)
 
+**Cómo reproducir la API en una computadora del equipo**
+
+El 28/11 probé una segunda forma de ejecutar el backend para la revisión en clase. Docker Compose levanta dos contenedores. El primero inicia MySQL y acepta una consulta de prueba con el usuario de la aplicación. Cuando MySQL está listo, el segundo inicia el mismo backend Spring Boot y se conecta a la base por la red interna de Compose. Solo el puerto de la API se publica en localhost.
+
+Para repetirlo, se configuran una contraseña local y una clave de firma como indica el README de `allpatek-platform`, en la rama `feature/tb2-platform-verification`. Después se ejecuta `docker compose --env-file ../allpatek-local.env up --build -d` y se consulta `/v3/api-docs`. La prueba local devolvió HTTP 200 y la descripción de 19 rutas, incluida la de billeteras. Este ensayo permite revisar los contenedores en clase. El servidor público descrito arriba ejecuta el JAR con PM2.
+
 <details>
 <summary>Ver evidencia del despliegue del Sprint 4</summary>
 
