@@ -53,6 +53,8 @@
 
 ## Registro de Versiones del Informe
 
+El registro reúne las modificaciones relevantes del informe por entrega, fecha y autor. Permite seguir la evolución de los contenidos y las correcciones realizadas durante el proyecto.
+
 | Versión | Fecha | Autor | Descripción de modificación |
 | :---: | :---: | :--- | :--- |
 | AV1 | 06/09/2026 | Orellana Rodríguez, Mel Andree | Redacción de General Style Guidelines y Web Style Guidelines |
@@ -159,7 +161,7 @@
 
 ## Project Report Collaboration Insights
 
-El informe y el código están en GitHub. Cada integrante trabaja en el repositorio que le toca (landing, frontend, mock o backend) y el avance se ve por sprint, con ramas por entregable.
+La elaboración del informe reúne los aportes del equipo a lo largo de las entregas. Los registros de actividades y las evidencias de GitHub permiten relacionar ese trabajo con el desarrollo de la landing page, la aplicación web y los servicios de Allpatek.
 
 Repositorios del proyecto:
 
@@ -479,11 +481,15 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 
 # Capítulo I: Introducción
 
+Allpatek propone vincular a agricultores familiares y comerciantes mediante acuerdos por temporada. Su planteamiento parte de los problemas de intermediación, incertidumbre de ingresos y falta de información sobre el cultivo, y establece los objetivos y supuestos que orientan el producto.
+
 ## 1.1. Startup Profile
+
+TerraNova desarrolla Allpatek para facilitar la contratación directa del trabajo agrícola y el seguimiento de una temporada de cultivo. La propuesta reúne la experiencia y las responsabilidades de los integrantes del equipo en torno a ese propósito.
 
 ### 1.1.1. Descripción de la Startup
 
-Allpatek se posiciona como una propuesta de innovación tecnológica aplicada al sector agrotech en el Perú, orientada a reestructurar la cadena tradicional de intermediación agrícola. La iniciativa introduce el modelo de *Agro-as-a-Service* (AaaS), una modalidad mediante la cual los comerciantes que abarcan desde familias y restaurantes hasta empresas del sector agroindustrial no compran cosechas listas para la venta ni interactúan con intermediarios comerciales. En su lugar, suscriben un acuerdo comercial para alquilar parcelas específicas y contratar de forma directa la labor del agricultor familiar durante todo el ciclo productivo de una temporada. Bajo este esquema, el comerciante obtiene alimentos trazables a costo directo de producción, mientras que la familia agricultora asegura una retribución económica predecible vinculada al trabajo realizado durante la campaña, mitigando su vulnerabilidad frente a las fluctuaciones de precios del mercado y las contingencias climáticas.
+Allpatek es una propuesta tecnológica para el sector agrícola peruano que busca facilitar la contratación directa entre agricultores y comerciantes. La iniciativa introduce el modelo de *Agro-as-a-Service* (AaaS), una modalidad mediante la cual los comerciantes que abarcan desde familias y restaurantes hasta empresas del sector agroindustrial no compran cosechas listas para la venta ni interactúan con intermediarios comerciales. En su lugar, suscriben un acuerdo comercial para alquilar parcelas específicas y contratar de forma directa la labor del agricultor familiar durante todo el ciclo productivo de una temporada. Bajo este esquema, el comerciante obtiene alimentos trazables a costo directo de producción, mientras que la familia agricultora asegura una retribución económica predecible vinculada al trabajo realizado durante la campaña, mitigando su vulnerabilidad frente a las fluctuaciones de precios del mercado y las contingencias climáticas.
 
 La identidad de la startup sintetiza esta visión desde su denominación: el término proviene de la conjunción de la voz quechua *allpa* ("tierra") y la raíz *tek* (tecnología), formalizando el compromiso de digitalizar la gestión técnica y operativa del campo. La plataforma integra la oferta de terrenos cultivables, perfiles de agricultores, formalización contractual y canales de seguimiento en un solo entorno digital. El producto contempla automatizar el envío del contrato en PDF y las notificaciones de seguimiento con n8n. La demo contiene llamadas a webhooks desde el navegador; la generación del PDF tras un pago confirmado permanece como diseño objetivo.
 
@@ -493,6 +499,8 @@ Desde el punto de vista teórico y sectorial, el modelo de Allpatek se fundament
 * **Visión:** Consolidarse como la plataforma digital de referencia en *Agro-as-a-Service* en el Perú, garantizando estabilidad financiera para las comunidades agrícolas y acceso a productos a costo directo de origen para el mercado urbano y corporativo.
 
 ### 1.1.2. Perfiles de integrantes del equipo
+
+El equipo TerraNova está integrado por cinco estudiantes de Ingeniería de Software. Sus perfiles reúnen la formación, los intereses y las habilidades con las que participan en el desarrollo de Allpatek.
 
 | Foto | Descripción |
 | :--- | :--- |
@@ -504,7 +512,7 @@ Desde el punto de vista teórico y sectorial, el modelo de Allpatek se fundament
 
 ## 1.2. Solution Profile
 
-En esta sección se fundamenta el diseño estratégico de Allpatek a partir del diagnóstico de las fricciones comerciales y los riesgos estructurales que afectan al agro peruano. Para ello, la arquitectura de la solución parte del marco conceptual de la literatura académica sobre acceso a mercados, modelos de agricultura por contrato y mitigación del riesgo climático en unidades de producción familiar. Sobre esta base analítica se implementa el proceso Lean UX, el cual permite articular las suposiciones del negocio, formular hipótesis de valor contrastables y estructurar el Canvas del producto. Este enfoque garantiza que las funcionalidades de la plataforma respondan directamente a los puntos de dolor detectados tanto en las familias agricultoras como en los comerciantes urbanos y corporativos.
+La propuesta de Allpatek responde a las dificultades que enfrentan agricultores y comerciantes para establecer acuerdos claros y dar seguimiento a su cumplimiento. Los antecedentes del sector y el proceso Lean UX permiten definir los problemas prioritarios, los resultados esperados y las hipótesis que deben contrastarse con los usuarios.
 
 **Descripción del producto**
 
@@ -512,7 +520,7 @@ Allpatek propone una plataforma web para que comerciantes contraten por temporad
 
 ### 1.2.1. Antecedentes y problemática
 
-La estructura productiva de la agricultura peruana es predominantemente familiar y de pequeña escala, y el acceso a información de mercado es uno de los factores que más condiciona su desempeño comercial. Fan y Salas Garcia (2018), utilizando datos a nivel de hogar del IV Censo Nacional Agropecuario del Perú (2012) y un modelo econométrico de triple obstáculo (triple-hurdle-model), encuentran que el acceso a internet y a telefonía tiene un efecto positivo y significativo sobre la decisión de los pequeños agricultores de participar en el mercado, sobre el canal de comercialización que eligen y sobre el volumen que logran vender. Los productores con acceso a tecnologías de información tienen mayor probabilidad de vender en el mercado nacional e incluso de exportar frente a quienes carecen de dicho acceso, y el efecto del internet sobre el volumen de venta es incluso mayor que el de la telefonía móvil. Este hallazgo evidencia que la asimetría de información, y no solo la distancia física al mercado, es una barrera central que limita el ingreso de los pequeños productores peruanos a canales de comercialización más rentables.
+La agricultura peruana reúne principalmente a familias y pequeños productores cuyo acceso a información de mercado influye en las condiciones en que venden su producción. Fan y Salas Garcia (2018), utilizando datos a nivel de hogar del IV Censo Nacional Agropecuario del Perú (2012) y un modelo econométrico de triple obstáculo (triple-hurdle-model), encuentran que el acceso a internet y a telefonía tiene un efecto positivo y significativo sobre la decisión de los pequeños agricultores de participar en el mercado, sobre el canal de comercialización que eligen y sobre el volumen que logran vender. Los productores con acceso a tecnologías de información tienen mayor probabilidad de vender en el mercado nacional e incluso de exportar frente a quienes carecen de dicho acceso, y el efecto del internet sobre el volumen de venta es incluso mayor que el de la telefonía móvil. Este hallazgo evidencia que la asimetría de información, y no solo la distancia física al mercado, es una barrera central que limita el ingreso de los pequeños productores peruanos a canales de comercialización más rentables.
 
 Esta desventaja estructural del pequeño agricultor frente a la cadena de comercialización tradicional ha sido abordada en la literatura económica mediante el concepto de contract farming o agricultura por contrato, definido como un acuerdo previo entre el productor y el comerciante sobre volumen, calidad, tiempo de entrega y precio (Otsuka et al., 2016). La revisión sistemática de Otsuka et al. (2016) sobre agricultura por contrato en países en desarrollo concluye que este mecanismo contribuye a mejorar el ingreso de los agricultores al introducir nuevos cultivos y métodos de producción, aunque advierte que su efecto sobre la reducción de la pobreza depende del diseño institucional y de políticas complementarias que eviten la exclusión de los productores menos organizados. El modelo de Allpatek, contratación de parcela y trabajo por temporada, con pago garantizado por labor realizada, constituye una aplicación directa de este mecanismo al contexto peruano, con la particularidad de resolver mediante una plataforma digital la misma asimetría de información que Fan y Salas Garcia (2018) identifican como barrera de participación, y de automatizar además su formalización legal y seguimiento.
 
@@ -576,11 +584,11 @@ El desarrollo de Allpatek está sujeto a las siguientes restricciones tecnológi
 
 ### 1.2.2. Lean UX Process
 
-En esta sección se aplica Lean UX al problema de 1.2.1. El orden es: problem statements, outcomes, assumptions e hipótesis. El Canvas de 1.2.2.4 lo junta. Los segmentos de 1.3 son el público de esos outcomes. En el Capítulo II se contrastan con las entrevistas.
+El proceso Lean UX orienta la propuesta de Allpatek a partir de las necesidades de agricultores familiares y comerciantes urbanos. Los problemas identificados dan lugar a resultados esperados, supuestos e hipótesis que pueden contrastarse con ambos segmentos y sintetizarse en el Canvas del producto.
 
 #### 1.2.2.1. Lean UX Problem Statements
 
-El enunciado del problema sale del 5W2H. Quién, qué, dónde, cuándo y por qué describen el mercado; el cómo sale de lo que hoy no resuelven otras soluciones. Los **outcomes** son los resultados que esperamos.
+Los problemas de agricultores y comerciantes delimitan las oportunidades de Allpatek: reducir la incertidumbre en los acuerdos por temporada y facilitar el seguimiento del trabajo agrícola. Los resultados esperados expresan los cambios que se busca lograr para el negocio y para sus usuarios.
 
 **El estado actual de** la comercialización agrícola en el Perú se caracteriza por canales fragmentados y con asimetría de información. Los pequeños agricultores familiares con acceso limitado a internet y telefonía tienen menores posibilidades de acceder a mercados rentables y comercializar mayores volúmenes de producción (Fan & Salas Garcia, 2018).
 
@@ -614,13 +622,13 @@ Outcomes de negocio:
 - Reducir el tiempo de formalización administrativa a menos de cinco minutos por transacción.
 - Alcanzar una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas.
 
-Outcomes de usuario (segmentos de 1.3):
+Resultados esperados para los usuarios:
 - Agricultor familiar: tasa de previsibilidad de ingresos del 100 % para quien cumpla las labores acordadas, con pago asociado a hitos y sin depender del precio del día de cosecha.
 - Comerciante urbano: ahorro de al menos el 25 % respecto al precio minorista equivalente, con costo de temporada conocido de antemano y origen del producto verificable.
 
 #### 1.2.2.2. Lean UX Assumptions
 
-Los supuestos salen de los problemas y outcomes de 1.2.2.1, y de los dos segmentos. Estos supuestos están sujetos a validación con ambos segmentos.
+La propuesta parte de supuestos sobre cómo agricultores y comerciantes contratarían una temporada, revisarían sus avances y gestionarían los pagos. Estos supuestos describen expectativas que requieren validación con ambos segmentos antes de considerarse confirmadas.
 
 **Supuestos de negocio**
 
@@ -694,6 +702,8 @@ Los supuestos salen de los problemas y outcomes de 1.2.2.1, y de los dos segment
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
+Las hipótesis relacionan las funciones propuestas para Allpatek con los beneficios que se espera obtener para agricultores y comerciantes. Cada enunciado plantea un resultado que debe contrastarse durante la validación del producto.
+
 **Hipótesis 1: Catálogo de parcelas y temporadas**
 
 Creemos que lograremos un incremento del 25 % en la tasa de conversión de visitantes a reservas de parcelas si los comerciantes urbanos pueden acceder a información transparente y comparable sobre la ubicación de las parcelas, los tipos de cultivo, la duración de las temporadas y los costos de producción, mediante un catálogo digital que facilite la búsqueda y evaluación de las alternativas disponibles.
@@ -736,7 +746,7 @@ Creemos que lograremos una tasa de renovación de contratos superior al 60 % ent
 
 #### 1.2.2.4. Lean UX Canvas
 
-El Canvas junta problemas, outcomes, supuestos, hipótesis y los dos segmentos. Lo armamos en Miro:
+El Lean UX Canvas reúne los problemas, los resultados esperados, los usuarios, los beneficios y las ideas de solución de Allpatek. También recoge la hipótesis principal y el experimento mínimo con el que se propone evaluar las incertidumbres del modelo.
 
 *Lean UX Canvas*
 
@@ -753,7 +763,7 @@ El Canvas junta problemas, outcomes, supuestos, hipótesis y los dos segmentos. 
 
 ## 1.3. Segmentos objetivo
 
-Allpatek dirige su propuesta de valor a dos segmentos objetivo que se ubican en extremos opuestos, pero complementarios, del modelo de Agro-as-a-Service: quienes ofrecen la tierra y el trabajo agrícola, y quienes contratan ese trabajo por temporada.
+Allpatek se dirige a dos grupos que participan en un mismo acuerdo por temporada: las familias agricultoras que ofrecen la parcela y el trabajo, y los comerciantes que contratan la producción. Sus necesidades de ingresos previsibles, abastecimiento y confianza determinan la propuesta de valor.
 
 ---
 
@@ -799,13 +809,15 @@ El análisis de Otsuka et al. (2016) sobre modelos de agricultura por contrato e
 
 # Capítulo II: Requirements Elicitation & Analysis
 
+La investigación del mercado y las entrevistas permiten comprender cómo agricultores y comerciantes realizan sus acuerdos y qué dificultades encuentran. Sus experiencias sustentan los perfiles de usuario, los recorridos de trabajo y el lenguaje con el que se describe el negocio de Allpatek.
+
 ## 2.1. Competidores
 
-Comprender el entorno competitivo resulta clave para el posicionamiento de cualquier modelo de negocio digital. En esta sección se realiza un análisis de los competidores de TerraNova, tanto directos como indirectos, evaluando las estrategias que aplican, así como sus principales fortalezas y debilidades frente a la propuesta de agricultura por contrato automatizada del negocio.
+El análisis de competidores permite reconocer otras formas de conectar la oferta agrícola con los compradores. Comparar sus servicios, fortalezas y limitaciones ayuda a precisar el lugar de Allpatek y las oportunidades de su modelo de contratación por temporada.
 
 ### 2.1.1. Análisis competitivo
 
-Llevar a cabo un análisis competitivo es clave para reconocer oportunidades y riesgos en el mercado, así como para posicionar a TerraNova de manera estratégica. Este análisis permite comprender cómo los competidores atienden las necesidades de los clientes, identificar vacíos en el mercado y destacar nuestra solución a través de ventajas diferenciadoras. También facilita la elaboración de estrategias más efectivas de marketing, precios y distribución, garantizando una propuesta de valor sólida y sostenible.
+La comparación considera cómo las alternativas del mercado atienden el acceso a compradores, la información comercial y la confianza entre las partes. Sus diferencias permiten identificar oportunidades para la contratación directa, la trazabilidad y el seguimiento de pagos que propone Allpatek.
 
 <table>
     <tr>
@@ -909,7 +921,7 @@ Llevar a cabo un análisis competitivo es clave para reconocer oportunidades y r
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
-Entre las principales estrategias y tácticas que ejecutaremos como startup son las siguientes:
+Las estrategias de TerraNova buscan diferenciar Allpatek por la claridad de sus acuerdos, el seguimiento del cultivo y la relación directa entre agricultores y comerciantes. Las acciones propuestas responden a las oportunidades identificadas en la comparación competitiva.
 
 Por un lado, estas son las estrategias preliminares:
 
@@ -928,11 +940,11 @@ Por otro lado, estas son nuestras tácticas específicas:
 
 ## 2.2. Entrevistas
 
-Se diseñaron guías de entrevista semiestructuradas para cada segmento, cubriendo características demográficas (edad, distrito, ocupación) y subjetivas (uso del celular, conectividad, confianza, canales digitales, objetivos, frustraciones), siguiendo buenas prácticas de needfinding.
+Las entrevistas exploran cómo agricultores y comerciantes trabajan, negocian y utilizan herramientas digitales. Las preguntas recogen datos sobre conectividad, confianza, objetivos y dificultades para comprender qué condiciones debe atender Allpatek.
 
 ### 2.2.1. Diseño de entrevistas
 
-Se diseñaron guías de entrevista semiestructuradas para cada segmento. Cada guía tiene cuatro partes: una **apertura** con presentación y consentimiento, **preguntas básicas** sobre características objetivas (nombre, ocupación, dispositivo), **preguntas principales** sobre el proceso actual, los problemas y las expectativas del entrevistado, y **bloques de profundización** sobre características subjetivas (personalidad, familia, marcas e influencias y canales digitales). Estos últimos alimentan las fichas de User Persona.
+Las guías semiestructuradas se adaptan a cada segmento y recorren cuatro momentos: presentación y consentimiento, preguntas de perfil, exploración del trabajo actual y profundización en hábitos y expectativas. Esta organización permite conocer tanto las condiciones de uso como las motivaciones de los participantes.
 
 #### Apertura de la entrevista (ambos segmentos)
 
@@ -1009,6 +1021,8 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 
     
 ### 2.2.2. Registro de entrevistas
+
+Los registros reúnen la identificación de los participantes, los enlaces a las grabaciones y una síntesis de sus experiencias. La información se organiza por segmento para conservar el contexto de las necesidades expresadas por agricultores y comerciantes.
 
 ### A. Entrevistas al segmento de agricultores familiares
 
@@ -1112,7 +1126,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 
 ### 2.2.3. Análisis de entrevistas
 
-El presente análisis sintetiza la información recopilada a partir de las entrevistas en profundidad realizadas a los representantes de los dos segmentos objetivos.
+Las respuestas de los participantes permiten reconocer coincidencias y diferencias en las necesidades de ambos segmentos. El análisis reúne los hábitos, las dificultades y las expectativas que orientan la definición de la experiencia de Allpatek.
 
 **Análisis Primer Segmento: Agricultores Familiares (Productores de Palta):** En primer lugar, se evidencia una severa limitación técnica y operativa ocasionada por la baja conectividad en campo y la falta de herramientas digitales automatizadas. De acuerdo con los testimonios recopilados, el 100% (2 de 2) de los agricultores gestiona parcelas pequeñas a medianas (entre 950 m² y 1000 m²) dedicadas a cultivos perecibles como la palta en zonas como Cieneguilla y Yauyos. En este contexto, el 100% depende de dispositivos móviles Android para coordinar labores y registrar evidencias, pero enfrentan problemas críticos de cobertura en las partes altas de sus terrenos, lo que retrasa las negociaciones, el envío de reportes visuales y el contacto oportuno con los compradores.
 
@@ -1140,11 +1154,11 @@ En cuarto lugar, respecto a la viabilidad comercial y seguridad de las transacci
 
 ## 2.3. Needfinding
 
-Con Lean UX (1.2.2), los segmentos (1.3) y las entrevistas (2.2) armamos las **User Personas**, la **Task Matrix** y los **Journey Maps**. El Empathy Mapping resume lo mismo.
+Las experiencias recogidas en las entrevistas permiten reconocer qué necesitan agricultores y comerciantes al negociar una temporada. Los perfiles, las tareas, los recorridos y los mapas de empatía reúnen esos hallazgos para orientar una experiencia cercana a su trabajo cotidiano.
 
 ### 2.3.1. User Personas
 
-Las fichas son Gustavo Adolfo Suyo e Irma Barreto Castro, de los segmentos de 1.3. Salieron de las entrevistas y se armaron en UXPressia.
+Los perfiles de Gustavo Adolfo Suyo e Irma Barreto Castro representan las necesidades del agricultor familiar y del comerciante urbano. Elaborados en UXPressia a partir de las entrevistas, reúnen sus objetivos, hábitos y dificultades para orientar las decisiones de diseño.
 
 ### User Persona: Agricultor
 
@@ -1156,7 +1170,7 @@ Las fichas son Gustavo Adolfo Suyo e Irma Barreto Castro, de los segmentos de 1.
 
 ### 2.3.2. User Task Matrix
 
-En esta sección se detallan las actividades cotidianas que realizan los usuarios de nuestros dos segmentos objetivo para sacar adelante su trabajo, sin depender de ninguna herramienta digital: los **agricultores familiares** (representados por *Gustavo Adolfo Suyo*) y los **compradores urbanos o comerciantes** (representados por *Irma Barreto Castro*). Clasificar estas tareas según qué tan seguido las hacen y qué tanto peso tienen en su día a día nos permite ver dónde pierden más tiempo o asumen mayores riesgos al negociar entre el campo y la ciudad.
+La matriz compara las tareas cotidianas de agricultores familiares y comerciantes antes de utilizar Allpatek. La frecuencia y la importancia que tienen para Gustavo Adolfo Suyo e Irma Barreto Castro permiten reconocer dónde se concentran el esfuerzo, las demoras y los riesgos de su trabajo.
 
 | User Task | Gustavo Adolfo Suyo (Frecuencia) | Gustavo Adolfo Suyo (Importancia) | Irma Barreto Castro (Frecuencia) | Irma Barreto Castro (Importancia) |
 | :--- | :---: | :---: | :---: | :---: |
@@ -1177,7 +1191,7 @@ Por otro lado, sus rutinas se diferencian según el rol que cumplen en la cadena
 
 ### 2.3.3. User Journey Mapping
 
-Journey de cada persona, desde que necesita vender o comprar hasta que cierra la temporada. Son **As-Is**: el trato de hoy, sin Allpatek (palabra, intermediario, precio e origen inciertos). Hechos en UXPressia.
+Los recorridos muestran cómo cada usuario vende o compra la producción y cierra una temporada en las condiciones actuales. Elaborados en UXPressia, describen la experiencia sin Allpatek, incluidos los acuerdos de palabra, la intermediación y la incertidumbre sobre precios y origen.
 
 ### User Agricultor:
 
@@ -1189,7 +1203,7 @@ Journey de cada persona, desde que necesita vender o comprar hasta que cierra la
 
 ### 2.3.4. Empathy Mapping
 
-Los Empathy Maps se elaboraron en UXPressia a partir de las entrevistas a Gustavo Adolfo Suyo (Segmento 1: Agricultor Familiar) e Irma Barreto Castro (Segmento 2: Comprador Urbano). Cada mapa organiza lo que la persona necesita hacer, ve, dice, hace, escucha, piensa y siente, junto con sus esfuerzos y ganancias.
+Los mapas de empatía reúnen lo que Gustavo Adolfo Suyo e Irma Barreto Castro expresan, observan, hacen y sienten durante su trabajo. Las entrevistas permiten reconocer sus esfuerzos y expectativas, y comprender qué condiciones generan confianza o dificultad al contratar una temporada.
 
 ### User Agricultor:
 
@@ -1211,7 +1225,7 @@ Irma es una mujer de 40 años que administra un restaurante familiar en La Molin
 
 ## 2.4. Big Picture Event Storming.
 
-El modelo de esta sección representa el ciclo de temporada propuesto. El alcance implementado y las reglas pendientes se distinguen en 4.6.1.
+El recorrido de una temporada agrícola conecta la oferta de la parcela, la contratación, el seguimiento del cultivo y los pagos. El modelo representa los eventos y las decisiones del negocio propuesto, distinguiendo sus participantes y los puntos que requieren acuerdos entre las partes.
 
 El equipo realizó una sesión colaborativa de Big Picture Event Storming con el objetivo de explorar a alto nivel el dominio de negocio de Allpatek, identificando los eventos significativos del proceso de contratación de una parcela y sus relaciones cronológicas, desde la publicación de la parcela hasta el cierre de la temporada. Para la elaboración del diagrama se utilizó **Mermaid** como herramienta de Diagram-as-Code.
 
@@ -1248,7 +1262,7 @@ Los tres hotspots quedan como insumo para el Design-Level Event Storming del Cap
 
 ## 2.5. Ubiquitous Language
 
-Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Complexity in the Heart of Software* - "Ubiquitous Language is modeled within a Limited context, where the terms and concepts of the business domain are identified, and there should be no ambiguity", se presenta a continuación el glosario de términos del dominio de negocio de Allpatek. Los términos se redactan en inglés, con su equivalente en español entre paréntesis; la definición correspondiente se redacta en español. Se incluyen únicamente términos del dominio de negocio agrícola y comercial, sin términos técnicos propios de la ingeniería de software.
+Un vocabulario compartido permite que el equipo describa los acuerdos agrícolas con el mismo significado. Siguiendo el enfoque de Eric Evans en *Domain-Driven Design: Tackling Complexity in the Heart of Software*, el glosario reúne términos del negocio en inglés, su equivalente en español y una definición centrada en la actividad agrícola y comercial.
 
 | Term (Spanish equivalent) | Definición |
 | :--- | :--- |
@@ -1275,11 +1289,15 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 
 # Capítulo III: Requirements Specification
 
+Las necesidades de agricultores y comerciantes se traducen en historias de usuario y criterios de aceptación. Las épicas, el mapa de impacto y el Product Backlog organizan el alcance de Allpatek y las prioridades de su desarrollo.
+
 ## 3.1. User Stories
 
-Las historias salen de las personas, la task matrix y los journeys de 2.3. Van en formato Como / quiero / para, con Given–When–Then. EP06 es la landing; EP01–EP05, la app. TS01–TS04 describen las operaciones del API REST, con sus URLs, verbos HTTP y criterios de aceptación.
+Las historias describen lo que cada usuario necesita conseguir con Allpatek y los criterios que permiten evaluar el resultado. Las épicas EP01–EP05 agrupan la aplicación web y EP06 reúne la experiencia informativa de la landing page. Las historias técnicas TS01–TS04 especifican las operaciones de la API REST, sus rutas y sus verbos HTTP.
 
 ## Epics
+
+Las épicas agrupan las historias según el propósito que cumplen para el usuario: acreditar su identidad, contratar una temporada, gestionar la custodia, seguir el cultivo y conocer el servicio.
 
 | Epic ID | Título | Descripción |
 | :---: | :--- | :--- |
@@ -1294,6 +1312,7 @@ Las historias salen de las personas, la task matrix y los journeys de 2.3. Van e
 
 ## User Stories 
 
+Cada historia expresa una necesidad desde la perspectiva de quien utilizará el producto. Los escenarios de aceptación describen las condiciones iniciales, la acción y el resultado esperado, y mantienen la relación con su épica.
 
 | Epic / Story ID | Título | Descripción | Criterios de Aceptación | Relacionado con (Epic ID) |
 | :---: | :--- | :--- | :--- | :---: |
@@ -1343,6 +1362,9 @@ Las historias salen de las personas, la task matrix y los journeys de 2.3. Van e
 
 
 ## 3.2. Impact Mapping
+
+El mapa de impacto relaciona los objetivos de Allpatek con los actores que pueden contribuir a alcanzarlos y los cambios que se espera facilitar en su trabajo. Esta relación permite evaluar la utilidad de las funciones propuestas para el negocio.
+
 <div align="center">
   <img src="assets/chapter-03/impact_mapping1.jpg" alt="Impact Mapping" width="850">
 </div>
@@ -1354,7 +1376,7 @@ Las historias salen de las personas, la task matrix y los journeys de 2.3. Van e
 
 ## 3.3. Product Backlog
 
-El Product Backlog agrupa y prioriza las User Stories. El primer Sprint cubre la Landing Page, para presentar el modelo y captar usuarios. TS01–TS04 definen las URLs y los verbos HTTP del API.
+El Product Backlog ordena las historias por su prioridad de desarrollo y recoge su estimación en puntos. La secuencia parte de la landing page para comunicar el servicio y continúa con las funciones de la aplicación y los servicios que respaldan la contratación y el seguimiento agrícola.
 
 | Orden | User Story Id | Título | Descripción | Story Points |
 | :---: | :---: | :--- | :--- | :---: |
@@ -1420,11 +1442,15 @@ El Product Backlog agrupa y prioriza las User Stories. El primer Sprint cubre la
 
 # Capítulo IV: Product Design
 
+El diseño de Allpatek organiza la información, las interfaces y la arquitectura que respaldan la contratación por temporada. Los prototipos permiten explorar los recorridos de agricultores y comerciantes, mientras los modelos técnicos describen las responsabilidades y los datos del sistema.
+
 ## 4.1. Style Guidelines
 
-Esta sección fija marca, tipografía y paletas para que landing y app se vean como el mismo producto. 4.1.1 es la identidad; 4.1.2, los **style guidelines** del dashboard. Eso se usa en los wireframes, mock-ups y prototipos de 4.3 a 4.5.
+La identidad visual de Allpatek combina colores, tipografía y criterios de interacción para mantener una experiencia reconocible en la landing page y la aplicación. Las decisiones de estilo consideran la comunicación del servicio y la lectura de información operativa en el panel de trabajo.
 
 ### 4.1.1. General Style Guidelines
+
+La marca, la paleta de colores, la tipografía y el tono de comunicación definen cómo Allpatek se presenta ante sus usuarios. Estos criterios orientan una identidad coherente tanto al explicar el servicio como al mostrar acuerdos, cultivos y pagos.
 
 #### Branding e Identidad Visual
 * **Concepto:** Conectar la tecnología financiera moderna con la solidez de la tierra. La marca refleja seguridad en la custodia de pagos (*escrow*), profesionalismo en acuerdos y trazabilidad agrícola directa.
@@ -1493,7 +1519,7 @@ Optimizada para reducir la fatiga visual (*Dark Mode*), mantener una jerarquía 
 
 ### 4.1.2. Web Style Guidelines
 
-Esta sección detalla los estándares visuales y de interacción aplicados al diseño de la plataforma web. Para garantizar una experiencia fluida y consistente en cualquier resolución, la interfaz de la landing page y el dashboard fueron diseñados en Figma aplicando principios de maquetación *responsive* estructurados mediante sistemas de rejilla adaptativa (*grid layouts*) y contenedores flexibles (*auto-layout*).
+El diseño web adapta la identidad de Allpatek a la landing page y al panel de trabajo. Las rejillas adaptativas y los contenedores flexibles de Figma permiten organizar el contenido para escritorio y dispositivos móviles sin perder la jerarquía de la información.
 
 Esta arquitectura visual asegura la compatibilidad directa con los *breakpoints* estándar del mercado (pantallas de escritorio, laptops y tabletas), permitiendo que los elementos se reorganicen de forma intuitiva sin perder jerarquía ni legibilidad.
 
@@ -1505,11 +1531,11 @@ Esta arquitectura visual asegura la compatibilidad directa con los *breakpoints*
 
 ## 4.2. Information Architecture
 
-En esta sección se detallan las decisiones y el sustento que estructuran la organización del contenido en la landing page y en las aplicaciones web y móviles de ALLPATEK. La arquitectura de información propuesta busca minimizar la carga cognitiva y facilitar la navegabilidad, asegurando que los usuarios exploren la plataforma con intuición y encuentren rápidamente los módulos de contratación, seguimiento de parcelas y Bóveda Escrow. Para lograr una experiencia fluida y accesible
+La organización del contenido busca que agricultores y comerciantes encuentren la información necesaria para conocer el servicio, contratar una parcela y seguir su temporada. Las decisiones de agrupación, etiquetado, búsqueda y navegación consideran tanto la landing page pública como la aplicación web.
 
 ### 4.2.1. Organization Systems
 
-En esta sección se determinan las estructuras y criterios para agrupar y presentar la información en la plataforma **ALLPATEK**, facilitando que tanto los agricultores como los compradores reconozcan el flujo visual y operen con claridad.
+La información se agrupa según las tareas de agricultores y comerciantes. La jerarquía visual y las categorías ayudan a distinguir la oferta de parcelas, los acuerdos, las evidencias y el estado de los pagos.
 
 #### 1. Formas de Organización Visual del Contenido
 
@@ -1529,7 +1555,7 @@ En esta sección se determinan las estructuras y criterios para agrupar y presen
   
 ### 4.2.2. Labeling Systems
 
-En esta sección se definen las convenciones de etiquetado de la plataforma **ALLPATEK**. Para evitar la confusión de los usuarios, se emplean términos breves, claros y de uso común, reduciendo la cantidad de palabras por etiqueta y manteniendo una asociación directa entre la palabra elegida y la acción o contenido representado.
+Las etiquetas expresan las opciones y acciones de Allpatek con palabras breves y reconocibles. La combinación de nombres, estados, iconos y colores busca que el usuario comprenda qué puede hacer y en qué situación se encuentra su acuerdo.
 
 #### 1. Etiquetas de Navegación Principal
 Consisten en nombres breves para las secciones globales del menú, orientando al usuario de forma inmediata sobre el módulo en el que se encuentra:
@@ -1568,7 +1594,7 @@ Para reforzar la comprensión rápida sin saturar de texto la pantalla, cada eti
 
 ### 4.2.3. SEO Tags and Meta Tags
 
-Para optimizar la visibilidad en motores de búsqueda (SEO) y asegurar una presentación clara y uniforme al compartir enlaces externos, se estructuran los metadatos principales de la plataforma ALLPATEK. Esta configuración diferencia las secciones públicas de la Landing Page frente a los módulos privados de la Web Application, aplicando directivas específicas para resguardar la privacidad de la información.
+Los metadatos describen las páginas públicas de Allpatek para facilitar su identificación en buscadores y al compartir enlaces. La configuración diferencia la landing page de las áreas privadas de la aplicación para considerar la visibilidad y la privacidad de cada contenido.
 
 | Tipo de Experiencia | Sección / Módulo | Title | Meta Description | Meta Keywords | Meta Author / Robots |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -1587,7 +1613,7 @@ Para optimizar la visibilidad en motores de búsqueda (SEO) y asegurar una prese
 
 ### 4.2.4. Searching Systems
 
-Para evitar la desorientación del usuario frente al volumen de información agronómica y contractual, la plataforma **ALLPATEK** implementa sistemas de búsqueda contextuales con filtros avanzados e interfaces de resultados estructuradas tanto en la aplicación web como en la móvil.
+La búsqueda se organiza alrededor de parcelas, contratos y alertas climáticas. Los filtros propuestos permiten acotar la información que agricultores y comerciantes necesitan consultar durante una temporada.
 
 #### 1. Opciones de Búsqueda y Filtros por Módulo
 
@@ -1621,7 +1647,7 @@ Optimiza el análisis de riesgos ambientales en zonas de producción activas:
 ### 4.2.5. Navigation Systems
 
 
-Para garantizar una experiencia intuitiva y evitar que los usuarios pierdan el contexto de su ubicación dentro del producto digital, la plataforma **ALLPATEK** implementa un sistema de navegación consistente, jerárquico y adaptado al rol del usuario. Se definen mecánicas diferenciadas tanto para la navegación pública en el *Landing Page* como para la experiencia privada en la *Web Application*.
+La navegación acompaña las tareas de cada usuario y mantiene visible su ubicación dentro de Allpatek. La landing page facilita el descubrimiento del servicio y la aplicación organiza el acceso a parcelas, contratos, evidencias y pagos según el rol.
 
 #### 1. Sistemas de Navegación en el Sitio Web Estático (Landing Page)
 
@@ -1646,7 +1672,7 @@ Dentro del entorno autenticado, la navegación se estructura para facilitar el f
 ## 4.3. Landing Page UI Design
 
 
-En esta sección se presenta la UI de la Landing Page de ALLPATEK. Sigue la arquitectura de información (navegación, organización y etiquetado) y los style guidelines de 4.1. El objetivo es que el visitante entienda de inmediato la propuesta de valor y cómo funciona la custodia Escrow.
+La landing page presenta el modelo de contratación agrícola y explica cómo se relacionan los acuerdos, las evidencias y la custodia de fondos. Su diseño organiza la propuesta de valor, los servicios y los canales de contacto para que el visitante comprenda el funcionamiento de Allpatek.
 
 Para lograr una experiencia visual limpia y profesional, se aplicaron principios de jerarquía visual clara, tipografía legible y una paleta de colores inspirada en el sector agrícola con acentos dinámicos para los llamados a la acción (CTA). Cada sección de la página sigue una secuencia lógica orientada a la conversión y al descubrimiento progresivo, transformando conceptos técnicos complejos como la verificación de hitos en campo y la liberación gradual de fondos en componentes visuales comprensibles y estructurados.
 
@@ -1657,6 +1683,8 @@ Para lograr una experiencia visual limpia y profesional, se aplicaron principios
 
 
 ### 4.3.1. Landing Page Wireframe
+
+El wireframe organiza el contenido de la landing page antes de aplicar su diseño visual definitivo. La distribución de navegación, servicios, hitos, planes y contacto propone un recorrido desde el conocimiento del servicio hasta la solicitud de información.
 
 #### Descripción Detallada de las Secciones del Wireframe
 
@@ -1749,7 +1777,7 @@ La Política de Privacidad dice qué datos se piden (cuenta, parcela, fotos con 
 ### 4.3.2. Landing Page Mock-up
 
 
-En esta sección se presentan y explican los diseños de alta fidelidad (*mock-ups*) desarrollados para la *Landing Page* de **ALLPATEK**, abarcan tanto la versión para navegadores de escritorio (*Desktop Web Browser*) como para dispositivos móviles (*Mobile Web Browser*). La propuesta gráfica materializa la arquitectura de información y la estructura de los *wireframes* previamente definidos, aplicando rigurosamente los principios de diseño visual, accesibilidad e inclusión, e integrando la identidad del *Design System* oficial de la plataforma.
+Los diseños de alta fidelidad muestran la apariencia propuesta para la landing page en escritorio y dispositivos móviles. La estructura del wireframe se completa con la identidad visual de Allpatek y criterios de legibilidad, contraste y accesibilidad.
 
 
 <p align="center">
@@ -1843,13 +1871,13 @@ En esta sección se presentan y explican los diseños de alta fidelidad (*mock-u
 
 ## 4.4. Web Applications UX/UI Design
 
-Esta sección presenta la propuesta de diseño visual y de interacción desarrollada para la aplicación web de **ALLPATEK**. Se detallan los principios de diseño de interfaz (UI) y la experiencia de usuario (UX) integrados en los módulos privados de la plataforma. La propuesta abarca la diagramación de flujos de trabajo, pantallas clave, dashboard de monitoreo climático, gestión de parcelas y ejecución de contratos bajo el sistema de custodia *Escrow*, garantizando una navegación intuitiva, coherencia visual y una operativa eficiente para compradores  y productores agrícolas.
+La aplicación web reúne las tareas que agricultores y comerciantes realizan durante una temporada. El diseño considera la gestión de parcelas, los acuerdos, las evidencias, el monitoreo climático y la custodia, con una organización visual que facilite comprender el estado de cada operación.
 
 
 ### 4.4.1. Web Applications Wireframes
 
 
-Esta sección presenta los esquemas de baja y media fidelidad (wireframes) diseñados para las aplicaciones móviles del sistema, estructurados como base estructural y funcional previa al desarrollo de alta fidelidad.
+Los wireframes definen la distribución de las pantallas y sus controles antes del diseño de alta fidelidad. Los esquemas móviles priorizan las tareas de acceso, consulta de parcelas y monitoreo climático.
 
  <p align="center">
   <img src="./assets/chapter-04/wireframe_completo.png" alt="Descripción de la imagen" width="700">
@@ -1907,7 +1935,7 @@ Esta sección presenta los esquemas de baja y media fidelidad (wireframes) dise�
 
 ### 4.4.2. Web Applications Wireflow Diagrams
 
-**Alcance de las figuras:** estos wireflows describen la experiencia de diseño. La demo selecciona un rol y carga un perfil de prueba; no registra credenciales ni valida JWT. El flujo de firma dibujada y la activación financiera son objetivos del diseño. Los recorridos implementados se detallan al final de 4.4.4.
+Los wireflows relacionan las pantallas con las decisiones que toma el usuario al registrarse, publicar una parcela o formalizar un acuerdo. Representan la experiencia de diseño: la demo descrita selecciona un rol y carga un perfil de prueba, sin registrar credenciales ni validar JWT. La firma dibujada y la activación financiera corresponden al diseño objetivo.
 
 
 En esta sección se presentan los diagramas de **Wireflow**, los cuales combinan la estructura de los *wireframes* con la secuencia de un *user flow* para representar la interacción y el cambio de estado de la pantalla en cada paso de la navegación. 
@@ -1966,6 +1994,8 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 
 
 ### 4.4.3. Web Applications Mock-ups
+
+Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parcelas, perfil, contratos, bóveda y alertas climáticas. La propuesta permite revisar cómo se muestra la información que agricultores y comerciantes necesitan para gestionar una temporada.
 
 ##### 1. Sección de Registro de Usuario (Modal de Selección de Rol y Formulario)
 * **Descripción:** Disposición en contenedor modal centrado sobre rejilla de 6 columnas en modo oscuro que gestiona el alta de usuarios:
@@ -2046,7 +2076,7 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 
 ### 4.4.4. Web Applications User Flow Diagrams
 
-Las imágenes de Figma y los pasos siguientes describen la experiencia objetivo. El bloque «Flujos implementados en la demo» indica qué pantallas, datos y decisiones están en el código revisado.
+Los flujos describen las decisiones necesarias para publicar una parcela, formalizar un acuerdo y consultar el riesgo climático. Las figuras representan la experiencia objetivo; los recorridos de demostración detallan las pantallas, los datos y las decisiones disponibles en la versión revisada.
 
 
 En esta sección se presenta la propuesta formal de User Flows mapeados a partir de los diagramas de Wireflow previamente validados. Cada flujo integra los Mock-ups finales de alta fidelidad para representar la experiencia visual definitiva, definiendo con claridad tanto la ruta principal o esperada (Happy Path) como las decisiones y rutas de excepción (Unhappy Paths).
@@ -2158,7 +2188,7 @@ La SPA utiliza las operaciones de firma, verificación y liberación del servido
 
 ## 4.5. Web Applications Prototyping
 
-Prototipos de Figma para **Desktop** y **Mobile Web**: se puede hacer clic, hay hover/focus y se recorre el flujo. Siguen los user flows de 4.4.4. 
+Los prototipos de Figma permiten recorrer la propuesta de Allpatek en escritorio y navegador móvil antes de su implementación. Las interacciones de clic, enfoque y paso del cursor muestran cómo el usuario avanzaría entre las tareas de contratación, seguimiento y custodia.
 
 #### Criterios para las Decisiones de Interacción y Arquitectura de Información
 
@@ -2203,7 +2233,7 @@ A continuación, se presentan los enlaces y capturas de los videos explicativos 
 
 ## 4.6. Domain-Driven Software Architecture
 
-En Allpatek, el comerciante alquila una parcela por temporada y contrata el trabajo del agricultor. El modelo queda en los diagramas de esta sección: EventStorming, C4, clases y base de datos. El diseño sigue las decisiones de cada parte. Una parcela puede pasar a producción, un acuerdo junta las dos firmas y una evidencia se revisa. Cada regla tiene su contexto.
+La arquitectura organiza las responsabilidades que intervienen cuando un comerciante contrata una parcela y el trabajo agrícola de una temporada. Cada contexto reúne sus reglas de negocio, como el cambio de estado de una parcela, la aceptación de un acuerdo o la revisión de una evidencia.
 
 | Contexto | Módulo Angular | Paquete Spring | Responsabilidad |
 | :--- | :--- | :--- | :--- |
@@ -2220,7 +2250,7 @@ En Allpatek, el comerciante alquila una parcela por temporada y contrata el trab
 
 ### 4.6.1. Design-Level Event Storming
 
-El [Big Picture del capítulo II](#24-big-picture-event-storming) sigue la temporada desde la oferta de la parcela hasta el pago por el trabajo. Para pasar al nivel de diseño se descompuso el recorrido en decisiones. El **comando** pide hacer algo, el **agregado** comprueba la regla, el **evento** cuenta lo que ocurrió y la **consulta** muestra el resultado al usuario. Una **política** decide el siguiente paso al recibir un evento.
+El diseño descompone la temporada agrícola en decisiones y reglas. Los comandos solicitan operaciones, los agregados comprueban sus condiciones, los eventos registran lo ocurrido y las consultas entregan información al usuario. Las políticas describen las acciones previstas como respuesta a esos eventos.
 
 ![Figura 4.6.1. El ciclo de temporada del Big Picture y las decisiones que se detallan en este capítulo](assets/chapter-04/architecture/01c-season-lifecycle.png)
 
@@ -2252,7 +2282,7 @@ En el diseño objetivo el comerciante puede devolver la evidencia para correcci�
 
 ### 4.6.2. Software Architecture Context Diagram
 
-El agricultor ofrece la parcela y registra el trabajo. El comerciante contrata la temporada y revisa los hitos. En el centro del diagrama está Allpatek. A su alrededor aparecen los sistemas que aportan el pronóstico, el mapa, los videos y los destinos de notificación. La transferencia bancaria pertenece al diseño de negocio y sigue simulada en la aplicación.
+Allpatek conecta a los agricultores que ofrecen parcelas y registran su trabajo con los comerciantes que contratan la temporada y revisan sus avances. El diagrama ubica al producto y a los sistemas externos de pronóstico, mapas, videos y notificaciones. Las transferencias bancarias forman parte del diseño de negocio y permanecen simuladas en la aplicación.
 
 ![Figura 4.6.2. Allpatek, sus usuarios y los sistemas con los que interactúa](assets/chapter-04/architecture/02-context.png)
 
@@ -2260,7 +2290,7 @@ El agricultor ofrece la parcela y registra el trabajo. El comerciante contrata l
 
 ### 4.6.3. Software Architecture Container Diagrams
 
-La landing abre la SPA. El navegador solicita los recursos de negocio a la API y puede enviar avisos a n8n. Spring Security valida las peticiones protegidas antes de que lleguen a los módulos. Desde Spring salen la consulta de pronóstico a Open-Meteo y las operaciones JPA contra MySQL.
+La landing page dirige al usuario a la aplicación Angular, que consulta los recursos de negocio mediante la API. Spring Security valida las solicitudes protegidas, mientras el backend consulta los pronósticos de Open-Meteo y accede a MySQL mediante JPA. El navegador también puede enviar avisos a n8n.
 
 | Contenedor | Tecnología | Responsabilidad y conexión |
 | :--- | :--- | :--- |
@@ -2275,7 +2305,7 @@ La landing abre la SPA. El navegador solicita los recursos de negocio a la API y
 
 ### 4.6.4. Software Architecture Components Diagrams
 
-**API Java.** Los controladores delegan en servicios de aplicación. IAM consulta Profiles para identificar el perfil al autenticar. Alerts utiliza las fachadas de Profiles y Parcels. Escrow pregunta a Agreements por el comerciante. Esas llamadas son síncronas. La creación de perfil, la firma completa y la liberación de evidencia llegan a sus consumidores mediante eventos Spring dentro del mismo proceso.
+**API Java.** Los controladores reciben las solicitudes y delegan su ejecución en los servicios de aplicación. IAM consulta Profiles al autenticar, Alerts utiliza las fachadas de Profiles y Parcels, y Escrow consulta Agreements para identificar al comerciante. Estas llamadas son síncronas; la creación del perfil, la firma completa y la liberación de evidencias se comunican a sus consumidores mediante eventos Spring dentro del mismo proceso.
 
 ![Figura 4.6.4-A. Componentes y colaboraciones de la API Spring](assets/chapter-04/architecture/04-api-components.png)
 
@@ -2365,11 +2395,13 @@ Shared aporta los tipos de resultado, el publicador de eventos, el manejo de err
 
 ## 4.7. Software Object-Oriented Design
 
-Los diagramas se leen desde el **dominio**. Allí aparecen la parcela, el acuerdo o la evidencia y las reglas que les pertenecen. La capa de **aplicación** coordina cada operación, **interfaces** recibe la solicitud e **infraestructura** conecta el modelo con HTTP o la base de datos. En Angular, la pantalla delega el trabajo al store y el servicio HTTP adapta los datos de la API.
+El diseño parte de las entidades y las reglas que representan el trabajo agrícola, como la parcela, el acuerdo y la evidencia. La capa de aplicación coordina las operaciones, las interfaces reciben las solicitudes y la infraestructura conecta el modelo con HTTP y la base de datos. En Angular, las pantallas delegan en los stores y los servicios adaptan los datos de la API.
 
 Las figuras cubren los contextos del backend y los módulos correspondientes de Angular. IAM y Profiles comparten servicios del módulo `shared` únicamente en la webapp. La visibilidad se indica con `+` público, `-` privado y `#` protegido. Las dependencias y multiplicidades describen los miembros relevantes del recorrido. La landing es una página con funciones JavaScript y se detalla en 4.6.4-C.
 
 ### 4.7.1. Class Diagrams
+
+Los diagramas de clases muestran las entidades, sus relaciones y las operaciones que intervienen en la gestión de parcelas, acuerdos, custodia, evidencias, perfiles y alertas. La descripción distingue el modelo del backend de sus componentes correspondientes en Angular.
 
 #### Gestión de parcelas
 
@@ -2473,11 +2505,11 @@ Las figuras cubren los contextos del backend y los módulos correspondientes de 
 
 ## 4.8. Database Design
 
-El mapeo JPA de `82e8832` describe ocho tablas. Identidad añade `users`, `roles` y `user_roles`. Profiles se relaciona con la cuenta por coincidencia de correo. Seguimiento incorporó la referencia opcional `evidences.agreement_id`. Las lecturas de clima se calculan bajo demanda.
+La persistencia de Allpatek se describe a partir del mapeo JPA de la revisión `82e8832`, que reúne ocho tablas. IAM incorpora `users`, `roles` y `user_roles`; Profiles vincula la cuenta por coincidencia de correo y Seguimiento conserva la referencia opcional `evidences.agreement_id`. Las lecturas climáticas se calculan cuando se consultan.
 
 ### 4.8.1. Database Diagrams
 
-**Cómo leer el modelo.** La pata de cuervo significa «muchos», el círculo permite cero y la barra indica uno. `PK` indica clave primaria y `UQ`, unicidad. Las líneas continuas de IAM representan la asociación JPA de muchos a muchos mediante `user_roles`. Las discontinuas indican búsquedas por correo o identificadores escalares sin FK declarada entre contextos. El modelo se dedujo del código y de su estrategia de nombres.
+Los diagramas distinguen las claves primarias (`PK`), las restricciones de unicidad (`UQ`) y las relaciones entre datos. La pata de cuervo representa muchos registros, el círculo permite cero y la barra indica uno. Las líneas continuas muestran la asociación JPA de IAM mediante `user_roles`; las discontinuas representan búsquedas por correo o identificadores escalares sin claves foráneas declaradas entre contextos. El modelo se obtuvo del código y de su estrategia de nombres.
 
 ![Figura 4.8.1. Relaciones entre las ocho tablas del modelo MySQL](assets/chapter-04/architecture/20-database-overview.png)
 
@@ -2521,15 +2553,16 @@ La estrategia de Hibernate convierte `evidence` en `evidences`. La ruta REST con
 
 # Capítulo V: Product Implementation, Validation & Deployment
 
+El desarrollo de Allpatek se organiza en cuatro sprints que avanzan desde la landing page hasta la integración de la aplicación con los servicios del backend. Las evidencias reúnen la configuración del proyecto, los cambios de código, los despliegues y las observaciones obtenidas durante la validación con usuarios.
+
 ## 5.1. Software Configuration Management
 
 
-La gestión de la configuración del software en el proyecto garantiza el control de cambios, asegurando la integridad, trazabilidad y consistencia del código fuente. Asimismo, facilita la coordinación del trabajo en equipo entre las capas de frontend y backend mediante el uso de buenas prácticas de ingeniería de software y el control de versiones alineado a los principios de Domain-Driven Design (DDD). Este enfoque permite estructurar el desarrollo separando responsabilidades según el Lenguaje Ubicuo, los Contextos Delimitados y los modelos de dominio.
+El control de versiones y la configuración de los entornos permiten coordinar los cambios de Allpatek y conservar su trazabilidad. La organización de los repositorios, las convenciones del código y los procedimientos de publicación respaldan el trabajo conjunto del frontend y el backend.
 
 ### 5.1.1. Software Development Environment Configuration
 
-Para respaldar el ciclo de vida de la aplicación, el equipo seleccionó herramientas y entornos que optimizan la comunicación, diseño, desarrollo, despliegue y documentación. Estas soluciones garantizan un flujo de trabajo ágil y escalable sobre una arquitectura desacoplada basada en Angular y Java (Spring Boot) bajo la arquitectura DDD.
-Las herramientas se organizan según las principales actividades del ciclo de vida del software:
+El equipo utiliza herramientas de coordinación, diseño, desarrollo, despliegue y documentación para trabajar sobre los distintos productos de Allpatek. Los entornos de Angular y Java con Spring Boot respaldan la implementación de la aplicación y sus servicios.
 
 ### Project Management y Requirements Management
 
@@ -2571,7 +2604,7 @@ Las herramientas se organizan según las principales actividades del ciclo de vi
 
 
 
-Para llevar un control claro de los cambios y trabajar en equipo de forma ordenada, utilizamos **Git** para el control de versiones y **GitHub** como plataforma centralizada donde alojamos el código. 
+Git permite registrar los cambios de cada producto y GitHub reúne los repositorios del equipo. La organización de ramas, versiones y mensajes de commit facilita identificar qué se modificó e integrar el trabajo de los integrantes.
 
 Organizamos el proyecto en repositorios independientes según cada producto digital:
 
@@ -2638,7 +2671,7 @@ Escribimos los mensajes de commit de forma clara y uniforme para que cualquier m
 
 ### 5.1.3. Source Code Style Guide & Conventions
 
-Para garantizar la mantenibilidad, legibilidad y consistencia del código a lo largo del proyecto, el equipo adopta estándares de desarrollo y guías de estilo reconocidas por la industria para cada uno de los lenguajes utilizados. Toda la nomenclatura en el código fuente (nombres de variables, clases, métodos, funciones, interfaces, componentes, archivos y comentarios) se escribe exclusivamente en **inglés**.
+Las convenciones del código establecen una forma común de nombrar y organizar los componentes de Allpatek. Las variables, clases, métodos, funciones, interfaces, componentes, archivos y comentarios se escriben en **inglés**, con criterios específicos para cada lenguaje y tecnología.
 
 
 
@@ -2703,7 +2736,7 @@ Se adoptan la **Google Java Style Guide** y los estándares recomendados en **Sp
 
 ### 5.1.4. Software Deployment Configuration
 
-En esta sección el equipo especifica la configuración del despliegue de la solución, incluyendo los procedimientos necesarios para que, a partir de los repositorios de código fuente, se pueda realizar la publicación exitosa de los productos digitales que componen el sistema: Landing Page, Frontend Web Application y Web Services (Backend) junto con su Base de Datos.
+La configuración de despliegue describe cómo se publican la landing page, la aplicación Angular y los servicios del backend con su base de datos. Los procedimientos relacionan el código de los repositorios con los recursos y parámetros necesarios en cada entorno.
 
 La solución se encuentra estructurada bajo una arquitectura desacoplada, donde cada componente es desplegado de manera independiente utilizando plataformas especializadas en la nube, lo que permite mejorar la escalabilidad, disponibilidad y mantenimiento del sistema.
 
@@ -2815,7 +2848,7 @@ La landing enlaza la SPA. Los entornos Angular revisados apuntan al mock: JSON S
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
-Para consultar las evidencias de las tres primeras iteraciones:
+La implementación de Allpatek avanza desde la presentación pública del servicio hasta la gestión de parcelas, acuerdos, evidencias, pagos de demostración y clima. Los sprints reúnen la planificación, las tareas y las evidencias de desarrollo, ejecución y despliegue de cada iteración.
 
 | Sprint | Producto documentado | Backlog y tablero | Evidencia de ejecución | Colaboración |
 | :---: | :--- | :--- | :--- | :--- |
@@ -2825,10 +2858,11 @@ Para consultar las evidencias de las tres primeras iteraciones:
 
 ### 5.2.1. Sprint 1
 
-El Sprint 1 se enfocó en el desarrollo e implementación de la Landing Page de Allpatek, la cual constituye el primer punto de contacto con los usuarios potenciales. Su objetivo fue comunicar de manera clara la propuesta de valor del sistema centrada en el modelo Agro-as-a-Service y la agricultura por contrato. Durante este sprint, se integraron las secciones principales (presentación, funcionalidades, beneficios y llamadas a la acción) siguiendo los wireframes del Capítulo IV y priorizando estándares de usabilidad, diseño responsivo y consistencia visual.
+El Sprint 1 se centró en la landing page de Allpatek como primer punto de contacto con agricultores y comerciantes. El trabajo abarcó la presentación de la propuesta de valor, los servicios, los beneficios y los canales de contacto, con adaptación a dispositivos móviles.
 
 #### 5.2.1.1. Sprint Planning 1
 
+La planificación del Sprint 1 definió el trabajo necesario para presentar Allpatek mediante una landing page pública. Los acuerdos del equipo delimitaron las funciones informativas, su distribución y la organización de la entrega.
 
 <table>
   <tr>
@@ -2905,7 +2939,7 @@ La distribución del trabajo identifica con **L** a quien lidera cada aspecto y 
 #### 5.2.1.3. Sprint Backlog 1
 
 
-El **Sprint 1** tuvo como objetivo principal la maquetación, diseño responsivo, lógica de interacción y despliegue público de la **Landing Page estática e informativa de ALLPATEK**, la cual sirve como punto de contacto inicial para comunicar la propuesta de valor del modelo *Agro-as-a-Service* e incentivar la captación de productores agrícolas y compradores.
+El backlog del Sprint 1 reúne las tareas de diseño, maquetación, interacción y despliegue de la landing page. Las historias se orientan a comunicar el modelo Agro-as-a-Service y facilitar el contacto de agricultores y comerciantes interesados.
 
 Para la gestión y control del flujo de trabajo, las tareas se organizaron y monitorearon mediante **Trello**, en el tablero TerraNova utilizado para el Product Backlog y el Sprint 1.
 
@@ -2978,6 +3012,8 @@ A continuación se detalla la descomposición de las Historias de Usuario de la 
 
 #### 5.2.1.4. Development Evidence for Sprint Review
 
+Los commits del Sprint 1 registran la construcción de la landing page y permiten relacionar cada cambio con su repositorio, rama, autoría y fecha de integración.
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :---: | :---: | :---: | :--- | :--- | :---: |
 | allpatek-website | main | 3a8eb3fc0a4d5d77f5f11fc5858b905740023dea | feat:implementing the basic structure in html | Set up foundational HTML document with semantic boilerplate elements. | 07/09/2026 |
@@ -3019,7 +3055,7 @@ A continuación se detalla la descomposición de las Historias de Usuario de la 
 #### 5.2.1.5. Execution Evidence for Sprint Review
 
 
-Durante el desarrollo del **Sprint 1**, el equipo logró implementar y desplegar exitosamente la versión inicial de la **Landing Page de ALLPATEK**, la cual funciona como el primer punto de contacto e interacción con los clientes potenciales (Comercializadores y Agricultores). En esta iteración se completaron e integraron todas las secciones estratégicas planificadas en el Sprint Backlog, asegurando la consistencia del Design System, la adaptabilidad a dispositivos móviles (*Responsive Design*) y el cumplimiento de los estándares de accesibilidad visual y contraste.
+Las capturas y el video muestran la landing page implementada durante el Sprint 1. El recorrido presenta sus secciones informativas, la navegación y la adaptación visual utilizadas para comunicar el servicio a agricultores y comerciantes.
 
 A continuación se presenta la evidencia gráfica con las capturas de las principales secciones implementadas en el entorno público de ejecución:
 
@@ -3062,7 +3098,7 @@ Para profundizar en la revisión de la ejecución de este Sprint, el equipo prep
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
 
-Durante el **Sprint 1**, el trabajo del equipo se centró de manera exclusiva en el diseño, maquetación, adaptabilidad responsiva y despliegue del sitio web estático para la **Landing Page** de la plataforma **ALLPATEK** (desarrollada con HTML5, CSS3 y JavaScript).
+El Sprint 1 se dedicó a la landing page estática, desarrollada con HTML5, CSS3 y JavaScript. El alcance de servicios de esta iteración se presenta en relación con ese sitio informativo.
 
 Al tratarse de una solución estática e informativa en esta primera iteración, **no se contempló el desarrollo de un backend ni la creación de servicios web RESTful (APIs / endpoints)**. Por lo tanto, no aplica la inclusión de endpoints, contratos de API ni capturas de interacción en Swagger UI para esta entrega.
 
@@ -3071,7 +3107,7 @@ La implementación de los servicios web backend (*RESTful Web Services* en Java 
 
 #### 5.2.1.7. Software Deployment Evidence for Sprint Review
 
-En el Sprint 1 la **Landing Page** de ALLPATEK se publicó en **GitHub Pages**, desde la rama main y la carpeta raíz. GitHub asigna el dominio y el certificado HTTPS.
+La landing page del Sprint 1 se publicó en GitHub Pages desde la rama `main` y la carpeta raíz del repositorio. El servicio proporciona el dominio público y el certificado HTTPS para acceder al sitio.
 
 
 #### 1. Resumen del Proceso de Despliegue en GitHub Pages
@@ -3097,7 +3133,7 @@ Captura del panel de GitHub Pages con el sitio ya publicado:
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
 
-En el Sprint 1 el equipo TerraNova armó la Landing Page estática de ALLPATEK. Cada bloque de la página (header, hero, servicios, cómo funciona, testimonios, equipo, contacto, footer y planes) se hizo en su propia rama feature/* para poder avanzar en paralelo.
+El equipo distribuyó la landing page por bloques de interfaz: navegación, presentación, servicios, proceso, testimonios, equipo, contacto, pie de página y planes. Las ramas `feature/*` permitieron desarrollar esas partes en paralelo y reunirlas en la entrega del Sprint 1.
 
 Los commits siguen Conventional Commits, en inglés. Las ramas se iban integrando a main cuando cada sección quedaba lista.
 
@@ -3140,8 +3176,12 @@ En la siguiente tabla se resumen las actividades y entregables específicos asum
 
 
 ### 5.2.2. Sprint 2
+
+El Sprint 2 trasladó la propuesta de Allpatek a una primera aplicación web con gestión de parcelas, acuerdos, evidencias, custodia y clima. El frontend trabajó con una API simulada y con Open-Meteo para consultar los datos meteorológicos.
+
 #### 5.2.2.1. Sprint Planning 2
 
+La planificación del Sprint 2 organizó las tareas de la primera aplicación web y su conexión con la API simulada. La distribución del trabajo consideró las funciones que agricultores y comerciantes utilizan durante una temporada.
 
 <table>
   <tr>
@@ -3214,7 +3254,7 @@ La distribución del trabajo identifica con **L** a quien lidera cada aspecto y 
 
 #### 5.2.2.3. Sprint Backlog 2
 
-El objetivo principal del **Sprint 2** es implementar la primera versión de la aplicación web de **ALLPATEK**, con autenticación y perfiles, gestión de parcelas y contratos, evidencias de hitos, pagos Escrow y alertas climáticas. Las tareas de esta iteración integran el frontend con la Fake API y, para los datos climáticos, con Open-Meteo.
+El backlog del Sprint 2 reúne las tareas de acceso y perfiles, parcelas, contratos, evidencias, pagos de demostración y alertas climáticas. La iteración integra el frontend con la Fake API y utiliza Open-Meteo para obtener el pronóstico.
 
 **Historias cubiertas por las tareas del Sprint**
 
@@ -3231,7 +3271,7 @@ El objetivo principal del **Sprint 2** es implementar la primera versión de la 
 | US05 | Consulta de lecturas y alertas climáticas por parcela | 1 | T030, T031, T032, T033 |
 | **Total** | **9 historias** | **31 SP** | **33 tareas** |
 
-Los puntos de las historias se toman del Product Backlog (3.3). US05 no aparece con puntos en ese listado; se le asigna 1 punto, la misma estimación que tiene en el Sprint 4, porque sus tareas de alertas climáticas se completaron en este sprint. Las horas de las tareas se presentan por separado.
+Las estimaciones de las historias corresponden al Product Backlog; US05 conserva un punto en los sprints que incluyen alertas climáticas. Las horas de las tareas se presentan por separado.
 
 **Tablero de Control del Sprint 2 (Sprint Board)**
 
@@ -3312,7 +3352,7 @@ Los identificadores de tareas son locales a este Sprint. Estados: **To-Do** (pen
 
 #### 5.2.2.4. Development Evidence for Sprint Review
 
-Los identificadores enlazan a los commits del repositorio correspondiente. Los mensajes y las fechas de autor se contrastaron con GitHub; las fechas se expresan en hora de Lima (UTC-05:00). La descripción de cada cambio se conserva como explicación del informe.
+Los commits del Sprint 2 permiten seguir los cambios de la aplicación web y sus servicios de apoyo. Cada registro identifica el repositorio, la rama, el mensaje y la fecha de autor en hora de Lima (UTC-05:00).
 
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
@@ -3354,7 +3394,7 @@ Los identificadores enlazan a los commits del repositorio correspondiente. Los m
 
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
-
+Las vistas del Sprint 2 muestran cómo agricultores y comerciantes acceden a la aplicación, consultan parcelas y recorren los módulos de contratos, evidencias y custodia de demostración. Las capturas corresponden a la interfaz publicada con la Fake API.
 
 #### Vista 1: Pantalla de Inicio de Sesión (*Login*)
 La captura presenta los campos de correo electrónico y contraseña, los enlaces de recuperación y registro, y el selector de idioma EN/ES. La selección del rol Agricultor o Comerciante se muestra en el formulario de registro de la Vista 2. Esta evidencia corresponde a la interfaz publicada para el Sprint 2 con la Fake API.
@@ -3460,6 +3500,7 @@ La captura muestra el formulario de carga de evidencias para una parcela: selecc
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
+El contrato de la API simulada define los recursos que consume la primera aplicación web. Su documentación permite revisar las operaciones y los datos utilizados para gestionar parcelas, contratos, evidencias, pagos y alertas.
 
 ### 1. Introducción
 
@@ -3526,7 +3567,7 @@ En este Sprint se completó la especificación, documentación y despliegue del 
 
 
 
-Este documento detalla el procedimiento técnico, las configuraciones y las evidencias de despliegue para el ecosistema **Allpatek**. Se han publicado dos componentes independientes de forma automatizada mediante pipelines de CI/CD:
+La publicación del Sprint 2 comprende la API simulada y la aplicación Angular. Los procedimientos describen la configuración y el despliegue automatizado de ambos componentes en sus respectivos servicios de alojamiento:
 
 <table align="center" style="margin: 0 auto; text-align: center;">
   <thead>
@@ -3694,7 +3735,7 @@ Se realizó la comprobación final de acceso en vivo a la aplicación web, verif
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
 
-Durante el **Sprint 2** el equipo TerraNova implementó la **Web Application** (SPA Angular, repositorio allpatek-webapp) y el **Web Service / Fake API** (repositorio allpatek-platform-mock). La Landing Page quedó cerrada en el Sprint 1; en este sprint no se reabrió como producto, salvo el consumo de la misma organización de GitHub.
+Durante el Sprint 2, el equipo trabajó en la aplicación Angular del repositorio `allpatek-webapp` y en la API simulada de `allpatek-platform-mock`. La distribución por módulos permitió desarrollar los recorridos de agricultores y comerciantes sobre los recursos compartidos de esa iteración.
 
 
 
@@ -3730,7 +3771,12 @@ Todos los miembros del equipo tienen commits de implementación en la **Web Appl
 
 
 ### 5.2.3. Sprint 3
+
+El Sprint 3 se centró en los servicios del backend de Allpatek con Java, Spring Boot y MySQL. El trabajo organizó las operaciones de negocio, su persistencia y su documentación para preparar la integración con la aplicación web.
+
 #### 5.2.3.1. Sprint Planning 3
+
+La planificación del Sprint 3 delimitó la primera versión de los servicios internos de Allpatek. Las tareas se distribuyeron por contexto de negocio para construir los recursos que respaldan parcelas, acuerdos, evidencias, custodia y clima.
 
 <table>
   <tr>
@@ -3799,7 +3845,7 @@ La distribución del trabajo identifica con **L** a quien lidera cada aspecto y 
 
 #### 5.2.3.3. Sprint Backlog 3
 
-El objetivo principal del **Sprint 3** es publicar la **primera versión de los Web Services** internos en allpatek-platform (Java / Spring Boot / MySQL). El alcance de este Sprint Backlog es solo el backend: endpoints REST y  persistencia JPA.
+El backlog del Sprint 3 reúne las tareas para publicar la primera versión del backend en `allpatek-platform`. El alcance comprende las operaciones REST y la persistencia JPA con Java, Spring Boot y MySQL.
 
 
 **Historias cubiertas por las tareas del Sprint**
@@ -3816,7 +3862,7 @@ El objetivo principal del **Sprint 3** es publicar la **primera versión de los 
 | US05 | Consulta de lecturas y alertas climáticas por parcela | 1 | T028, T029, T030, T031 |
 | **Total** | **8 historias** | **26 SP** | **34 tareas** |
 
-Los puntos de las historias se toman del Product Backlog (3.3). US05 no aparece con puntos en ese listado; se le asigna 1 punto, la misma estimación que tiene en el Sprint 4, porque sus tareas de alertas climáticas se completaron en este sprint. Las horas de las tareas se presentan por separado.
+Las estimaciones de las historias corresponden al Product Backlog; US05 conserva un punto en los sprints que incluyen alertas climáticas. Las horas de las tareas se presentan por separado.
 
 #### Tablero de Control del Sprint 3 (Sprint Board)
 
@@ -3887,7 +3933,7 @@ Los identificadores T001, T002, etc. son locales a este Sprint. Los estados de s
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
-Los identificadores enlazan a los commits del repositorio correspondiente. Los mensajes y las fechas de autor se contrastaron con GitHub; las fechas se expresan en hora de Lima (UTC-05:00). La descripción de cada cambio se conserva como explicación del informe.
+Los commits del Sprint 3 registran la construcción de los contextos del backend. La relación de repositorios, ramas, mensajes y fechas de autor en hora de Lima (UTC-05:00) permite seguir el desarrollo de cada parte.
 
 En el Sprint 3 se implementó la primera versión de los Web Services en allpatek-platform (Java / Spring Boot). Cada bounded context del Sprint Backlog 3 tiene su rama feature/*; abajo se listan los commits de implementación de ese repositorio.
 
@@ -4038,7 +4084,7 @@ En el Sprint 3 se implementó la primera versión de los Web Services en allpate
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
-Repositorio allpatek-platform en GitHub: código fuente, commits y build con Maven.
+Las evidencias del Sprint 3 reúnen el código y los commits de `allpatek-platform`, junto con la construcción del backend mediante Maven. Su revisión permite reconocer la versión de servicios desarrollada en esta iteración.
 
 <p align="center">
   <img src="assets/chapter-05/imgrepositorio.png" alt="Repositorio allpatek-platform en GitHub" width="850" />
@@ -4077,7 +4123,7 @@ phpMyAdmin sobre allpatek-os: tablas agreements, evidence, parcels, profiles y w
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
-Los Web Services de este sprint (allpatek-platform) se documentaron con springdoc. La spec OpenAPI es la misma en local y en Render: si un endpoint aparece en Swagger, está en la API. Lo que cubre el sprint está en la matriz de abajo.
+Los servicios del Sprint 3 se documentaron con springdoc y OpenAPI. La especificación describe las rutas de la API y permite consultar sus operaciones desde Swagger, tanto en el entorno local como en el despliegue de Render.
 
 ### Entornos de servicio
 
@@ -4116,7 +4162,7 @@ Los Web Services de este sprint (allpatek-platform) se documentaron con springdo
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
-El backend del Sprint 3 ya corría en local, pero para la revisión hacía falta una URL que no dependiera de localhost. Lo subimos a Render con Docker, desde la rama develop, y lo conectamos a MySQL 8.4. El chequeo público es Swagger: si esa página carga, la API está arriba.
+El backend del Sprint 3 se publicó en Render mediante Docker desde la rama `develop`, con conexión a MySQL 8.4. El despliegue proporcionó una dirección pública para consultar la documentación Swagger y revisar los servicios fuera del entorno local.
 
 <table align="center" style="margin: 0 auto; text-align: center;">
   <thead>
@@ -4207,7 +4253,7 @@ El último commit de develop compiló la imagen, conectó a MySQL en Aiven por S
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
-En el Sprint 3 el trabajo pasó al backend: el repositorio allpatek-platform (Java, Spring Boot y MySQL). Cada integrante llevó su bounded context en una rama feature/* y, al cerrar, se integró a develop. Los commits siguen Conventional Commits en inglés, igual que en los sprints anteriores.
+En el Sprint 3, cada integrante desarrolló su contexto del backend en `allpatek-platform`, con Java, Spring Boot y MySQL. El trabajo se organizó en ramas `feature/*` y se integró en `develop`, conservando mensajes de commit en inglés con Conventional Commits.
 
 | Integrante | Usuario GitHub | allpatek-platform |
 | :--- | :---: | :--- |
@@ -4231,7 +4277,11 @@ Los cinco salen en Insights del repositorio. El pico de commits cae entre finale
 
 ### 5.2.4. Sprint 4
 
+El Sprint 4 incorpora la identidad y el acceso autenticado a los servicios de Allpatek y conecta la aplicación web con la API publicada. La integración considera los perfiles y los contextos de parcelas, acuerdos, custodia, evidencias y alertas.
+
 #### 5.2.4.1. Sprint Planning 4
+
+La planificación del Sprint 4 organiza la incorporación de usuarios, roles y autenticación, junto con la conexión de la aplicación al backend publicado. El objetivo es que los módulos trabajen con la identidad de la cuenta que inicia la sesión.
 
 <table>
   <tr>
@@ -4297,7 +4347,7 @@ La distribución del trabajo identifica con **L** a quien lidera cada aspecto y 
 
 #### 5.2.4.3. Sprint Backlog 4
 
-El objetivo principal del **Sprint 4** es incorporar la **gestión de identidad y acceso (IAM con JWT y perfiles)** en allpatek-platform y conectar la **Web App** al API publicado, de modo que los contextos de parcelas, acuerdos, custodia, evidencias y alertas operen con el usuario autenticado.
+El backlog del Sprint 4 reúne las tareas de identidad, autenticación JWT y perfiles en `allpatek-platform`, además de la conexión de la aplicación web con la API publicada. Las tareas vinculan los recursos de negocio con el usuario autenticado.
 
 <div align="center">
 
@@ -4349,7 +4399,7 @@ El objetivo principal del **Sprint 4** es incorporar la **gestión de identidad 
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
-En el Sprint 4 se implementó la gestión de identidad y acceso (IAM con JWT y perfiles) en allpatek-platform y su consumo desde la Web App (allpatek-webapp), junto con la integración de los bounded contexts de parcelas, acuerdos, custodia, evidencias y alertas con el usuario autenticado. Cada bounded context del Sprint Backlog 4 tiene su rama feature/*; abajo se listan los commits de implementación de ambos repositorios.
+Los commits del Sprint 4 registran la incorporación de identidad, autenticación JWT y perfiles en el backend y su consumo desde `allpatek-webapp`. Las ramas de implementación reúnen los cambios de parcelas, acuerdos, custodia, evidencias y alertas asociados al usuario autenticado.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :---: | :---: | :---: | :--- | :--- | :---: |
@@ -4402,7 +4452,7 @@ En el Sprint 4 se implementó la gestión de identidad y acceso (IAM con JWT y p
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-Las evidencias de este sprint incluyen la documentación OpenAPI del backend de Spring Boot publicado en `https://allpatek.proyectaconsultora.com` y la vista del catálogo en el frontend Angular desplegado en Netlify. Las capturas muestran una solicitud de autenticación, una consulta autenticada de perfil, una solicitud de registro de parcela y una consulta del catálogo.
+Las capturas del Sprint 4 muestran las solicitudes de autenticación, consulta de perfil, registro de parcela y consulta del catálogo. Corresponden al backend Spring Boot publicado en `https://allpatek.proyectaconsultora.com` y al catálogo de la aplicación Angular desplegada en Netlify.
 
 A continuación, se presentan las evidencias de ejecución de las principales vistas y endpoints implementados:
 
@@ -4428,7 +4478,7 @@ A continuación, se presentan las evidencias de ejecución de las principales vi
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
-La API de Allpatek cuenta con documentación OpenAPI 3.1 y Swagger UI. En el Sprint 4, el contrato de servicios incluye autenticación JWT, perfiles asociados a la cuenta, gestión de parcelas, firma de acuerdos, evidencias por hitos, billeteras de demostración y consultas climáticas.
+La documentación OpenAPI 3.1 y Swagger UI reúne las operaciones del Sprint 4 para autenticar cuentas y gestionar perfiles, parcelas, firmas de acuerdos, evidencias por hitos, billeteras de demostración y consultas climáticas. El contrato describe cómo la aplicación intercambia datos con esos servicios.
 
 <div align="center">
 
@@ -4520,7 +4570,7 @@ La respuesta exitosa (`200 OK`) de `GET /api/v1/parcels` se muestra en la [captu
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-El 26 de noviembre de 2026 a las 17:03 (hora de Lima), Allpatek puso en producción la versión `82e8832` del backend. El siguiente recorrido explica cómo el código de la rama `develop` llegó al servidor de Proyecta y cómo la aplicación web pudo comunicarse con esa versión.
+La versión `82e8832` del backend se publicó en el servidor de Proyecta el 26 de noviembre de 2026 a las 17:03, hora de Lima. El proceso de despliegue describe cómo se preparó, activó y comprobó esa versión y cómo la aplicación web se comunica con ella.
 
 **Preparación del servidor**
 
@@ -4561,7 +4611,7 @@ Para repetirlo, se configuran una contraseña local y una clave de firma como in
 
 
 
-En el Sprint 4 el trabajo pasó al backend: el repositorio allpatek-platform (Java, Spring Boot y MySQL). Cada integrante llevó su bounded context en una rama feature/* y, al cerrar, se integró a develop. Los commits siguen Conventional Commits en inglés, igual que en los sprints anteriores.
+El trabajo del Sprint 4 conectó los cambios de identidad y de los contextos del backend con su consumo desde la aplicación web. Los integrantes organizaron sus aportes en ramas de implementación y documentaron los cambios mediante commits en los repositorios de Allpatek.
 
 
 
@@ -4579,15 +4629,11 @@ En el Sprint 4 el trabajo pasó al backend: el repositorio allpatek-platform (Ja
 
 ## 5.3. Validation Interviews
 
-Entrevistas de validación con los dos segmentos (agricultor familiar y comerciante urbano), sobre la Landing Page y la aplicación web.
+Las sesiones de validación recogen la experiencia de agricultores familiares y comerciantes urbanos al revisar la landing page y la aplicación web. Sus observaciones permiten evaluar la comprensión de la propuesta, los recorridos y las dificultades de uso.
 
 ### 5.3.1. Diseño de Entrevistas
 
-El proceso de validación se estructuró mediante entrevistas semiestructuradas divididas en cuatro bloques metodológicos:
-1. **Apertura y Consentimiento:** Presentación del equipo, explicación del propósito académico y solicitud de autorización para la grabación en video.
-2. **Preguntas Básicas de Perfilamiento:** Registro de datos demográficos y rol/ocupación de los participantes.
-3. **Tareas Guiadas / User Flows:** Interacción directa con la Landing Page y los prototipos interactivos.
-4. **Cuestionario de Validación:** Evaluación de 12 preguntas por segmento orientadas a medir usabilidad, propuesta de valor y confianza.
+Las guías de validación combinan la presentación y el consentimiento, las preguntas de perfil, las tareas de uso y la valoración de la experiencia. Los recorridos se adaptan al agricultor y al comerciante para conocer cómo interpretan el servicio y sus funciones.
 
 
 ### A. Guía de Validación — Segmento 1: Agricultores Familiares
@@ -4673,7 +4719,7 @@ El proceso de validación se estructuró mediante entrevistas semiestructuradas 
 
 ### 5.3.2. Registro de Entrevistas
 
-Las fichas mantienen los datos de identificación y actividad registrados en la sección 2.2.2. Las capturas de validación se obtienen directamente de las grabaciones actuales y se identifican con el nombre del archivo y el instante capturado.
+Los registros reúnen los datos de los participantes, las grabaciones, las capturas y sus apreciaciones sobre Allpatek. La organización por segmento permite reconocer qué aspectos generan confianza y cuáles dificultan la contratación o el seguimiento del cultivo.
 
 #### Evidencia audiovisual sobre la percepción de la plataforma
 
@@ -4971,7 +5017,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
 
 
 
-En esta sección se evalúan las sesiones de validación del Sprint 3 según heurísticas de **usabilidad**, **arquitectura de información** y **diseño inclusivo**, con el formato del Anexo D del enunciado del trabajo final. El equipo TerraNova actuó como auditor. Los clientes de la sesión son los participantes de 5.3.2 que ya cuentan con resumen de validación: **Gustavo Adolfo Suyo** (agricultor familiar), **Irma Barreto Castro** y **César Hugo Egocheaga** (comerciantes urbanos).
+La evaluación examina la usabilidad, la organización de la información y el diseño inclusivo a partir de las sesiones de validación del Sprint 3. TerraNova actuó como equipo auditor y aplicó el formato del Anexo D del enunciado a las observaciones de Gustavo Adolfo Suyo, Irma Barreto Castro y César Hugo Egocheaga.
 
 
 <div style="color:#1a365d;">
@@ -5152,7 +5198,7 @@ Mantener el acceso con cuenta propia. No volver al perfil de muestra.
 
 ## 5.4. Video About-the-Product
 
-Video **About-the-Product**: demo de Allpatek (catálogo de parcelas, clima, aceptaciones y bóveda de pagos). La custodia que se ve es de demostración; pagos reales y envíos van aparte.
+El video presenta el recorrido de Allpatek por el catálogo de parcelas, la información climática, las aceptaciones del acuerdo y la bóveda de pagos. Los movimientos de custodia corresponden a una demostración; el producto no realiza pagos bancarios reales ni gestiona envíos.
 
 
 <div align="center">
@@ -5178,28 +5224,29 @@ Video **About-the-Product**: demo de Allpatek (catálogo de parcelas, clima, ace
 
 ## Conclusiones
 
+Las entrevistas de validación muestran que agricultores y comerciantes comprenden el valor de relacionarse de forma directa y disponer de acuerdos más claros. Los agricultores valoraron el respaldo de los pagos y el seguimiento de su trabajo; los comerciantes destacaron la necesidad de conocer costos, cantidades, plazos y origen de la producción. Estas apreciaciones respaldan la pertinencia del problema abordado, aunque la conectividad rural y la información disponible siguen condicionando la experiencia de uso.
 
+La arquitectura organiza Allpatek en una landing page, una aplicación Angular y una API Spring Boot con MySQL. Los contextos de identidad, perfiles, parcelas, acuerdos, evidencias, custodia y clima separan responsabilidades y permiten relacionar las funciones con las tareas de cada usuario. La documentación OpenAPI y las evidencias de despliegue facilitan la consulta de los servicios y la identificación de las versiones revisadas.
 
-Allpatek conecta a agricultores familiares con comerciantes urbanos durante la temporada de cultivo. El comerciante reserva la parcela y el agricultor recibe su pago por etapas, a medida que se cumplen los cuatro hitos: preparación del suelo, siembra, desarrollo del cultivo y cosecha. Así, el pago se asocia al trabajo validado.
+El flujo de negocio propuesto vincula la custodia de fondos con la revisión del trabajo agrícola en cuatro hitos: preparación del suelo, siembra, desarrollo del cultivo y cosecha. La versión documentada utiliza saldos y movimientos de demostración. La acreditación simulada al comerciante tras liberar una evidencia no equivale a un desembolso bancario al agricultor; la integración financiera real forma parte de la evolución del producto.
 
-La landing page explica el modelo por hitos y deja al pie los Términos y Condiciones y la Política de Privacidad. En la aplicación, cada usuario entra con su propia cuenta, publica o contrata, firma el acuerdo, sube evidencias y revisa las alertas climáticas de su parcela. La bóveda muestra el dinero reservado para cada hito. En esta versión, los movimientos de dinero son de prueba.
+La validación aporta indicios favorables sobre la claridad de los acuerdos, la trazabilidad y la previsibilidad que plantean las hipótesis Lean UX. Sin embargo, no acredita todavía las metas de formalizar 150 contratos en ocho meses, superar el 60 % de renovación ni alcanzar el ahorro del 25 % para los comerciantes. Esos criterios requieren seguimiento durante la operación del servicio, mientras las observaciones de uso permiten priorizar mejoras de conectividad, legibilidad y detalle de la oferta.
 
-Las sesiones de validación con agricultores y comerciantes dejaron observaciones concretas que el equipo ya incorporó, como que cada persona use su propia cuenta. El trabajo se repartió entre los integrantes a lo largo de los cuatro sprints.
-
-
+El trabajo de los cinco integrantes se organizó a lo largo de cuatro sprints, con aportes a los repositorios y al informe. La distribución por componentes y contextos permitió avanzar desde la presentación del modelo hasta la integración de la aplicación con servicios autenticados. Los registros de versiones, las tareas y los commits conservan la trazabilidad de ese trabajo colaborativo.
 
 ## Recomendaciones
 
-
-* Integrar una pasarela de pago para que la bóveda mueva dinero real entre comerciantes y agricultores.
-
-* Ampliar las sesiones de validación con agricultores y comerciantes, en campo y en la ciudad, para seguir afinando el flujo.
-
+- Priorizar las mejoras detectadas en la validación: optimizar el envío de fotografías con conexión limitada, mejorar la legibilidad en campo y completar la información de cantidades, costos, plazos y transporte. Comprobar cada ajuste con agricultores y comerciantes antes de considerarlo resuelto.
+- Ampliar la validación en ambos segmentos y contrastar la comprensión de los acuerdos, las evidencias y los pagos. Registrar los resultados de las tareas para comparar la experiencia antes y después de cada mejora.
+- Definir el flujo financiero real con un proveedor de pagos, incluyendo el destinatario de cada desembolso y las condiciones de liberación. Verificar su correspondencia con los hitos y acuerdos antes de habilitar movimientos de dinero real.
+- Repetir los recorridos completos de la aplicación con cuentas de agricultor y comerciante, desde la autenticación hasta la consulta de evidencias y custodia. Relacionar los resultados con las versiones desplegadas del frontend y del backend.
+- Preparar la evolución operativa con pruebas de carga, seguimiento de errores y comprobaciones de recuperación de la aplicación y de MySQL. Utilizar estos resultados para ajustar los recursos del despliegue a la demanda del servicio.
+- Dar seguimiento a los criterios de éxito del modelo —contratos formalizados, renovación, tiempo de contratación y ahorro— durante la operación con usuarios. Utilizar las observaciones y los resultados medidos para actualizar las prioridades del Product Backlog.
 
 
 # Video About-the-Team
 
-Video **About-the-Team**: el equipo TerraNova cuenta quién hizo qué en Allpatek (web, DDD, n8n) y cómo se repartió el trabajo.
+El video reúne la experiencia de trabajo de TerraNova en Allpatek, las responsabilidades de sus integrantes y la coordinación del desarrollo web, la arquitectura de dominio y los flujos con n8n.
 
 <div align="center">
     
@@ -5235,9 +5282,11 @@ Tambet, H., & Stopnitzky, Y. (2021). Climate adaptation and conservation agricul
 
 # Anexos
 
+Los anexos reúnen los recursos de consulta del proyecto: repositorios, productos publicados, tableros, artefactos de diseño, grabaciones y cuentas de prueba.
+
 ## Anexo A. Registros de Participación del Equipo (Participant Performance Report)
 
-Registros de participación del equipo **TerraNova** por entrega:
+Los identificadores de los reportes de participación de TerraNova se organizan por entrega para facilitar su consulta junto con la documentación del proyecto.
 
 <div align="center">
 
@@ -5254,7 +5303,7 @@ Registros de participación del equipo **TerraNova** por entrega:
 
 ## Anexo B. Repositorios de Código Fuente y Control de Versiones
 
-Repositorios del proyecto **ALLPATEK**:
+Los repositorios de Allpatek reúnen el informe, la landing page, la aplicación web y el backend. Cada enlace permite consultar el código y el historial del producto correspondiente.
 
 <div align="center">
 
@@ -5272,7 +5321,7 @@ Repositorios del proyecto **ALLPATEK**:
 
 ## Anexo C. Enlaces de Despliegue en Entornos de Operación (Cloud Deployments)
 
-Enlaces de los productos digitales de **ALLPATEK**:
+Los enlaces de despliegue permiten acceder a la landing page, la aplicación web y la documentación de los servicios publicados de Allpatek.
 
 <div align="center">
 
@@ -5292,7 +5341,7 @@ Enlaces de los productos digitales de **ALLPATEK**:
 
 ## Anexo D. Gestión del Proyecto y Product Backlog (Trello)
 
-Tableros del Product Backlog y de los Sprints 1, 2, 3 y 4:
+Los tableros de Trello reúnen el Product Backlog y el seguimiento de los cuatro sprints. Permiten consultar las historias y las tareas organizadas durante el desarrollo de Allpatek.
 
 <div align="center">
 
@@ -5309,7 +5358,7 @@ Tableros del Product Backlog y de los Sprints 1, 2, 3 y 4:
 
 ## Anexo E. Artefactos de Descubrimiento y Diseño (Miro y Figma)
 
-Enlaces a los tableros y prototipos utilizados en las etapas de descubrimiento, modelado y diseño de la solución:
+Los tableros y prototipos reúnen los modelos de descubrimiento, las decisiones de diseño y los recorridos propuestos para agricultores y comerciantes.
 
 <div align="center">
 
@@ -5330,7 +5379,7 @@ Referencias dentro del informe: [Lean UX Canvas](#1224-lean-ux-canvas), [Big Pic
 
 ## Anexo F. Videos de Entrevistas (Needfinding)
 
-Registros en video de las entrevistas realizadas a los segmentos objetivo durante la etapa de Needfinding:
+Las grabaciones documentan las entrevistas iniciales con agricultores y comerciantes y permiten consultar las experiencias que sustentan el conocimiento de ambos segmentos.
 
 <div align="center">
 
@@ -5348,7 +5397,7 @@ Registros en video de las entrevistas realizadas a los segmentos objetivo durant
 
 ## Anexo G. Videos de Prototipos y Evidencias de Sprint
 
-Videos de navegación de los prototipos y evidencia de ejecución del Sprint 1:
+Las demostraciones permiten recorrer los prototipos de escritorio y móvil y consultar la evidencia audiovisual de ejecución del Sprint 1.
 
 <div align="center">
 
@@ -5364,7 +5413,7 @@ Videos de navegación de los prototipos y evidencia de ejecución del Sprint 1:
 
 ## Anexo H. Videos de Validación, Producto y Equipo
 
-Videos de validación de la aplicación y videos institucionales sobre el producto y el equipo:
+Las grabaciones reúnen las sesiones de validación y las presentaciones de Allpatek y TerraNova para facilitar la consulta de la experiencia de usuarios y equipo.
 
 <div align="center">
 
