@@ -149,6 +149,9 @@
 | TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Retiro de US15, US18 y US27 del backlog; no están en la demo |
 | TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Conclusiones y recomendaciones en lenguaje de producto |
 | TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Retiro de TS05, US17 y SP01 del backlog; US09 como depósito de demostración |
+| TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Actualicé la arquitectura del Capítulo IV y expliqué en 5.2.4.7 cómo se activó y verificó la versión del backend en Proyecta. |
+| TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Corregí el desbordamiento de la Landing y el formulario de tarjeta de la Web App. Revisé ambas interfaces en español e inglés entre 320 y 1440 px. |
+| TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Preparé el arranque local de la API y MySQL con Docker Compose y comprobé la bóveda y su relación con perfiles, contratos y evidencias mediante pruebas automatizadas. |
 
 
 ## Project Report Collaboration Insights
