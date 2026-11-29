@@ -4610,39 +4610,36 @@ En el Sprint 4 se implementó la gestión de identidad y acceso (IAM con JWT y p
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
-**Versión desplegada y entorno**
+El 26 de noviembre de 2026 a las 17:03 (hora de Lima), Allpatek puso en producción la versión `82e8832` del backend. El siguiente recorrido explica cómo el código de la rama `develop` llegó al servidor de Proyecta y cómo la aplicación web pudo comunicarse con esa versión.
 
-El backend del Sprint 4 se desplegó en el servidor de Proyecta el **26/11/2026 a las 17:03:11 (Lima)**. En la revisión del 28/11, el registro de despliegue y la versión en ejecución coincidieron en el commit [`82e8832` de `develop`](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/82e8832d1e70498ea183aa661af5b27a3f9924e4). [Ficha de verificación del servidor y publicaciones](assets/chapter-05/sprint-04-deployment-devops.txt)
+**Preparación del servidor**
 
-| Producto | Entorno y evidencia del Sprint 4 |
-| --- | --- |
-| API y base de datos | Java 27 y Spring Boot 4.1.2 sobre Ubuntu 24.04. PM2 reportó el proceso en línea y Nginx sirvió la API por HTTPS. Una consulta de solo lectura confirmó ocho tablas en MySQL 8.0.46. |
-| Aplicación web | Netlify respondió HTTP 200. El JavaScript publicado apunta a la API de Proyecta y el servidor aceptó la consulta previa del navegador desde el origen de Netlify (CORS). Queda pendiente identificar el commit del frontend en el panel de Netlify y comprobar un inicio de sesión de extremo a extremo. [Abrir la aplicación](https://terranova-allpatek.netlify.app/) |
-| Landing page | GitHub Pages registró el despliegue exitoso del commit `359cf77` el 27/11/2026 a las 15:52:59 (Lima). La página respondió HTTP 200 y enlaza a la aplicación web. [Abrir la landing](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) · [Ejecución de GitHub Actions](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website/actions/runs/46066535458) |
+Antes de automatizar los despliegues, el equipo preparó un servidor Ubuntu con Java 27 para ejecutar la API y una base MySQL dedicada para guardar los datos de Allpatek. Configuró **PM2** para administrar el proceso de Java y **Nginx** para recibir las solicitudes HTTPS del dominio público y reenviarlas a la API. La configuración de producción, incluidos los datos de conexión a MySQL, quedó en el servidor, en una carpeta compartida por las versiones. Así, cada actualización del código puede usar la misma base de datos.
 
-**Cómo llegó la versión al servidor**
+**Cómo se publicó la versión del Sprint 4**
 
-1. El servidor revisa `develop` cada minuto. Cuando detectó el cambio, preparó una carpeta independiente para esa versión.
-2. Maven ejecutó **45 pruebas** con el perfil de pruebas y H2. El registro del despliegue indicó cero fallos, errores u omisiones. Después, Maven empaquetó el JAR.
-3. El proceso activó el nuevo JAR, reinició la aplicación con PM2 y comprobó la respuesta de OpenAPI. El registro marcó el despliegue como completado. La reversión a la versión anterior está configurada y queda pendiente comprobarla mediante una prueba controlada.
+1. **Detectar el cambio.** Cada minuto, una tarea programada del servidor consulta el identificador del último commit de `develop` en GitHub y lo compara con el que está en ejecución. Si coinciden, termina la revisión. Cuando detectó la versión `82e8832`, inició el despliegue. Un bloqueo impide que la siguiente revisión arranque otro despliegue mientras el primero sigue en curso.
 
-Las capturas de Render y Aiven de la sección 5.2.3.7 corresponden al Sprint 3. Para este sprint, la comprobación del backend corresponde al servidor de Proyecta.
+2. **Preparar la nueva versión.** El servidor descargó el código en una carpeta propia, identificada por fecha y commit. La API siguió atendiendo solicitudes con la versión anterior mientras se preparaba la nueva. El proceso guardó la ubicación de la versión activa para poder recuperarla si algo fallaba.
 
-**Comprobación pública del backend · 28/11/2026**
+3. **Probar y empaquetar.** Maven ejecutó las pruebas antes de activar el cambio. Las pruebas de integración usaron H2, una base temporal para ensayar operaciones sin afectar los datos de producción. Las **45 pruebas pasaron**. Después, Maven generó el **JAR**, el archivo que Java ejecuta para iniciar Allpatek. El proceso comprobó que el archivo tuviera contenido y que incluyera la biblioteca que la aplicación usa para registrar errores.
 
-Durante la revisión se consultaron por HTTPS tres recursos de Allpatek. La especificación publicada documentó 19 rutas e incluyó la firma del agricultor, la verificación y liberación de evidencias y la consulta de alertas.
+4. **Activar la versión.** En el servidor, `current` es un enlace que indica qué carpeta contiene la versión activa. El proceso cambió ese enlace a la nueva carpeta en una sola operación y pidió a PM2 que reiniciara únicamente el proceso de Allpatek. Al arrancar, Java tomó el JAR recién preparado y cargó la configuración de producción para conectarse a MySQL.
 
-| Recurso | Resultado observado entre las 14:19:09 y las 14:19:11 (Lima) |
-| --- | --- |
-| [Swagger UI](https://allpatek.proyectaconsultora.com/swagger-ui/index.html) | HTTP 200 después de la redirección. El navegador mostró la documentación de Allpatek Platform. |
-| [Especificación OpenAPI](https://allpatek.proyectaconsultora.com/v3/api-docs) | HTTP 200. El documento indicó OpenAPI 3.1.0 y versión de la API `0.0.1-SNAPSHOT`. |
-| [Ruta de salud](https://allpatek.proyectaconsultora.com/health) | HTTP 401 al consultar sin credenciales. La respuesta confirma que el servidor atendió la solicitud. El estado de salud de la aplicación quedó sin verificar por esta vía. |
+5. **Comprobar que la API arrancó.** Desde el propio servidor, el proceso solicitó `/v3/api-docs`, la ruta donde la API publica la descripción de sus operaciones. La comprobación admite varios intentos porque Java tarda unos segundos en arrancar. Cuando la ruta respondió correctamente, el servidor guardó el commit y la hora del despliegue. En la revisión del 28 de noviembre también se abrió Swagger desde el dominio público. Esa segunda comprobación permitió verificar que una solicitud externa llegaba a la aplicación a través de Nginx y HTTPS.
 
-[Registro de las tres consultas con fecha, hora y respuesta](assets/chapter-05/sprint-04-deployment-http.json)
+6. **Recuperar la versión anterior si falla la activación.** Si la nueva API no llega a responder, el procedimiento vuelve a apuntar `current` a la carpeta anterior, reinicia Allpatek con PM2 y comprueba de nuevo la API. Esta recuperación corresponde a la aplicación. Restaurar datos de MySQL requeriría un procedimiento distinto. En el despliegue del 26 de noviembre la comprobación fue satisfactoria y la recuperación quedó como mecanismo previsto.
 
-[![Swagger UI de Allpatek en producción, con los recursos de usuarios, tokens y perfiles.](assets/chapter-05/sprint-04-swagger-publico.png)](assets/chapter-05/sprint-04-swagger-publico.png)
+**Cómo llega el usuario a la versión publicada**
 
-*Figura 5.2.4.7.1. Documentación pública del backend observada durante la revisión del Sprint 4.*
+El usuario entra a la landing publicada en GitHub Pages y desde allí abre la aplicación web alojada en Netlify. Por ejemplo, cuando la aplicación necesita consultar parcelas, el navegador envía una solicitud HTTPS al dominio de Proyecta. Nginx la entrega al backend, que verifica la autenticación antes de consultar MySQL y devolver el resultado al navegador. Durante la revisión se comprobó que la aplicación publicada apuntaba a ese dominio y que el servidor autorizaba al navegador a comunicarse desde Netlify en la consulta previa de permisos (CORS). Quedó pendiente probar el recorrido completo con una cuenta e identificar el commit exacto del frontend desplegado. [Landing page](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) · [Aplicación web](https://terranova-allpatek.netlify.app/)
+
+<details>
+<summary>Ver evidencia del despliegue del Sprint 4</summary>
+
+[Registro de la versión publicada](assets/chapter-05/sprint-04-deployment-devops.txt) · [Comprobaciones HTTP](assets/chapter-05/sprint-04-deployment-http.json) · [Captura de Swagger en producción](assets/chapter-05/sprint-04-swagger-publico.png)
+
+</details>
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
