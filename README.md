@@ -152,6 +152,9 @@
 | TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Actualicé la arquitectura del Capítulo IV y expliqué en 5.2.4.7 cómo se activó y verificó la versión del backend en Proyecta. |
 | TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Corregí el desbordamiento de la Landing y el formulario de tarjeta de la Web App. Revisé ambas interfaces en español e inglés entre 320 y 1440 px. |
 | TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Preparé el arranque local de la API y MySQL con Docker Compose y comprobé la bóveda y su relación con perfiles, contratos y evidencias mediante pruebas automatizadas. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de enlaces internos e índice; ajuste de la referencia de contraste WCAG AA; corrección de rótulos, imagen del frontend y descripciones de evidencias de Swagger del Sprint 4. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la hipótesis de alertas climáticas a partir del supuesto funcional existente y de la introducción de Student Outcome 3 indicada en el enunciado. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Revisión del informe con la rúbrica de TB2: corrección de una nota obsoleta, cierre de formato HTML, incorporación de textos alternativos y unificación de la descripción de los cuatro hitos agrícolas. |
 
 
 ## Project Report Collaboration Insights
@@ -197,7 +200,7 @@ Repositorios del proyecto:
 
 | Integrante | Tareas Asignadas |
 |---|---|
-| Atauje Barreto, Alexander Sebastián | Capítulo I completo: Introduction, Startup Profile (Startup Description, Team Member Profiles), Solution Profile (Background & Problematic, Lean UX Process: Problem Statements, Assumptions, Hypothesis Statements, Lean UX Canvas), Target Segments. Alineación del Alcance General del Proyecto (Contratación Digital, Seguimiento de Hitos/Trazabilidad y Conexión Directa entre Actores). Maquetación e implementación web de las secciones Services (HTML5 & CSS Grid Layout) y Milestones / How It Works (HTML5 & CSS Layout) de la Landing Page. Modularización de estilos, refactorización y gestión de ramas en GitHub (feature/services, feature/how-it-works). Responsable del área alerts-management en el desarrollo de la solución para la entrega TB1. Elaboración del material de exposición, grabación del video de presentación del equipo/producto y correcciones del informe. TB2: corrección de los enlaces de Trello y de la evidencia visual de los Sprints 1, 2 y 3, revisión de la trazabilidad entre historias y tareas, y verificación de los commits documentados en frontend y backend. Actualización del Lean UX Canvas de Miro y de su imagen en el informe, alineados con los problemas, supuestos e hipótesis del Capítulo I. Actualización de los enlaces de About the Team en su sección y en el Anexo H. Documentación de los servicios del Sprint 4 en 5.2.4.6, con autenticación JWT, matriz de operaciones, esquemas y respuestas de la API. |
+| Atauje Barreto, Alexander Sebastián | Capítulo I completo: Introduction, Startup Profile (Startup Description, Team Member Profiles), Solution Profile (Background & Problematic, Lean UX Process: Problem Statements, Assumptions, Hypothesis Statements, Lean UX Canvas), Target Segments. Alineación del Alcance General del Proyecto (Contratación Digital, Seguimiento de Hitos/Trazabilidad y Conexión Directa entre Actores). Maquetación e implementación web de las secciones Services (HTML5 & CSS Grid Layout) y Milestones / How It Works (HTML5 & CSS Layout) de la Landing Page. Modularización de estilos, refactorización y gestión de ramas en GitHub (feature/services, feature/how-it-works). Responsable del área alerts-management en el desarrollo de la solución para la entrega TB1. Elaboración del material de exposición, grabación del video de presentación del equipo/producto y correcciones del informe. TB2: corrección de los enlaces de Trello y de la evidencia visual de los Sprints 1, 2 y 3, revisión de la trazabilidad entre historias y tareas, y verificación de los commits documentados en frontend y backend. Actualización del Lean UX Canvas de Miro y de su imagen en el informe, alineados con los problemas, supuestos e hipótesis del Capítulo I. Actualización de los enlaces de About the Team en su sección y en el Anexo H. Documentación de los servicios del Sprint 4 en 5.2.4.6, con autenticación JWT, matriz de operaciones, esquemas y respuestas de la API. Corrección de referencias internas y descripciones de evidencias conforme al enunciado de TB2. |
 | Egocheaga Suyo, Miguel Angel | Domain-Driven Software Architecture (Chapter 4.6), Design-Level EventStorming, Software Architecture Context, Container and Component Diagrams, Software Object-Oriented Design, Class Diagrams, Database Design and Database Diagrams; Landing Page Header/Navbar and Hero Section implementation, responsive styles and navigation behavior (HTML5, CSS3 and JavaScript). TB1: desarrollo del bounded context escrow-payments de la aplicación web (bóveda, depósito y seguimiento de desembolsos por hito). AV2: desarrollo de escrow-payments en el backend (allpatek-platform), con el agregado Wallet, persistencia JPA, endpoints GET/POST /api/v1/wallets y PUT /api/v1/wallets/{id}, y el tag escrow en Swagger. En el TB2 contrasté los diagramas con el código, corregí la navegación móvil y el formulario de tarjeta, y probé el flujo que une perfiles, firmas, evidencias y saldo de demostración. También documenté cómo revisar el despliegue público y cómo reproducir la API con MySQL en local. |
 | Orellana Rodríguez, Mel Andree | Style Guidelines, General Style Guidelines, Web Style Guidelines, Information Architecture, Organization Systems, Labeling Systems, SEO Tags and Meta Tags, Searching Systems, Navigation Systems, Landing Page UI Design, Landing Page Wireframe, Landing Page Mock-up, Web Applications UX/UI Design, Web Applications Wireframes, Web Applications Wireflow Diagrams, Web Applications Mock-ups, Web Applications User Flow Diagrams, Web Applications Prototyping, Desarrollo del bounded context Shared, Desarrollo del bounded context agreements-management, Desarrollo de la estructura de Aplicación Web, Despliegue del Mock API en Azure, Correcciones en el Product Backlog, About the Product (reseñas positivas), About the Team (fotos de reuniones), Sprint 3, Sprint Planning 4, Team Collaboration Insights, Development Evidence for Sprint Review, Actualización de tableros Trello (Sprints 1-4), Redacción de Sprint Goals y desglose de Sprint Backlogs |
 | Vera Solsol, Nayely Macarena | Impact Mapping, User Stories y Product Backlog (Chapter 3), así como la elaboración de los Sprint Backlogs 1, 2 y 3. Desarrollo del bounded context tracking-evidence de la aplicación web (capas de dominio, infraestructura, aplicación y presentación). Desarrollo e implementación integral del bounded context tracking-evidence en el backend (allpatek-platform), incluyendo sus capas de dominio, aplicación, infraestructura y la exposición de endpoints REST (/api/v1/evidence) para la gestión y trazabilidad de evidencias por hito. Documentación de la implementación del bounded context tracking-evidence en el backend y registro detallado de sus commits correspondientes al Sprint 3. Elaboración de la presentación (PPT) del proyecto, desarrollo de entrevistas y correcciones del report.|
@@ -242,6 +245,9 @@ Repositorios del proyecto:
 
 ## Tabla de Contenidos
 
+* <a href="#registro-de-versiones-del-informe">Registro de Versiones del Informe</a>
+* <a href="#project-report-collaboration-insights">Project Report Collaboration Insights</a>
+* <a href="#student-outcome-3">Student Outcome 3</a>
 * <a href="#capítulo-i-introducción">Capítulo I: Introducción</a>
   * <a href="#11-startup-profile">1.1. Startup Profile</a>
     * <a href="#111-descripción-de-la-startup">1.1.1. Descripción de la Startup</a>
@@ -350,11 +356,10 @@ Repositorios del proyecto:
     * <a href="#533-evaluaciones-según-heurísticas">5.3.3. Evaluaciones según heurísticas</a>
   * <a href="#54-video-about-the-product">5.4. Video About-the-Product</a>
 * <a href="#conclusiones-y-recomendaciones">Conclusiones y Recomendaciones</a>
-* <a href="#video-app-validation">Video App Validation</a>
+* <a href="#532-registro-de-entrevistas">Videos de validación</a>
 * <a href="#video-about-the-team">Video About the Team</a>
-* <a href="#glosario">Glosario</a>
+* <a href="#25-ubiquitous-language">Glosario (Ubiquitous Language)</a>
 * <a href="#bibliografía">Bibliografía</a>
-* <a href="#anexos">Anexos</a>
 
 
 
@@ -371,6 +376,12 @@ Repositorios del proyecto:
   * [I. Usuarios de Prueba](#anexo-i-usuarios-de-prueba)
 
 # Student Outcome 3
+
+El curso contribuye al cumplimiento del Student Outcome ABET:
+ABET – EAC - Student Outcome 3
+
+Criterio: Capacidad de comunicarse efectivamente con un rango de audiencias.
+En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
 
 <div align="center">
   <table style="width:100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px;">
@@ -440,7 +451,7 @@ Repositorios del proyecto:
             <li><b>AV2 - Vera Solsol, Nayely Macarena:</b> Redacté los artefactos de gestión ágil (Capítulo 3: Impact Mapping, User Stories y Product Backlog) y la documentación técnica del bounded context tracking-evidence (frontend y backend en allpatek-platform, incluyendo los endpoints REST /api/v1/evidence), además de mantener el registro detallado de commits del Sprint 3 y las correcciones del reporte formal.</li>
             <li><b>AV2 - Egocheaga Suyo, Miguel Angel:</b> Documenté el bounded context escrow-payments en el backend. Dejé el agregado Wallet, la tabla wallets y los endpoints GET/POST /api/v1/wallets y PUT /wallets/{id} para consultar el monto de demostración y la tarjeta. También puse el tag escrow en Swagger y completé mis filas AV2 en el Registro de Versiones.</li>
             <li><b>TB2 - Egocheaga Suyo, Miguel Angel:</b> Para el docente describí en la sección 5.2.4.7 el recorrido de una versión desde develop hasta la consulta pública. Para quien deba ejecutar la demo dejé en el README de Platform los pasos para levantar la API y MySQL y comprobar la respuesta. En ambos casos distinguí el saldo de demostración de un desembolso bancario.</li>
-            <li><b>TB2 - Atauje Barreto, Alexander Sebastián:</b> Corrección y actualización del Capítulo I según la retroalimentación del docente, incluyendo la traducción al español de los enunciados del problema y las nueve hipótesis, la mejora de los supuestos Lean UX y la ampliación de información sobre la custodia Escrow, los pagos por hitos, las evidencias agrícolas, las alertas climáticas y la trazabilidad. Asimismo, se mejoró la redacción y coherencia del informe, registrando los cambios mediante commits descriptivos en GitHub. En la revisión del 26/11/2026 se documentaron respuestas HTTP y límites de acceso de los anexos, se distinguieron evidencias históricas de comprobaciones nuevas y se registraron los casos del Sprint 4 que aún requieren ejecución y capturas.</li>
+            <li><b>TB2 - Atauje Barreto, Alexander Sebastián:</b> Corrección y actualización del Capítulo I según la retroalimentación del docente, incluyendo la traducción al español de los enunciados del problema y las nueve hipótesis, la mejora de los supuestos Lean UX y la ampliación de información sobre la custodia Escrow, los pagos por hitos, las evidencias agrícolas, las alertas climáticas y la trazabilidad. Asimismo, se mejoró la redacción y coherencia del informe, registrando los cambios mediante commits descriptivos en GitHub. En la revisión del 26/11/2026 se documentaron respuestas HTTP y límites de acceso de los anexos, se distinguieron evidencias históricas de comprobaciones nuevas y se registraron los casos del Sprint 4 que aún requieren ejecución y capturas.</li> Además se corrigieron los enlaces internos, los rótulos de capturas y las descripciones de respuestas de Swagger para mantener la coherencia entre el texto y las evidencias del informe.
             <li><b>TB2 - Raymundo Villarroel, Abigail Nadhim:</b> Redacción de los Términos y Condiciones y la Política de Privacidad de la Landing Page en español e inglés, y de la sección de Anexos del informe (repositorios, enlaces de despliegue, Trello, artefactos, videos y usuarios de prueba), además de la estructura del Sprint 4, con commits descriptivos para perfiles técnicos y de negocio.</li>
            <li><b>TB2 - Orellana Rodríguez, Mel Andree:</b> Redacción de documentación técnica y de gestión del proyecto (especificaciones de arquitectura, contratos de servicio en OpenAPI, Sprint Plannings, Sprint Backlogs y evidencias de desarrollo) dirigida al equipo y audiencia académica, así como elaboración de Sprint Goals, guías de validación y contenidos informativos de la plataforma redactados en lenguaje claro y orientado al negocio para agricultores familiares y comerciantes urbanos.</li>
           </ul>
@@ -601,7 +612,7 @@ Outcomes de usuario (segmentos de 1.3):
 
 #### 1.2.2.2. Lean UX Assumptions
 
-Los supuestos salen de los problemas y outcomes de 1.2.2.1, y de los dos segmentos. Mientras no los desmintamos en campo, los damos por ciertos.
+Los supuestos salen de los problemas y outcomes de 1.2.2.1, y de los dos segmentos. Estos supuestos están sujetos a validación con ambos segmentos.
 
 **Supuestos de negocio**
 
@@ -675,8 +686,6 @@ Los supuestos salen de los problemas y outcomes de 1.2.2.1, y de los dos segment
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-Cada hipótesis une un outcome con una solución: *creemos que lograremos [resultado] si [quién] puede [hacer X] mediante [la plataforma]*. Hay nueve, de catálogo a trazabilidad.
-
 **Hipótesis 1: Catálogo de parcelas y temporadas**
 
 Creemos que lograremos un incremento del 25 % en la tasa de conversión de visitantes a reservas de parcelas si los comerciantes urbanos pueden acceder a información transparente y comparable sobre la ubicación de las parcelas, los tipos de cultivo, la duración de las temporadas y los costos de producción, mediante un catálogo digital que facilite la búsqueda y evaluación de las alternativas disponibles.
@@ -712,6 +721,10 @@ Creemos que lograremos un ahorro de al menos el 25 % para los comerciantes urban
 **Hipótesis 9: Registro de trazabilidad del origen agrícola**
 
 Creemos que lograremos disponer de registros completos de trazabilidad en al menos el 80 % de las temporadas agrícolas finalizadas si los comerciantes urbanos pueden consultar información verificable sobre el origen y desarrollo de los productos contratados, mediante un registro digital que integre los datos de la parcela, el agricultor responsable, las evidencias de los hitos agrícolas y la fecha de cosecha.
+
+**Hipótesis 10: Alertas climáticas para la prevención de riesgos agrícolas**
+
+Creemos que lograremos una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas si los agricultores familiares pueden identificar condiciones climáticas adversas y tomar decisiones preventivas durante la temporada agrícola, mediante un sistema de alertas climáticas basado en información meteorológica de sus parcelas.
 
 #### 1.2.2.4. Lean UX Canvas
 
@@ -800,10 +813,10 @@ Llevar a cabo un análisis competitivo es clave para reconocer oportunidades y r
     <tr>
     <td rowspan="3" class="sub">PERFIL</td>
     <td rowspan="2" class="sub">Overview</td>
-    <td> Allpatek <img src="./assets/chapter-02/logo-startup-terranova.jpg" width="160"></td>
-    <td> Agromercado (MIDAGRI) <img src="./assets/chapter-02/agromercado.jpg" width="140"></td>
-    <td> VeryAgro <img src="./assets/chapter-02/veryagro.jpg" width="140"></td>
-    <td> Procesadora Perú <img src="./assets/chapter-02/procesadora-peru.jpg" width="140"></td>
+    <td> Allpatek <img src="./assets/chapter-02/logo-startup-terranova.jpg" alt="TerraNova" width="160"></td>
+    <td> Agromercado (MIDAGRI) <img src="./assets/chapter-02/agromercado.jpg" alt="Agromercado" width="140"></td>
+    <td> VeryAgro <img src="./assets/chapter-02/veryagro.jpg" alt="VeryAgro" width="140"></td>
+    <td> Procesadora Perú <img src="./assets/chapter-02/procesadora-peru.jpg" alt="Procesadora Perú" width="140"></td>
 </tr>
     <tr>
         <td>Modelo Agro-as-a-Service (AaaS): el comerciante alquila una parcela y contrata la labor del agricultor por una temporada, con formalización contractual y notificaciones automatizadas.</td>
@@ -1028,7 +1041,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Duración | 09:28 |
 | URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG">Video Evidencia</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-agricultor-2.png" alt="Captura de la entrevista a Gustavo Adolfo Suyo" width="300"></div> |
-| **Resumen de la entrevista** | Entrevista realizada a Gustavo Adolfo Suyo, agricultor de 48 años del distrito de Yauyos. Indicó que cultiva paltas en una parcela de aproximadamente 1000 m². El enlace del video se incorporará cuando esté disponible. |
+| **Resumen de la entrevista** | Entrevista realizada a Gustavo Adolfo Suyo, agricultor de 48 años del distrito de Yauyos. Indicó que cultiva paltas en una parcela de aproximadamente 1000 m². |
 
 
 
@@ -1049,7 +1062,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Inicio de la entrevista | 00:00 |
 | Duración | 7:27 |
 | URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F">Video evidencia</a> |
-| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-1.png" width="300"></div> |
+| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-1.png" alt="Captura de la entrevista a Irma Barreto Castro" width="300"></div> |
 | **Resumen de la entrevista** | Irma Barreto, dueña y administradora de un pequeño restaurante familiar, comentó que actualmente compra frutas y verduras principalmente a proveedores conocidos, mercados mayoristas y mediante pedidos por WhatsApp. Sus principales dificultades son la variación frecuente de precios, la incertidumbre sobre la calidad y frescura de los productos y la falta de información sobre su origen. Mostró interés en conocer directamente al agricultor, la ubicación de la parcela y el avance de los cultivos antes de realizar una compra. También consideró atractiva la posibilidad de pagar por adelantado una temporada a un precio fijo, siempre que exista un contrato claro y garantías de cumplimiento. Para Irma, las notificaciones sobre el progreso de los cultivos y la fecha estimada de cosecha serían útiles, prefiriendo WhatsApp como principal medio de comunicación. Además, señaló que confiaría más en la plataforma si los agricultores estuvieran verificados, existieran calificaciones de otros comerciantes y se ofrecieran mecanismos de respaldo ante incumplimientos. En general, la entrevista evidencia que el comerciante busca reducir la incertidumbre en precio, calidad, origen y cumplimiento, además de contar con un proceso de compra directo, rápido y transparente. |
 
 #### Entrevista 2: César Hugo Egocheaga
@@ -1086,7 +1099,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Inicio de la entrevista | 00:00 |
 | Duración | 9:40 |
 | URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ">Video evidencia</a> |
-| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-3.png" width="300"></div> |
+| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-3.png" alt="Captura de la entrevista a Carolin Solsol" width="300"></div> |
 | **Resumen de la entrevista** | La entrevista realizada a Carolin, dueña de un restaurante familiar en Lima, revela que realiza sus compras de insumos agrícolas principalmente por WhatsApp con proveedores de confianza, valorando más la calidad y la seguridad que el costo más bajo. Sus principales dolores de cabeza son la inestabilidad semanal de los precios, la incertidumbre sobre la frescura y peso de la mercadería, y los retrasos en las entregas. Ante una posible aplicación de compra directa al agricultor o modelos de precios fijos por temporada, se mostraría interesada siempre y cuando la plataforma garantice transparencia, verificación de identidad de los productores, soporte ante problemas y un canal de comunicación ágil como WhatsApp. |
 
 ### 2.2.3. Análisis de entrevistas
@@ -1173,7 +1186,7 @@ Los Empathy Maps se elaboraron en UXPressia a partir de las entrevistas a Gustav
 ### User Agricultor:
 
 <p align="center">
-  <img src="./assets/chapter-02/user-agricultor-empathy.png" width="600">
+  <img src="./assets/chapter-02/user-agricultor-empathy.png" alt="Empathy Map del agricultor Gustavo Adolfo Suyo" width="600">
 </p>
 
 Gustavo es un agricultor de 48 años de Yauyos que cultiva paltas en una parcela de aproximadamente 1000 m². Necesita cuidar su cultivo sin perderlo por un evento climático, encontrar comprador antes de que la cosecha pierda calidad y cerrar la temporada con un ingreso estable. Hoy se informa del clima por radio y por comentarios de otros agricultores, y vende a intermediarios que fijan el precio el día de la entrega. Sus esfuerzos principales son no poder anticipar heladas o sequías, depender de intermediarios sin poder de negociación y no tener garantía de que el pago se cumpla. Sus ganancias esperadas son recibir una alerta anticipada, tener un ingreso predecible y vender sin intermediarios. Siente incertidumbre por depender del clima y del comprador, y desconfía de formalizar acuerdos digitales que no maneja del todo.
@@ -1181,7 +1194,7 @@ Gustavo es un agricultor de 48 años de Yauyos que cultiva paltas en una parcela
 ### User Comprador Urbano:
 
 <p align="center">
-  <img src="./assets/chapter-02/user-comprador-empathy.png" width="600">
+  <img src="./assets/chapter-02/user-comprador-empathy.png" alt="Empathy Map de la compradora urbana Irma Barreto Castro" width="600">
 </p>
 
 Irma es una mujer de 40 años que administra un restaurante familiar en La Molina y compra entre 30 y 40 kg de frutas y verduras por semana. Necesita conseguir insumos frescos sin quedarse sin stock, mantener un costo predecible y confirmar que lo que recibe corresponde a lo acordado. Hoy contacta a varios proveedores por WhatsApp para comparar precio y disponibilidad, revisa el pedido a simple vista y anota en una hoja de cálculo cuánto gastó. Sus esfuerzos principales son la variación de precios entre semanas, no poder verificar el origen del producto y no tener respaldo formal más allá del chat. Sus ganancias esperadas son un costo fijo por temporada, verificar de forma remota el origen y el avance, y un acuerdo respaldado formalmente. Piensa si el proveedor realmente va a entregar lo que promete y siente desconfianza al no poder verificar el origen.
@@ -1239,7 +1252,7 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 | Direct Production Cost (Costo Directo de Producción) | Costo que paga el comprador al contratar la temporada, equivalente al costo de producción sin intermediarios. |
 | Escrow Custody (Custodia Escrow) | Bóveda financiera donde se retienen los fondos depositados por el comprador, liberándose de forma progresiva conforme se cumplen los hitos de la temporada. |
 | Field Evidence (Evidencia de Campo) | Registro fotográfico georreferenciado y fechado del estado del cultivo, utilizado para verificar el cumplimiento de un hito. |
-| Milestone (Hito) | Etapa predefinida del ciclo de la temporada (firma del contrato, siembra, desarrollo del cultivo, validación de cosecha, entrega final) que determina cuándo se libera una porción de los fondos en custodia Escrow. |
+| Milestone (Hito) | Una de las cuatro etapas del ciclo agrícola (preparación del suelo, siembra, desarrollo del cultivo y cosecha) que determina cuándo se libera una porción de los fondos en custodia Escrow. |
 | Plot (Parcela) | Unidad de tierra agrícola registrada en la plataforma, disponible para ser contratada por un comprador durante una temporada. |
 | Production Plan (Plan de Producción) | Modalidad de suscripción (Básico, Pro o Empresarial) que define cuántas parcelas puede gestionar un comprador y qué funcionalidades de seguimiento y alertas tiene disponibles. |
 | Progress Notification (Notificación de Avance) | Mensaje automatizado que informa al comprador sobre hitos de siembra, cuidado y fecha estimada de cosecha de su parcela contratada. |
@@ -1256,7 +1269,7 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 
 ## 3.1. User Stories
 
-Las historias salen de las personas, la task matrix y los journeys de 2.3. Van en formato Como / quiero / para, con Given–When–Then. EP06 es la landing; EP01–EP05, la app. TS01–TS04 son las URLs y verbos HTTP del API (**REST/HATEOAS**).
+Las historias salen de las personas, la task matrix y los journeys de 2.3. Van en formato Como / quiero / para, con Given–When–Then. EP06 es la landing; EP01–EP05, la app. TS01–TS04 describen las operaciones del API REST, con sus URLs, verbos HTTP y criterios de aceptación.
 
 ## Epics
 
@@ -1743,7 +1756,7 @@ En esta sección se presentan y explican los diseños de alta fidelidad (*mock-u
 
 #### 2. Principios de Diseño, Accesibilidad y Diseño Inclusivo (WCAG)
 
-* **Relación de Contraste:** Todos los elementos de texto y componentes interactivos cumplen con el estándar WCAG AAA, asegurando un contraste mínimo de $4.5:1$ para texto regular y $3:1$ para títulos y elementos gráficos sobre fondos claros u oscuros.
+* **Relación de Contraste:** El diseño toma como referencia los umbrales de contraste de texto de [WCAG AA](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): un mínimo de $4.5:1$ para texto regular y $3:1$ para texto grande.
 * **Adaptabilidad Responsive:**
   * **Desktop:** Layout de 12 columnas con márgenes laterales amplios que aprovechan la pantalla panorámica sin dispersar la lectura.
   * **Mobile:** Layout de 4 columnas con apilamiento vertical fluido. Los menús horizontales se contraen en un cajón desplegable (*Drawer*) de fácil alcance táctil.
@@ -2002,7 +2015,7 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 
 ##### 7. Sección de Bóveda de Pagos (Custodia Financiera Escrow)
 * **Descripción:** Panel de control para la gestión de custodia y liberación progresiva de fondos vinculados a contratos activos:
-  * **Métricas Financieras Generales:** Tarjetas superiores con KPIs de monto total custodias, fondos liberados y saldos pendientes de aprobación.
+  * **Métricas Financieras Generales:** Tarjetas superiores con KPIs del monto total en custodia, fondos liberados y saldos pendientes de aprobación.
   * **Línea de Tiempo de Hitos:** Flujo secuencial de 4 etapas (*Suelo*, *Siembra*, *Desarrollo*, *Cosecha*) con conectores y badges de estado (*Completado*, *En Revisión*, *Bloqueado*).
 
 <p align="center">
@@ -2034,7 +2047,7 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 * **User Goal:** Publicar una nueva parcela en el catálogo para ponerla a disposición de comerciantes, garantizando la carga correcta de datos técnicos, coordenadas GPS y fotos del terreno.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow01.png" width="800" />
+  <img src="assets/chapter-04/UserFlow01.png" alt="Flujo de registro y publicación de una parcela agrícola" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -2058,7 +2071,7 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 * **User Goal:** Revisar y firmar digitalmente un contrato de arrendamiento agrícola para proceder al bloqueo e inicio de la custodia de fondos en la Bóveda de Pagos.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow02.png" width="800" />
+  <img src="assets/chapter-04/UserFlow02.png" alt="Flujo de formalización y firma del contrato de temporada" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -2081,7 +2094,7 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 * **User Goal:** Evaluar las métricas ambientales de sus parcelas y revisar detalles de alertas críticas para tomar decisiones preventivas sobre sus cultivos.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow03.png" width="800" />
+  <img src="assets/chapter-04/UserFlow03.png" alt="Flujo de consulta del monitoreo climático y las alertas" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -2846,7 +2859,7 @@ El Sprint 1 se enfocó en el desarrollo e implementación de la Landing Page de 
   </tr>
   <tr>
     <td colspan="5">Sprint 1 Goal</td>
-    <td colspan="8"><strong>Nuestro enfoque está en dar a conocer la propuesta de producción agrícola garantizada de Allpatek y sus planes comerciales. Creemos que esto aporta credibilidad y claridad comercial a agricultores y comerciantes urbanos. Esto se confirmará cuando el 100 % de los visitantes puedan comparar los planes y solicitar una propuesta en menos de 3 pasos.</td>
+    <td colspan="8"><strong>Nuestro enfoque está en dar a conocer la propuesta de producción agrícola garantizada de Allpatek y sus planes comerciales. Creemos que esto aporta credibilidad y claridad comercial a agricultores y comerciantes urbanos. Esto se confirmará cuando el 100 % de los visitantes puedan comparar los planes y solicitar una propuesta en menos de 3 pasos.</strong></td>
   </tr>
   <tr>
     <td colspan="5">Sprint 1 Velocity</td>
@@ -4631,27 +4644,27 @@ En el Sprint 4 se implementó la gestión de identidad y acceso (IAM con JWT y p
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-Durante el presente Sprint se consolidó la integración completa (*end-to-end*) entre el frontend desarrollado en Angular (desplegado en Netlify) y los servicios RESTful del backend en Spring Boot desplegados en producción (`https://allpatek.proyectaconsultora.com`). Se implementaron y validaron los módulos de autenticación mediante JWT, gestión de perfiles de agricultores y comerciantes, y el ciclo de vida completo (CRUD) de parcelas agrícolas. Asimismo, se verificó que los registros persistidos en la base de datos relacional desde la API se rendericen dinámicamente en la interfaz de usuario con soporte bilingüe (ES/EN).
+Las evidencias de este sprint incluyen la documentación OpenAPI del backend de Spring Boot publicado en `https://allpatek.proyectaconsultora.com` y la vista del catálogo en el frontend Angular desplegado en Netlify. Las capturas muestran una solicitud de autenticación, una consulta autenticada de perfil, una solicitud de registro de parcela y una consulta del catálogo.
 
 A continuación, se presentan las evidencias de ejecución de las principales vistas y endpoints implementados:
 
 - **Arquitectura de Endpoints RESTful en Producción (Swagger UI):** Vista general de la documentación interactiva OpenAPI con los controladores implementados para gestión de usuarios (`Users`), emisión de tokens JWT (`Tokens`), perfiles (`Profiles`), roles (`Roles`), billetera en custodia (`escrow`) y gestión de parcelas (`parcels`).
- <img src="assets/chapter-05/swagger-mod-06.png" alt="swagger-mod-06" width="900" />
+  <img src="assets/chapter-05/swagger-mod-06.png" alt="Documentación Swagger de usuarios, tokens, perfiles, roles y billeteras" width="900" />
 
-- **Validación de Autenticación (`POST /api/v1/tokens`):** Prueba de integración del servicio de inicio de sesión mediante credenciales de usuario (`username` y `password`) para la validación de formato y emisión del token de acceso Bearer.
- <img src="assets/chapter-05/swagger-mod-01.png" alt="swagger-mod-06" width="900" />
+- **Solicitud de Autenticación (`POST /api/v1/tokens`):** La captura registra una respuesta `500 Internal Server Error`. El detalle de la respuesta indica un error de análisis del JSON por un carácter de control sin escapar en la solicitud.
+  <img src="assets/chapter-05/swagger-mod-01.png" alt="Solicitud POST de tokens con respuesta HTTP 500 y detalle del error de análisis JSON" width="900" />
 
 - **Consulta de Perfil Autenticado (`GET /api/v1/profiles/me`):** Verificación de respuesta exitosa (`200 OK`) retornando los datos del perfil activo del agricultor autenticado mediante cabecera `Authorization: Bearer`.
- <img src="assets/chapter-05/swagger-mod-02.png" alt="swagger-mod-06" width="900" />
+  <img src="assets/chapter-05/swagger-mod-02.png" alt="Consulta GET del perfil autenticado con respuesta HTTP 200" width="900" />
 
 - **Registro de Parcelas Agrícolas (`POST /api/v1/parcels`):** Envío de payload estructurado en formato JSON con información agronómica (área, coordenadas geográficas, tipo de suelo, costo de campaña y cultivos) para la creación de nuevas parcelas en la plataforma.
- <img src="assets/chapter-05/swagger-mod-03.png" alt="swagger-mod-06" width="900" />
+  <img src="assets/chapter-05/swagger-mod-03.png" alt="Cuerpo JSON de la solicitud de registro de una parcela en Swagger" width="900" />
 
 - **Listado de Parcelas Persistidas (`GET /api/v1/parcels`):** Validación de respuesta exitosa (`200 OK`) devolviendo el arreglo de parcelas almacenadas en el servidor (`PA-01`, `PA-02`, entre otras) listas para ser consumidas por la aplicación cliente.
- <img src="assets/chapter-05/swagger-mod-05.png" alt="swagger-mod-06" width="900" />
+  <img src="assets/chapter-05/swagger-mod-05.png" alt="Consulta GET de parcelas con respuesta HTTP 200 y colección JSON" width="900" />
 
-- **Vista Principal de Gestión de Parcelas Agrícolas (Frontend):** Interfaz web implementada en Angular donde el usuario con rol *Agricultor* visualiza, administra, edita y publica sus parcelas registradas (*Quinua Organica Junin*, *Cafe Especial Villa Rica* y *Maiz Blanco Urubamba*) sincronizadas en tiempo real con el backend.
- <img src="assets/chapter-05/swagger-mod-05.png" alt="swagger-mod-06" width="900" />
+- **Vista Principal de Gestión de Parcelas Agrícolas (Frontend):** Interfaz web implementada en Angular donde el usuario con rol *Agricultor* visualiza sus parcelas registradas (*Quinua Organica Junin*, *Cafe Especial Villa Rica* y *Maiz Blanco Urubamba*), con controles para publicar, editar y eliminar parcelas.
+  <img src="assets/chapter-05/swagger-mod-04.png" alt="Panel Angular del agricultor con tres parcelas y controles de gestión" width="900" />
 
 
 
@@ -4676,7 +4689,7 @@ El registro de cuentas (`POST /api/v1/users`) y el inicio de sesión (`POST /api
 
 Los cuerpos de las solicitudes utilizan `Content-Type: application/json` y aceptan la cabecera opcional `Accept-Language` para definir el idioma de las respuestas (`es` o `en`). Los parámetros `id` y `userId` se envían como variables de ruta (*path parameters*), mientras que la consulta climática identifica al propietario automáticamente desde la sesión autenticada.
 
-**REST y HATEOAS**
+**Recursos y acciones REST**
 
 Las URLs son recursos bajo `/api/v1` (`/users`, `/tokens`, `/parcels`, `/agreements`, `/evidence`, `/wallets`). GET lista, POST crea, PUT actualiza, DELETE borra. Las acciones cuelgan del recurso (`POST /tokens`, `GET /profiles/me`, `POST /agreements/{id}/farmer-signature`, `POST /evidence/{id}/verify`), no de rutas tipo `/auth/login`.
 
@@ -4744,7 +4757,7 @@ El contrato de registro de cuentas define `201 Created` para la creación, `400 
 
 Para `GET /alerts`, OpenAPI especifica `200 OK` con una colección de lecturas meteorológicas, `400 Bad Request` si una parcela tiene coordenadas no válidas, `401 Unauthorized` por falta de autenticación, `404 Not Found` si la cuenta no tiene perfil, `502 Bad Gateway` ante una respuesta meteorológica externa no válida y `503 Service Unavailable` si el proveedor meteorológico no está disponible.
 
-Ejemplo de respuesta exitosa (`200 OK`) al consultar el catálogo de parcelas mediante `GET /api/v1/parcels`:
+La respuesta exitosa (`200 OK`) de `GET /api/v1/parcels` se muestra en la [captura de Swagger de la sección 5.2.4.5](assets/chapter-05/swagger-mod-05.png). El cuerpo contiene una colección JSON de parcelas con sus identificadores, propietarios, nombres, ubicación, cultivos y costos de campaña.
 
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
@@ -4964,7 +4977,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     </tr>
     <tr>
       <td align="center">Fuente del perfil</td>
-      <td align="center"><a href="#entrevista-[N]-rosa-flores">Entrevista inicial de Rosa Flores</a></td>
+      <td align="center"><a href="#entrevista-1-rosa-flores">Entrevista inicial de Rosa Flores</a></td>
     </tr>
   </tbody>
 </table>
@@ -5399,7 +5412,7 @@ Video **About-the-Product**: demo de Allpatek (catálogo de parcelas, clima, ace
 
 
 
-Allpatek conecta a agricultores familiares con comerciantes urbanos durante la temporada de cultivo. El comerciante reserva la parcela y el agricultor recibe su pago por etapas, a medida que se cumplen los hitos: firma del contrato, siembra, desarrollo, cosecha y entrega. Así, el pago se asocia al trabajo validado.
+Allpatek conecta a agricultores familiares con comerciantes urbanos durante la temporada de cultivo. El comerciante reserva la parcela y el agricultor recibe su pago por etapas, a medida que se cumplen los cuatro hitos: preparación del suelo, siembra, desarrollo del cultivo y cosecha. Así, el pago se asocia al trabajo validado.
 
 La landing page explica el modelo por hitos y deja al pie los Términos y Condiciones y la Política de Privacidad. En la aplicación, cada usuario entra con su propia cuenta, publica o contrata, firma el acuerdo, sube evidencias y revisa las alertas climáticas de su parcela. La bóveda muestra el dinero reservado para cada hito. En esta versión, los movimientos de dinero son de prueba.
 
