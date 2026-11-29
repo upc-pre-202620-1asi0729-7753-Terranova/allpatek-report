@@ -133,11 +133,11 @@ El registro reúne las modificaciones relevantes del informe por entrega, fecha 
 | TB2 | 25/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de referencias Trello de los Sprints 1, 2 y 3; incorporación del resumen visual del Sprint 2; revisión de figuras, leyendas y capturas ampliables; conciliación de historias, tareas y estimaciones; y verificación de identificadores, mensajes y fechas de commits contra GitHub |
 | TB2 | 25/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la captura original de Trello del Sprint 2, actualización de T020 a In-Process, registro de la diferencia entre 32 tarjetas y 33 tareas, y enlaces a las capturas en el Anexo D |
 | TB2 | 26/11/2026 | Atauje Barreto, Alexander Sebastián | Actualización de 5.2.4.5 con los resultados de 45 pruebas del backend; corrección de enlaces de anexos y videos; retiro de anotaciones fuera del alcance asignado y de la captura duplicada del Sprint 4. |
-| TB2 | 26/11/2026 | Orellana Rodriguez, Mel Andree | Implementación de Sprint Planing 4 y Team Collaboration Insights  |
-| TB2 | 26/11/2026 | Orellana Rodriguez, Mel Andree | Implementación del Development Evidence for Sprint Review  |
-| TB2 | 26/11/2026 | Orellana Rodriguez, Mel Andree | Actualización de About the Team añadiendo las Fotos de las Reuniones  |
-| TB2 | 26/11/2026 | Orellana Rodriguez, Mel Andree | Actualización del About the Product implementando las reseñas positivas  |
-| TB2 | 26/11/2026 | Orellana Rodriguez, Mel Andree | Actualización del Trello Sprint 1, Sprint 2, Sprint 3 y Sprint 4  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Implementación de Sprint Planning 4 y Team Collaboration Insights  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Implementación del Development Evidence for Sprint Review  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Actualización de About the Team añadiendo las Fotos de las Reuniones  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Actualización del About the Product implementando las reseñas positivas  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Actualización del Trello Sprint 1, Sprint 2, Sprint 3 y Sprint 4  |
 | TB2 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Actualización del Lean UX Canvas en Miro y de su imagen en 1.2.2.4, con los segmentos del valle del Mantaro, las metas de negocio, la hipótesis principal y el experimento mínimo alineados con los problemas, supuestos e hipótesis del informe. |
 | TB2 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Actualización de los enlaces de YouTube y Microsoft Stream de About the Team en su sección y en el Anexo H. |
 | TB2 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Documentación de 5.2.4.6 con los enlaces de Swagger UI y OpenAPI, las 31 operaciones de la API publicada, la autenticación JWT, los esquemas de datos y las respuestas documentadas de los servicios del Sprint 4. |
@@ -157,6 +157,7 @@ El registro reúne las modificaciones relevantes del informe por entrega, fecha 
 | TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de enlaces internos e índice; ajuste de la referencia de contraste WCAG AA; corrección de rótulos, imagen del frontend y descripciones de evidencias de Swagger del Sprint 4. |
 | TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la hipótesis de alertas climáticas a partir del supuesto funcional existente y de la introducción de Student Outcome 3 indicada en el enunciado. |
 | TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Revisión del informe con la rúbrica de TB2: corrección de una nota obsoleta, cierre de formato HTML, incorporación de textos alternativos y unificación de la descripción de los cuatro hitos agrícolas. |
+| TB2 | 29/11/2026 | Atauje Barreto, Alexander Sebastián | Conciliación de US05, US11, US19 y US23 en el Product Backlog; revisión de introducciones, conclusiones y recomendaciones; normalización de roles L/C, tablas, etiquetas de enlaces, vocabulario y ortografía. |
 
 
 ## Project Report Collaboration Insights
@@ -212,10 +213,10 @@ Repositorios del proyecto:
     
 | Tipo | Repositorio | Enlace URL |
 | :--- | :---: | :---: |
-| **Landing** | allpatek-website | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website">Ver Repositorio</a> |
-| **Frontend** | allpatek-webapp | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp">Ver Repositorio</a> |
-| **Mock API** | allpatek-platform-mock | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock">Ver Repositorio</a> |
-| **Backend** | allpatek-platform | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">Ver Repositorio</a> |
+| **Landing** | allpatek-website | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website">TerraNova/allpatek-website</a> |
+| **Frontend** | allpatek-webapp | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp">TerraNova/allpatek-webapp</a> |
+| **Mock API** | allpatek-platform-mock | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock">TerraNova/allpatek-platform-mock</a> |
+| **Backend** | allpatek-platform | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">TerraNova/allpatek-platform</a> |
     
 </div>
 
@@ -391,7 +392,7 @@ El curso contribuye al cumplimiento del Student Outcome ABET:
 ABET – EAC - Student Outcome 3
 
 Criterio: Capacidad de comunicarse efectivamente con un rango de audiencias.
-En el siguiente cuadro se describe las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
+En el siguiente cuadro se describen las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
 
 <div align="center">
   <table style="width:100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px;">
@@ -461,7 +462,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
             <li><b>AV2 - Vera Solsol, Nayely Macarena:</b> Redacté los artefactos de gestión ágil (Capítulo 3: Impact Mapping, User Stories y Product Backlog) y la documentación técnica del bounded context tracking-evidence (frontend y backend en allpatek-platform, incluyendo los endpoints REST /api/v1/evidence), además de mantener el registro detallado de commits del Sprint 3 y las correcciones del reporte formal.</li>
             <li><b>AV2 - Egocheaga Suyo, Miguel Angel:</b> Documenté el bounded context escrow-payments en el backend. Dejé el agregado Wallet, la tabla wallets y los endpoints GET/POST /api/v1/wallets y PUT /wallets/{id} para consultar el monto de demostración y la tarjeta. También puse el tag escrow en Swagger y completé mis filas AV2 en el Registro de Versiones.</li>
             <li><b>TB2 - Egocheaga Suyo, Miguel Angel:</b> Para el docente describí en la sección 5.2.4.7 el recorrido de una versión desde develop hasta la consulta pública. Para quien deba ejecutar la demo dejé en el README de Platform los pasos para levantar la API y MySQL y comprobar la respuesta. En ambos casos distinguí el saldo de demostración de un desembolso bancario.</li>
-            <li><b>TB2 - Atauje Barreto, Alexander Sebastián:</b> Corrección y actualización del Capítulo I según la retroalimentación del docente, incluyendo la traducción al español de los enunciados del problema y las nueve hipótesis, la mejora de los supuestos Lean UX y la ampliación de información sobre la custodia Escrow, los pagos por hitos, las evidencias agrícolas, las alertas climáticas y la trazabilidad. Asimismo, se mejoró la redacción y coherencia del informe, registrando los cambios mediante commits descriptivos en GitHub. En la revisión del 26/11/2026 se documentaron respuestas HTTP y límites de acceso de los anexos, se distinguieron evidencias históricas de comprobaciones nuevas y se registraron los casos del Sprint 4 que aún requieren ejecución y capturas.</li> Además se corrigieron los enlaces internos, los rótulos de capturas y las descripciones de respuestas de Swagger para mantener la coherencia entre el texto y las evidencias del informe.
+            <li><b>TB2 - Atauje Barreto, Alexander Sebastián:</b> Corrección y actualización del Capítulo I según la retroalimentación del docente, incluyendo la redacción en español de los enunciados del problema y las hipótesis, la mejora de los supuestos Lean UX y la ampliación de información sobre la custodia Escrow, los pagos por hitos, las evidencias agrícolas, las alertas climáticas y la trazabilidad. Asimismo, se mejoró la redacción y coherencia del informe, registrando los cambios mediante commits descriptivos en GitHub. También se revisaron las respuestas HTTP y los accesos de los anexos, así como la correspondencia entre las evidencias del Sprint 4 y sus descripciones. Además, se corrigieron los enlaces internos, los rótulos de capturas y las descripciones de respuestas de Swagger para mantener la coherencia entre el texto y las evidencias del informe.</li>
             <li><b>TB2 - Raymundo Villarroel, Abigail Nadhim:</b> Redacción de los Términos y Condiciones y la Política de Privacidad de la Landing Page en español e inglés, y de la sección de Anexos del informe (repositorios, enlaces de despliegue, Trello, artefactos, videos y usuarios de prueba), además de la estructura del Sprint 4, con commits descriptivos para perfiles técnicos y de negocio.</li>
            <li><b>TB2 - Orellana Rodríguez, Mel Andree:</b> Redacción de documentación técnica y de gestión del proyecto (especificaciones de arquitectura, contratos de servicio en OpenAPI, Sprint Plannings, Sprint Backlogs y evidencias de desarrollo) dirigida al equipo y audiencia académica, así como elaboración de Sprint Goals, guías de validación y contenidos informativos de la plataforma redactados en lenguaje claro y orientado al negocio para agricultores familiares y comerciantes urbanos.</li>
           </ul>
@@ -758,7 +759,7 @@ El Lean UX Canvas reúne los problemas, los resultados esperados, los usuarios, 
 </p>
 
 
-<p align="center"> Enlace público del Lean UX Canvas: (<a href="https://miro.com/app/board/uXjVHInt5w4=/">https://miro.com/app/board/uXjVHInt5w4=/</a>) </p>
+<p align="center"> Enlace público del Lean UX Canvas: (<a href="https://miro.com/app/board/uXjVHInt5w4=/">Lean UX (Miro)</a>) </p>
 
 
 ## 1.3. Segmentos objetivo
@@ -1040,7 +1041,7 @@ Los registros reúnen la identificación de los participantes, los enlaces a las
 | Extensión aproximada de la parcela |  950 m² |
 | Inicio de la entrevista | 00:00 |
 | Duración | 06:09 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBbQDY3p2SiRq-xBW2hRB-dARiTcCuKw4tJ7sUQ8oeVau8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iVsXEQ">Video evidencia</a> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBbQDY3p2SiRq-xBW2hRB-dARiTcCuKw4tJ7sUQ8oeVau8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iVsXEQ">Entrevista – Rosa</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-agricultor-1.jpeg" alt="Captura de la entrevista a Rosa Flores" width="300"></div> |
 | **Resumen de la entrevista** | Entrevista realizada a Rosa Flores, agricultora a tiempo completo encargada de la gestión, supervisión y trabajo diario en una parcela familiar de palta con más de 6 años de experiencia en el cultivo. Utiliza un dispositivo Android (Xiaomi Redmi Note 11) para coordinar las labores agrícolas, tomar evidencias fotográficas del calibre de la fruta y comunicarse vía WhatsApp con el dueño de la parcela y los compradores. Señala serios problemas de conectividad a internet en las partes altas del huerto, lo que retrasa la entrega de reportes y negociaciones. Asimismo, destaca la necesidad de un sistema automatizado de guardado y envío de fotos con geolocalización/fecha y un servicio de alertas climáticas tempranas para proteger la floración del palto. |
 
@@ -1061,7 +1062,7 @@ Los registros reúnen la identificación de los participantes, los enlaces a las
 | Extensión aproximada de la parcela | 1000 m² |
 | Inicio de la entrevista | 00:00 |
 | Duración | 09:28 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG">Video Evidencia</a> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG">Entrevista – Gustavo</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-agricultor-2.png" alt="Captura de la entrevista a Gustavo Adolfo Suyo" width="300"></div> |
 | **Resumen de la entrevista** | Entrevista realizada a Gustavo Adolfo Suyo, agricultor de 48 años del distrito de Yauyos. Indicó que cultiva paltas en una parcela de aproximadamente 1000 m². |
 
@@ -1083,7 +1084,7 @@ Los registros reúnen la identificación de los participantes, los enlaces a las
 | Volumen de compra aproximado | 30-40kg por semana |
 | Inicio de la entrevista | 00:00 |
 | Duración | 7:27 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F">Video evidencia</a> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F">Entrevista – Irma</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-1.png" alt="Captura de la entrevista a Irma Barreto Castro" width="300"></div> |
 | **Resumen de la entrevista** | Irma Barreto, dueña y administradora de un pequeño restaurante familiar, comentó que actualmente compra frutas y verduras principalmente a proveedores conocidos, mercados mayoristas y mediante pedidos por WhatsApp. Sus principales dificultades son la variación frecuente de precios, la incertidumbre sobre la calidad y frescura de los productos y la falta de información sobre su origen. Mostró interés en conocer directamente al agricultor, la ubicación de la parcela y el avance de los cultivos antes de realizar una compra. También consideró atractiva la posibilidad de pagar por adelantado una temporada a un precio fijo, siempre que exista un contrato claro y garantías de cumplimiento. Para Irma, las notificaciones sobre el progreso de los cultivos y la fecha estimada de cosecha serían útiles, prefiriendo WhatsApp como principal medio de comunicación. Además, señaló que confiaría más en la plataforma si los agricultores estuvieran verificados, existieran calificaciones de otros comerciantes y se ofrecieran mecanismos de respaldo ante incumplimientos. En general, la entrevista evidencia que el comerciante busca reducir la incertidumbre en precio, calidad, origen y cumplimiento, además de contar con un proceso de compra directo, rápido y transparente. |
 
@@ -1101,7 +1102,7 @@ Los registros reúnen la identificación de los participantes, los enlaces a las
 | Volumen de compra aproximado | 400 kg por semana |
 | Inicio de la entrevista | 00:00 |
 | Duración | 10:33 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQA2ALZ3uFutSaQ8ve7Nk7hqAXADf3-eTjCN6dlRHIPgDVI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MX0bNw">Video evidencia</a> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQA2ALZ3uFutSaQ8ve7Nk7hqAXADf3-eTjCN6dlRHIPgDVI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MX0bNw">Entrevista – César</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-2.png" alt="Captura de la entrevista a César Hugo Egocheaga" width="300"></div> |
 | **Resumen de la entrevista** | Entrevista realizada a César Hugo Egocheaga, concesionario de un puesto en el Mercado Mayorista de Frutas. Explicó que no compra la mercadería, sino que los productores de ceja de selva (zona de Chanchamayo) llevan su fruta al mercado, él la vende al público y cobra una comisión acordada con el agricultor. Trabaja principalmente con papaya, mandarina, naranja y, en algunos casos, manzana. Señala como principales dificultades el clima en época de lluvias, que daña o retrasa el transporte por la carretera central, la estacionalidad de los productos y el costo del flete, que se duplicó por el aumento del combustible y encarece el producto final. Indicó que, cuando la fruta llega maltratada, debe bajar el precio para venderla. Su relación con los productores se basa en la confianza de años y en cobrar sin engañarse. Usa WhatsApp para comunicarse con ellos. Sobre comprar por adelantado a precio fijo, indicó que no es una práctica habitual, aunque algunos concesionarios con capital sí lo hacen, y que una aplicación le sería interesante solo si cuenta con capital y con bastante confianza, porque hoy los tratos se hacen presencialmente para ver la mercadería. Como mejora, propone ampliar los espacios de estacionamiento y las instalaciones del mercado para atender mejor a los clientes. |
 
@@ -1120,7 +1121,7 @@ Los registros reúnen la identificación de los participantes, los enlaces a las
 | Volumen de compra aproximado | 35-45 kg por semana |
 | Inicio de la entrevista | 00:00 |
 | Duración | 9:40 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ">Video evidencia</a> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ">Entrevista – Carolin</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-3.png" alt="Captura de la entrevista a Carolin Solsol" width="300"></div> |
 | **Resumen de la entrevista** | La entrevista realizada a Carolin, dueña de un restaurante familiar en Lima, revela que realiza sus compras de insumos agrícolas principalmente por WhatsApp con proveedores de confianza, valorando más la calidad y la seguridad que el costo más bajo. Sus principales dolores de cabeza son la inestabilidad semanal de los precios, la incertidumbre sobre la frescura y peso de la mercadería, y los retrasos en las entregas. Ante una posible aplicación de compra directa al agricultor o modelos de precios fijos por temporada, se mostraría interesada siempre y cuando la plataforma garantice transparencia, verificación de identidad de los productores, soporte ante problemas y un canal de comunicación ágil como WhatsApp. |
 
@@ -1257,7 +1258,7 @@ Los tres hotspots quedan como insumo para el Design-Level Event Storming del Cap
 </p>
 
 
- **Enlace Event Storming:** <a href="https://miro.com/app/board/uXjVEOzTlmg=/?share_link_id=401600368120">Enlace</a>
+ **Enlace Event Storming:** <a href="https://miro.com/app/board/uXjVEOzTlmg=/?share_link_id=401600368120">Event Storming (Miro)</a>
 
 
 ## 2.5. Ubiquitous Language
@@ -1427,7 +1428,7 @@ El Product Backlog ordena las historias por su prioridad de desarrollo y recoge 
 ### Referencia y Enlace Público
 
 * **Herramienta de gestión:** Trello
-* **URL Pública del Product Backlog:** <a href="https://trello.com/b/A0csigUo/terranova">https://trello.com/b/A0csigUo/terranova</a>
+* **URL Pública del Product Backlog:** <a href="https://trello.com/b/A0csigUo/terranova">Trello – Backlog</a>
 
 ### Captura de Pantalla 
 <p align="center">
@@ -1617,7 +1618,7 @@ La búsqueda se organiza alrededor de parcelas, contratos y alertas climáticas.
 
 #### 1. Opciones de Búsqueda y Filtros por Módulo
 
-##### A. Búsqueda en Gestión de Parcelas (*Explorador  y Agricultor*)
+##### A. Búsqueda en Gestión de Parcelas (*Explorador y Agricultor*)
 Permite la localización rápida de terrenos agrícolas mediante una barra de búsqueda global y controles de filtrado combinados:
 * **Entrada de Búsqueda:** Entrada de texto libre para buscar por nombre de parcela, región, valle o tipo de cultivo (ej. *El Vergel*, *Quinoa Órgánica*, *Junín*).
 * **Filtros Disponibles:**
@@ -1942,7 +1943,7 @@ En esta sección se presentan los diagramas de **Wireflow**, los cuales combinan
 
 Para garantizar consistencia en la arquitectura de información, se definieron previamente los *Task Flows* correspondientes a las rutas críticas de nuestros User Personas (**Agricultor** y **Comerciante**), modelando explícitamente cada cambio de estado visual (efecto de selección, apertura de modales o actualización de badges) como un paso independiente con su respectivo wireframe.
 
- **Enlace Wireflow:** <a href="https://www.figma.com/board/KAFi24QzlDrbm4DzuM1DgV/Untitled?node-id=0-1&t=xxM3mTqylB25csWf-1">Enlace del diagrama Wireflow</a>
+ **Enlace Wireflow:** <a href="https://www.figma.com/board/KAFi24QzlDrbm4DzuM1DgV/Untitled?node-id=0-1&t=xxM3mTqylB25csWf-1">Wireflows (Figma)</a>
 
 
 #### Wireflow 1: Registro de Usuario, Selección de Rol y Consulta de Perfil
@@ -2082,7 +2083,7 @@ Los flujos describen las decisiones necesarias para publicar una parcela, formal
 En esta sección se presenta la propuesta formal de User Flows mapeados a partir de los diagramas de Wireflow previamente validados. Cada flujo integra los Mock-ups finales de alta fidelidad para representar la experiencia visual definitiva, definiendo con claridad tanto la ruta principal o esperada (Happy Path) como las decisiones y rutas de excepción (Unhappy Paths).
 
 * * **Link:** <a href="https://www.figma.com/board/qh5vL4xQoPmKWNJbFj7TGj/Untitled?node-id=0-1&t=gEVZUOH5xRFhc4Dp-1
-">Link de los User Flow</a>
+">User Flows (Figma)</a>
 
 #### **User Flow 1: Registro de Parcela Agrícola y Publicación en Plataforma**
 * **User Persona:** Alejandro Mendoza (Agricultor)
@@ -2168,11 +2169,11 @@ La SPA utiliza las operaciones de firma, verificación y liberación del servido
 
 ![Figura 4.4.4-A. Creación del acuerdo y firma del agricultor](assets/chapter-04/architecture/18-flow-agreement-evidence.png)
 
-*Figura 4.4.4-A. Creación del acuerdo y firma del agricultor.* <a href="assets/chapter-04/architecture/18-flow-agreement-evidence.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/18-flow-agreement-evidence.svg">SVG</a>.
+*Figura 4.4.4-A. Creación del acuerdo y firma del agricultor.* <a href="assets/chapter-04/architecture/18-flow-agreement-evidence.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/18-flow-agreement-evidence.svg">Diagrama SVG</a>.
 
 ![Figura 4.4.4-B. Publicación de parcela y consulta del clima](assets/chapter-04/architecture/19-flow-parcels-climate.png)
 
-*Figura 4.4.4-B. Publicación de parcela y consulta del clima.* <a href="assets/chapter-04/architecture/19-flow-parcels-climate.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/19-flow-parcels-climate.svg">SVG</a>.
+*Figura 4.4.4-B. Publicación de parcela y consulta del clima.* <a href="assets/chapter-04/architecture/19-flow-parcels-climate.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/19-flow-parcels-climate.svg">Diagrama SVG</a>.
 
 ![Figura 4.4.4-C. Revisión del hito y crédito demostrativo](assets/chapter-04/architecture/flow-evidence-release.png)
 
@@ -2192,7 +2193,7 @@ Los prototipos de Figma permiten recorrer la propuesta de Allpatek en escritorio
 
 #### Criterios para las Decisiones de Interacción y Arquitectura de Información
 
-La estrategia de interacción de **ALLPATEK** se diseñó bajo un enfoque enfocado en el usuario y orientado a tareas, asegurando una transición fluida desde el primer contacto hasta las operaciones avanzadas del sistema:
+La estrategia de interacción de **ALLPATEK** se diseñó con un enfoque centrado en el usuario y orientado a tareas, asegurando una transición fluida desde el primer contacto hasta las operaciones avanzadas del sistema:
 
 * **Relación con la Arquitectura de Información:** 
   * **Sistema de Navegación Persistente:** Se implementó una barra lateral (*Sidebar*) en Desktop y un menú colapsable (*Drawer/Hamburger*) en Mobile Web. Esta estructura garantiza que el usuario mantenga claridad de su ubicación espacial (*Breadcrumbs mentales*) y pueda alternar sin fricción entre módulos clave como *Gestión de Parcelas*, *Bóveda de Pagos Escrow* y *Alertas Climáticas*.
@@ -2216,8 +2217,8 @@ A continuación, se presentan los enlaces y capturas de los videos explicativos 
   <img src="./assets/chapter-04/prototipo_desktop.png" alt="Descripción de la imagen" width="700">
 </p>
 
-* **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=85-504&t=DTHiWfYH71axACfB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=123%3A494&show-proto-sidebar=1">Enlace del prototipo web</a>
-* **Enlace al Video:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQDF54TKL6PlS58DK7p4wuJAAQiikz0rs6edE33i_ATjpPk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7pTDmu">Ver Demostración</a>
+* **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=85-504&t=DTHiWfYH71axACfB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=123%3A494&show-proto-sidebar=1">Prototipo Desktop (Figma)</a>
+* **Enlace al Video:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQDF54TKL6PlS58DK7p4wuJAAQiikz0rs6edE33i_ATjpPk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7pTDmu">Demo Desktop (Stream)</a>
 
 ##### 2. Prototipo Mobile Web Browser – Adaptabilidad y Monitoreo en Campo
 * **Descripción del Video:** Demostración de la respuesta adaptativa en navegadores móviles, enfocada en la facilidad de uso para agricultores en campo: consulta de alertas climáticas en tiempo real, navegación táctil y carga directa de fotografías.
@@ -2227,8 +2228,8 @@ A continuación, se presentan los enlaces y capturas de los videos explicativos 
   <img src="./assets/chapter-04/prototipo_movil.png" alt="Descripción de la imagen" width="700">
 </p>
 
-* **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=257-10099&t=g4J1J50GPL689wBS-1&scaling=scale-down&content-scaling=fixed&page-id=236%3A5996">Enlace del prototipo móvil</a>
-* **Enlace al Video:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQAF9cog3awORKq4HYfc7F9uAa-vd6s6V_oT3BiDwhjeADQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y3j1dP">Ver Demostración</a>
+* **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=257-10099&t=g4J1J50GPL689wBS-1&scaling=scale-down&content-scaling=fixed&page-id=236%3A5996">Prototipo Mobile (Figma)</a>
+* **Enlace al Video:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQAF9cog3awORKq4HYfc7F9uAa-vd6s6V_oT3BiDwhjeADQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y3j1dP">Demo Mobile (Stream)</a>
 
 
 ## 4.6. Domain-Driven Software Architecture
@@ -2321,7 +2322,7 @@ La landing page dirige al usuario a la aplicación Angular, que consulta los rec
 
 ![Figura 4.6.4-C. Componentes de la landing](assets/chapter-04/architecture/06-landing-components.png)
 
-*Figura 4.6.4-C. Componentes de la landing.* <a href="assets/chapter-04/architecture/06-landing-components.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/06-landing-components.svg">SVG</a>.
+*Figura 4.6.4-C. Componentes de la landing.* <a href="assets/chapter-04/architecture/06-landing-components.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/06-landing-components.svg">Diagrama SVG</a>.
 
 **Automatización.** La landing comprueba la respuesta al enviar el contacto. La SPA intenta el aviso de acuerdo tras guardar la firma y el de evidencia antes de completar su guardado. La bóveda intenta avisar después de que la solicitud de liberación responde correctamente. Estos puntos demuestran la salida de la petición. El procesamiento del webhook, la generación del PDF y la entrega al destinatario requieren evidencia del workflow.
 
@@ -2608,9 +2609,9 @@ Git permite registrar los cambios de cada producto y GitHub reúne los repositor
 
 Organizamos el proyecto en repositorios independientes según cada producto digital:
 
-* **Landing Page (HTML, CSS y JS):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website">Enlace del repositorio</a>
-* **Web Services (Java / Spring Boot):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">Enlace del repositorio</a>
-* **Frontend Web Application (Angular):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp">Enlace del repositorio</a>
+* **Landing Page (HTML, CSS y JS):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website">TerraNova/allpatek-website</a>
+* **Web Services (Java / Spring Boot):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">TerraNova/allpatek-platform</a>
+* **Frontend Web Application (Angular):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp">TerraNova/allpatek-webapp</a>
 
 
 #### Estrategia de Trabajo: GitFlow
@@ -2784,7 +2785,7 @@ La Landing Page es una solución web estática desarrollada con HTML, CSS y Java
         * **Source:** Deploy from a branch
         * **Branch:** main
         * **Folder:** / (root)
-    * **Resultado público:** <a href="https://TuOrganizacion.github.io/landing-page/">https://TuOrganizacion.github.io/landing-page/</a>
+    * **Resultado público:** <a href="https://TuOrganizacion.github.io/landing-page/">Sitio de ejemplo</a>
 
 
 
@@ -2801,7 +2802,7 @@ El frontend está desarrollado con Angular y se despliega en Netlify mediante in
     git push origin main
     ```
 2. **Configurar en Netlify**
-    * Acceder a: <a href="https://www.netlify.com/">https://www.netlify.com/</a>
+    * Acceder a: <a href="https://www.netlify.com/">Netlify</a>
     * Seleccionar **Add new site** → **Import an existing project**.
     * Conectar con la cuenta de GitHub.
     * Seleccionar el repositorio correspondiente al frontend en Angular.
@@ -2833,7 +2834,7 @@ Configurar DATABASE_URL con el host de MySQL, DATABASE_PORT, DATABASE_NAME, DATA
 
 1. Preparar Java 27 y el Maven Wrapper. Compilar con ./mvnw clean package con las dependencias y una instancia MySQL de prueba configurada para el test de arranque; ejecutar el JAR con java -jar <archivo.jar>.
 2. Para un entorno publicado, configurar SPRING_PROFILES_ACTIVE=prod y PORT, aplicar el esquema en MySQL y cargar datos de prueba.
-3. Antes de conectar Angular, permitir su origen HTTPS en CORS y ajustar el servidor de Swagger, configurado en el ZIP como <a href="http://localhost:8090">http://localhost:8090</a>.
+3. Antes de conectar Angular, permitir su origen HTTPS en CORS y ajustar el servidor de Swagger, configurado en el ZIP como <a href="http://localhost:8090">API local</a>.
 4. Comprobar /health, OpenAPI y una operación persistente. /health informa que la aplicación responde; la prueba de parcelas comprueba además la base.
 
 #### 6. Integración y evidencia
@@ -2973,12 +2974,12 @@ Historias del Sprint 1 con sus puntos, tomados del Product Backlog (suman 34):
 
 * **Figura 5.2.1.3.1.** Captura histórica del tablero del Sprint 1 en Trello. Se conservan las columnas y tarjetas originales; seleccionar la imagen permite ampliar su contenido.
 
-* **URL del Board del Sprint 1:** <a href="https://trello.com/b/A0csigUo/terranova">Ver tablero Trello - TerraNova Sprint 1</a>
+* **URL del Board del Sprint 1:** <a href="https://trello.com/b/A0csigUo/terranova">Trello – Sprint 1</a>
 
 
 ### Tabla de Control de Estado del Sprint Backlog 1
 
-A continuación se detalla la descomposición de las Historias de Usuario de la Landing Page asignadas al Sprint 1 en sus respectivas tareas técnicas (*Engineering Tasks / Work-items*), distribuidas según las componentes de la interfaz, lógica de validación e integración con n8n para la captura de solicitudes:
+A continuación se detalla la descomposición de las Historias de Usuario de la Landing Page asignadas al Sprint 1 en sus respectivas tareas técnicas (*Engineering Tasks / Work-items*), distribuidas según los componentes de la interfaz, lógica de validación e integración con n8n para la captura de solicitudes:
 
 | Sprint | User Story ID | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 | :---: | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
@@ -3088,9 +3089,9 @@ A continuación se presenta la evidencia gráfica con las capturas de las princi
 
 #### Video Demostrativo de Visualización y Navegación
 
-Para profundizar en la revisión de la ejecución de este Sprint, el equipo preparó una presentación en video donde se ilustra y explica en detalle el recorrido interactivo, las transacciones visuales (*smooth scroll*), las animaciones de componentes y la navegación fluida lograda en la Landing Page:
+Para profundizar en la revisión de la ejecución de este Sprint, el equipo preparó una presentación en video donde se ilustra y explica en detalle el recorrido interactivo, las transiciones visuales (*smooth scroll*), las animaciones de componentes y la navegación fluida lograda en la Landing Page:
 
-* **Enlace al Video de Evidencia:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQApudu7-aW0R6zofbarn9-pAd96aUTXm_GwyTKAwac5l90?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7oUJHv">Ver Demostración de Navegación del Sprint 1</a>
+* **Enlace al Video de Evidencia:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQApudu7-aW0R6zofbarn9-pAd96aUTXm_GwyTKAwac5l90?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7oUJHv">Sprint 1 (Stream)</a>
 * **Duración:** ~03:30 min.
 * **Contenido:** Recorrido por la Landing Page, validación de diseño *responsive* en vista de escritorio y móvil, interacción con botones CTA y prueba de captura del formulario de contacto.
 
@@ -3128,7 +3129,7 @@ Captura del panel de GitHub Pages con el sitio ya publicado:
 
 | Producto Digital | Entorno / Hosting | Fuente de Despliegue | Estado de Publicación | Dirección URL de Acceso Público |
 | :--- | :--- | :--- | :---: | :---: |
-| **Landing Page** | GitHub Pages | Rama main (/root) | **Active / Live** | <a href="https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-report/">https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-report/</a> |
+| **Landing Page** | GitHub Pages | Rama main (/root) | **Active / Live** | <a href="https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-report/">Sitio del informe</a> |
 
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
@@ -3142,7 +3143,7 @@ Los commits siguen Conventional Commits, en inglés. Las ramas se iban integrand
 #### 1. Evidencia Analítica de Colaboración en GitHub (Analytics & Contributors)
 
 
-Capturas de Insights / Contributors y Commits del repositorio. Ahí se ve quién committeó, con qué frecuencia y cuánto código sumó cada uno:
+Las capturas de contribuciones y commits registran los aportes de cada integrante al repositorio de la landing page durante el Sprint 1:
 
 <p align="center">
   <a href="assets/chapter-05/insights-04-tb2.png">
@@ -3283,7 +3284,7 @@ Las estimaciones de las historias corresponden al Product Backlog; US05 conserva
 
 * **Figura 5.2.2.3.1.** Captura original del tablero Allpatek-Sprint-02, proporcionada para esta revisión. Seleccionar la imagen permite ampliarla.
 
-* **URL pública del Board del Sprint 2:** <a href="https://trello.com/b/wg5hoQwD/allpatek-sprint-02">Ver tablero Trello - ALLPATEK Sprint 2</a>
+* **URL pública del Board del Sprint 2:** <a href="https://trello.com/b/wg5hoQwD/allpatek-sprint-02">Trello – Sprint 2</a>
 
 **Estado observado y diferencia de conteo**
 
@@ -3515,15 +3516,15 @@ En este Sprint se completó la especificación, documentación y despliegue del 
 ###  Entornos de Servicio
 
 * **URL Base Desplegada (Producción/Staging):**  
-  <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1</a>
+  <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">API simulada (Azure)</a>
 
 * **URL Base Local (Entorno de Desarrollo):**  
-  <a href="http://localhost:3000/api/v1">http://localhost:3000/api/v1</a>
+  <a href="http://localhost:3000/api/v1">API local</a>
 
 
 ### 2. Repositorio y Commits de Documentación
 
-* **Repositorio de Web Services (GitHub):**  <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock">Repositorio Web Mock API</a>
+* **Repositorio de Web Services (GitHub):**  <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock">TerraNova/allpatek-platform-mock</a>
 
 ###  Commits Relacionados con el Contrato de Servicios
 | Commit Hash | Tipo / Mensaje de Commit | Descripción / Alcance |
@@ -3536,7 +3537,7 @@ En este Sprint se completó la especificación, documentación y despliegue del 
 
 ### 3. Matriz de Endpoints del Alcance del Sprint
 
-> **Ruta Base (BASE):** <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1</a>
+> **Ruta Base (BASE):** <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">API simulada (Azure)</a>
 
 | Endpoint | Verbo HTTP | Bounded Context | Descripción de Acción | URL Documentada / Desplegada |
 | :---: | :---: | :--- | :--- | :---: |
@@ -3585,14 +3586,14 @@ La publicación del Sprint 2 comprende la API simulada y la aplicación Angular.
       <td style="text-align: center;">Node.js (json-server)</td>
       <td style="text-align: center;">Azure App Service</td>
       <td style="text-align: center;">allpatek-platform-mock</td>
-      <td style="text-align: center;"><a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/" target="_blank">Ver API</a></td>
+      <td style="text-align: center;"><a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/" target="_blank">API simulada (Azure)</a></td>
     </tr>
     <tr>
       <td style="text-align: center;"><strong>Frontend</strong></td>
       <td style="text-align: center;">Angular 22</td>
       <td style="text-align: center;">Netlify</td>
       <td style="text-align: center;">allpatek-webapp</td>
-      <td style="text-align: center;"><a href="https://terranova-allpatek.netlify.app/" target="_blank">Ver Web App</a></td>
+      <td style="text-align: center;"><a href="https://terranova-allpatek.netlify.app/" target="_blank">Web App</a></td>
     </tr>
   </tbody>
 </table>
@@ -3624,7 +3625,7 @@ Se configuró y creó una instancia de **Azure Web App** optimizada para ejecuta
 ### Paso 2: Confirmación de Infraestructura Activa
 Azure completó exitosamente el aprovisionamiento de los recursos cloud. El endpoint base quedó activo y listo para recibir publicaciones de código.
 
-* **Endpoint Base API:** <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1</a>
+* **Endpoint Base API:** <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">API simulada (Azure)</a>
 * **Estado de Infraestructura:** OK / Se completó la implementación
 
 
@@ -3719,7 +3720,7 @@ Netlify procesó el pipeline de construcción de Angular y publicó el cliente w
 ### Paso 4: Verificación del Frontend desplegado en Producción
 Se realizó la comprobación final de acceso en vivo a la aplicación web, verificando la carga correcta de la interfaz Angular comunicándose con el entorno de backend.
 
-* **URL de Producción:** <a href="https://terranova-allpatek.netlify.app">Ver App Web</a>
+* **URL de Producción:** <a href="https://terranova-allpatek.netlify.app">Web App</a>
 * **Resultado:** Carga interactiva correcta en navegador sin errores de renderizado.
 
 
@@ -3873,7 +3874,7 @@ Las estimaciones de las historias corresponden al Product Backlog; US05 conserva
 </p>
 
 * **Figura 5.2.3.3.1.** Captura histórica del tablero Allpatek-Sprint-03 en Trello. Muestra las tareas y sus estados al momento de la captura; seleccionar la imagen permite ampliarla.
-* **URL del Board del Sprint 3:** <a href="https://trello.com/b/PffylQcc/allpatek-sprint-03">Ver tablero Trello - ALLPATEK Sprint 3</a>
+* **URL del Board del Sprint 3:** <a href="https://trello.com/b/PffylQcc/allpatek-sprint-03">Trello – Sprint 3</a>
 
 **Distribución de tareas y esfuerzo estimado**
 
@@ -4127,19 +4128,19 @@ Los servicios del Sprint 3 se documentaron con springdoc y OpenAPI. La especific
 
 ### Entornos de servicio
 
-* **Swagger UI (publicado):** <a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html">https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html</a>
-* **URL base publicada:** <a href="https://allpatek-platform.onrender.com/api/v1">https://allpatek-platform.onrender.com/api/v1</a>
-* **URL base local:** <a href="http://localhost:8090/api/v1">http://localhost:8090/api/v1</a>
-* **Swagger UI local:** <a href="http://localhost:8090/swagger-ui/index.html">http://localhost:8090/swagger-ui/index.html</a>
+* **Swagger UI (publicado):** <a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html">Swagger UI (Render)</a>
+* **URL base publicada:** <a href="https://allpatek-platform.onrender.com/api/v1">API v1 (Render)</a>
+* **URL base local:** <a href="http://localhost:8090/api/v1">API local</a>
+* **Swagger UI local:** <a href="http://localhost:8090/swagger-ui/index.html">Swagger UI (Local)</a>
 
 ### 2. Repositorio y commits de documentación
 
-* **Repositorio de Web Services:** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">allpatek-platform</a>
+* **Repositorio de Web Services:** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">TerraNova/allpatek-platform</a>
 
 
 ### 3. Matriz de endpoints del alcance del Sprint
 
-> **Ruta base (BASE):** <a href="https://allpatek-platform.onrender.com/api/v1">https://allpatek-platform.onrender.com/api/v1</a>
+> **Ruta base (BASE):** <a href="https://allpatek-platform.onrender.com/api/v1">API v1 (Render)</a>
 
 | US | Endpoint | Verbo | Parámetros | Acción | Ejemplo de respuesta |
 | :---: | :---: | :---: | :--- | :--- | :--- |
@@ -4178,7 +4179,7 @@ El backend del Sprint 3 se publicó en Render mediante Docker desde la rama `dev
     <tr>
       <td style="text-align: center;"><strong>Web Services</strong></td>
       <td style="text-align: center;">Java 27, Spring Boot 4, Spring Data JPA, MySQL 8.4</td>
-      <td style="text-align: center;"><a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform" target="_blank">allpatek-platform</a></td>
+      <td style="text-align: center;"><a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform" target="_blank">TerraNova/allpatek-platform</a></td>
       <td style="text-align: center;">Primera versión de la API RESTful interna</td>
       <td style="text-align: center;"><a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html" target="_blank">Swagger UI (Render)</a></td>
     </tr>
@@ -4238,8 +4239,8 @@ La configuración se documenta por nombre de variable, sin publicar los valores 
 
 El último commit de develop compiló la imagen, conectó a MySQL en Aiven por SSL y dejó el servicio arriba. Se comprobó abriendo **Swagger UI**.
 
-* **Swagger UI:** <a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html">https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html</a>
-* **API:** <a href="https://allpatek-platform.onrender.com/api/v1">https://allpatek-platform.onrender.com/api/v1</a>
+* **Swagger UI:** <a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html">Swagger UI (Render)</a>
+* **API:** <a href="https://allpatek-platform.onrender.com/api/v1">API v1 (Render)</a>
 
 <p align="center">
   <a href="assets/chapter-05/desplieguee05.png">
@@ -4366,7 +4367,7 @@ El backlog del Sprint 4 reúne las tareas de identidad, autenticación JWT y per
 
 #### Tablero de Control del Sprint 4 (Sprint Board)
 
-* **URL del tablero del Sprint 4:** <a href="https://trello.com/b/Rowl4alL/allpatek-sprint-04">Ver tablero Trello - Allpatek-Sprint-04</a>
+* **URL del tablero del Sprint 4:** <a href="https://trello.com/b/Rowl4alL/allpatek-sprint-04">Trello – Sprint 4</a>
 
 <p align="center">
   <a href="assets/chapter-05/trello-sprint-04.png">
@@ -4484,10 +4485,10 @@ La documentación OpenAPI 3.1 y Swagger UI reúne las operaciones del Sprint 4 p
 
 | Recurso | Enlace |
 | :--- | :---: |
-| URL base de los servicios | [https://allpatek.proyectaconsultora.com/api/v1](https://allpatek.proyectaconsultora.com/api/v1) |
+| URL base de los servicios | [API v1](https://allpatek.proyectaconsultora.com/api/v1) |
 | Documentación interactiva | [Swagger UI](https://allpatek.proyectaconsultora.com/swagger-ui/index.html) |
 | Especificación de rutas, parámetros y esquemas | [OpenAPI JSON](https://allpatek.proyectaconsultora.com/v3/api-docs) |
-| Código del backend del Sprint 4 | [allpatek-platform, revisión 82e8832](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/tree/82e8832d1e70498ea183aa661af5b27a3f9924e4) |
+| Código del backend del Sprint 4 | [allpatek-platform · 82e8832](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/tree/82e8832d1e70498ea183aa661af5b27a3f9924e4) |
 
 </div>
 
@@ -4565,7 +4566,7 @@ El contrato de registro de cuentas define `201 Created` para la creación, `400 
 
 Para `GET /alerts`, OpenAPI especifica `200 OK` con una colección de lecturas meteorológicas, `400 Bad Request` si una parcela tiene coordenadas no válidas, `401 Unauthorized` por falta de autenticación, `404 Not Found` si la cuenta no tiene perfil, `502 Bad Gateway` ante una respuesta meteorológica externa no válida y `503 Service Unavailable` si el proveedor meteorológico no está disponible.
 
-La respuesta exitosa (`200 OK`) de `GET /api/v1/parcels` se muestra en la [captura de Swagger de la sección 5.2.4.5](assets/chapter-05/swagger-mod-05.png). El cuerpo contiene una colección JSON de parcelas con sus identificadores, propietarios, nombres, ubicación, cultivos y costos de campaña.
+La respuesta exitosa (`200 OK`) de `GET /api/v1/parcels` se muestra en la [Respuesta de parcelas](assets/chapter-05/swagger-mod-05.png). El cuerpo contiene una colección JSON de parcelas con sus identificadores, propietarios, nombres, ubicación, cultivos y costos de campaña.
 
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
@@ -4592,7 +4593,7 @@ Antes de automatizar los despliegues, el equipo preparó un servidor Ubuntu con 
 
 **Cómo llega el usuario a la versión publicada**
 
-El usuario entra a la landing publicada en GitHub Pages y desde allí abre la aplicación web alojada en Netlify. Por ejemplo, cuando la aplicación necesita consultar parcelas, el navegador envía una solicitud HTTPS al dominio de Proyecta. Nginx la entrega al backend, que verifica la autenticación antes de consultar MySQL y devolver el resultado al navegador. Durante la revisión se comprobó que la aplicación publicada apuntaba a ese dominio y que el servidor autorizaba al navegador a comunicarse desde Netlify en la consulta previa de permisos (CORS). Quedó pendiente probar el recorrido completo con una cuenta e identificar el commit exacto del frontend desplegado. [Landing page](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) · [Aplicación web](https://terranova-allpatek.netlify.app/)
+El usuario entra a la landing publicada en GitHub Pages y desde allí abre la aplicación web alojada en Netlify. Por ejemplo, cuando la aplicación necesita consultar parcelas, el navegador envía una solicitud HTTPS al dominio de Proyecta. Nginx la entrega al backend, que verifica la autenticación antes de consultar MySQL y devolver el resultado al navegador. Durante la revisión se comprobó que la aplicación publicada apuntaba a ese dominio y que el servidor autorizaba al navegador a comunicarse desde Netlify en la consulta previa de permisos (CORS). Quedó pendiente probar el recorrido completo con una cuenta e identificar el commit exacto del frontend desplegado. [Landing Page](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) · [Web App](https://terranova-allpatek.netlify.app/)
 
 **Cómo reproducir la API en una computadora del equipo**
 
@@ -4603,7 +4604,7 @@ Para repetirlo, se configuran una contraseña local y una clave de firma como in
 <details>
 <summary>Ver evidencia del despliegue del Sprint 4</summary>
 
-[Registro de la versión publicada](assets/chapter-05/sprint-04-deployment-devops.txt) · [Comprobaciones HTTP](assets/chapter-05/sprint-04-deployment-http.json) · [Captura de Swagger en producción](assets/chapter-05/sprint-04-swagger-publico.png)
+[Registro del despliegue](assets/chapter-05/sprint-04-deployment-devops.txt) · [Comprobaciones HTTP](assets/chapter-05/sprint-04-deployment-http.json) · [Swagger en producción](assets/chapter-05/sprint-04-swagger-publico.png)
 
 </details>
 
@@ -4779,7 +4780,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     </tr>
     <tr>
       <td align="center">URL del video</td>
-      <td align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQCXWmxVVzRyTKLNnMjuRh8cAanVcxuNzSX2roCt7lOrZm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWoAks" target="_blank">Ver entrevista de validación: Entrevista Agricultor 3</a></td>
+      <td align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQCXWmxVVzRyTKLNnMjuRh8cAanVcxuNzSX2roCt7lOrZm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWoAks" target="_blank">Validación Agricultor (Stream)</a></td>
     </tr>
     <tr>
       <td align="center"><b>Fotografía</b></td>
@@ -4850,7 +4851,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     </tr>
     <tr>
       <td align="center">URL del video</td>
-      <td align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQDhDCYqAhxbSKhg92qWZNqhAYT4gneD9GoPPK-jzUowbr8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=vkukAa" target="_blank">Ver entrevista de validación: Entrevista Agricultor Dos</a></td>
+      <td align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQDhDCYqAhxbSKhg92qWZNqhAYT4gneD9GoPPK-jzUowbr8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=vkukAa" target="_blank">Validación Agricultor (Stream)</a></td>
     </tr>
     <tr>
       <td align="center"><b>Fotografía</b></td>
@@ -4923,7 +4924,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     <tr>
       <td align="center">URL del video</td>
       <td align="center">
-        <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA3Ki7VhhDdQIWWQzMUBKdlAX8OWAtP6xUPKwXCyBXh3w0?e=9NLXS5" target="_blank">Video evidencia</a>
+        <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA3Ki7VhhDdQIWWQzMUBKdlAX8OWAtP6xUPKwXCyBXh3w0?e=9NLXS5" target="_blank">Validación Comerciante (Stream)</a>
       </td>
     </tr>
     <tr>
@@ -5205,8 +5206,8 @@ El video presenta el recorrido de Allpatek por el catálogo de parcelas, la info
     
 | Tipo | Enlace del Video |
 | :--- | :---: |
-| **About the Product (YouTube)** | <a href="https://www.youtube.com/watch?v=se1KsUnUtmI">Ver About the Product</a> |
-| **About the Product (Microsoft Stream)** | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBjoFXsy1XOTZzY_L08Ps3OAQjs3OMtjF0pjF8OC38QGwk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tSZGKT">Ver About the Product</a> |
+| **About the Product (YouTube)** | <a href="https://www.youtube.com/watch?v=se1KsUnUtmI">YouTube</a> |
+| **About the Product (Microsoft Stream)** | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBjoFXsy1XOTZzY_L08Ps3OAQjs3OMtjF0pjF8OC38QGwk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tSZGKT">Stream</a> |
 
 
     
@@ -5252,8 +5253,8 @@ El video reúne la experiencia de trabajo de TerraNova en Allpatek, las responsa
     
 | Tipo | Enlace del Video |
 | :--- | :---: |
-| **About the Team (YouTube)** | <a href="https://youtu.be/A21O5V0Lg9M">Ver About the Team</a> |
-| **About the Team (Microsoft Stream)** | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQA518jIj7mNSL1Y-mU3XkJNAbZQB-AB4fLiWgRK-5NOgVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7M7tir">Ver About the Team</a> |
+| **About the Team (YouTube)** | <a href="https://youtu.be/A21O5V0Lg9M">YouTube</a> |
+| **About the Team (Microsoft Stream)** | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQA518jIj7mNSL1Y-mU3XkJNAbZQB-AB4fLiWgRK-5NOgVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7M7tir">Stream</a> |
 
 
     
@@ -5309,11 +5310,11 @@ Los repositorios de Allpatek reúnen el informe, la landing page, la aplicación
 
 | Producto | Repositorio |
 | :--- | :---: |
-| **Informe** | [allpatek-report](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-report) |
-| **Landing Page** | [allpatek-website](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website) |
-| **Web App** | [allpatek-webapp](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp) |
-| **Backend** | [allpatek-platform](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform) |
-| **Mock API** | [allpatek-platform-mock](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock) |
+| **Informe** | [TerraNova/allpatek-report](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-report) |
+| **Landing Page** | [TerraNova/allpatek-website](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website) |
+| **Web App** | [TerraNova/allpatek-webapp](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp) |
+| **Backend** | [TerraNova/allpatek-platform](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform) |
+| **Mock API** | [TerraNova/allpatek-platform-mock](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock) |
 
 </div>
 
@@ -5327,13 +5328,13 @@ Los enlaces de despliegue permiten acceder a la landing page, la aplicación web
 
 | Producto | Plataforma | Enlace |
 | :--- | :---: | :---: |
-| **Landing Page** | GitHub Pages | [ALLPATEK](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) |
-| **Web App** | Netlify | [Aplicación web](https://terranova-allpatek.netlify.app/) |
+| **Landing Page** | GitHub Pages | [Landing Page](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) |
+| **Web App** | Netlify | [Web App](https://terranova-allpatek.netlify.app/) |
 | **API REST** | Backend | [API v1](https://allpatek.proyectaconsultora.com/api/v1) |
-| **Swagger UI** | Backend | [Documentación de servicios](https://allpatek.proyectaconsultora.com/swagger-ui/index.html) |
-| **Mock API** | Azure App Service | [Mock API](https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/) |
-| **Términos y Condiciones** | GitHub Pages | [Español](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-terminos-y-condiciones-es.pdf) · [English](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-terms-and-conditions-en.pdf) |
-| **Política de Privacidad** | GitHub Pages | [Español](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-politica-de-privacidad-es.pdf) · [English](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-privacy-policy-en.pdf) |
+| **Swagger UI** | Backend | [Swagger UI](https://allpatek.proyectaconsultora.com/swagger-ui/index.html) |
+| **Mock API** | Azure App Service | [API simulada (Azure)](https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/) |
+| **Términos y Condiciones** | GitHub Pages | [Español · PDF](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-terminos-y-condiciones-es.pdf) · [English · PDF](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-terms-and-conditions-en.pdf) |
+| **Política de Privacidad** | GitHub Pages | [Español · PDF](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-politica-de-privacidad-es.pdf) · [English · PDF](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-privacy-policy-en.pdf) |
 
 </div>
 
@@ -5347,10 +5348,10 @@ Los tableros de Trello reúnen el Product Backlog y el seguimiento de los cuatro
 
 | Artefacto de Gestión | Herramienta | Enlace Público al Tablero |
 | :--- | :---: | :---: |
-| **Product Backlog & Sprint 1 Board** | Trello | <a href="https://trello.com/b/A0csigUo/terranova">Ver Tablero - ALLPATEK </a><br />[Captura](assets/chapter-05/trello-sprint-01.png) |
-| **Product Backlog & Sprint 2 Board** | Trello | <a href="https://trello.com/b/wg5hoQwD/allpatek-sprint-02">Ver Sprint 2</a><br />[Captura](assets/chapter-05/trello-sprint-02.png) |
-| **Product Backlog & Sprint 3 Board** | Trello | <a href="https://trello.com/b/PffylQcc/allpatek-sprint-03">Ver Sprint 3</a><br />[Captura](assets/chapter-05/trello-sprint-03.png) |
-| **Product Backlog & Sprint 4 Board** | Trello | <a href="https://trello.com/b/Rowl4alL/allpatek-sprint-04">Ver Sprint 4</a><br />[Captura](assets/chapter-05/trello-sprint-04.png) |
+| **Product Backlog & Sprint 1 Board** | Trello | <a href="https://trello.com/b/A0csigUo/terranova">Trello – Backlog</a><br />[Sprint 1 · Captura](assets/chapter-05/trello-sprint-01.png) |
+| **Product Backlog & Sprint 2 Board** | Trello | <a href="https://trello.com/b/wg5hoQwD/allpatek-sprint-02">Trello – Sprint 2</a><br />[Sprint 2 · Captura](assets/chapter-05/trello-sprint-02.png) |
+| **Product Backlog & Sprint 3 Board** | Trello | <a href="https://trello.com/b/PffylQcc/allpatek-sprint-03">Trello – Sprint 3</a><br />[Sprint 3 · Captura](assets/chapter-05/trello-sprint-03.png) |
+| **Product Backlog & Sprint 4 Board** | Trello | <a href="https://trello.com/b/Rowl4alL/allpatek-sprint-04">Trello – Sprint 4</a><br />[Sprint 4 · Captura](assets/chapter-05/trello-sprint-04.png) |
 
 </div>
 
@@ -5364,12 +5365,12 @@ Los tableros y prototipos reúnen los modelos de descubrimiento, las decisiones 
 
 | Artefacto | Herramienta | Enlace |
 | :--- | :---: | :---: |
-| **Lean UX Canvas** | Miro | <a href="https://miro.com/app/board/uXjVHInt5w4=/">Ver Tablero</a> |
-| **Event Storming** | Miro | <a href="https://miro.com/app/board/uXjVEOzTlmg=/?share_link_id=401600368120">Ver Tablero</a> |
-| **Wireflow** | Figma | <a href="https://www.figma.com/board/KAFi24QzlDrbm4DzuM1DgV/Untitled?node-id=0-1&t=xxM3mTqylB25csWf-1">Ver Wireflow</a> |
-| **User Flow** | Figma | <a href="https://www.figma.com/board/qh5vL4xQoPmKWNJbFj7TGj/Untitled?node-id=0-1&t=gEVZUOH5xRFhc4Dp-1">Ver User Flow</a> |
-| **Prototipo Desktop (Web App)** | Figma | <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=85-504&t=DTHiWfYH71axACfB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=123%3A494&show-proto-sidebar=1">Ver Prototipo Desktop</a> |
-| **Prototipo Mobile (Web App)** | Figma | <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=257-10099&t=g4J1J50GPL689wBS-1&scaling=scale-down&content-scaling=fixed&page-id=236%3A5996">Ver Prototipo Mobile</a> |
+| **Lean UX Canvas** | Miro | <a href="https://miro.com/app/board/uXjVHInt5w4=/">Lean UX (Miro)</a> |
+| **Event Storming** | Miro | <a href="https://miro.com/app/board/uXjVEOzTlmg=/?share_link_id=401600368120">Event Storming (Miro)</a> |
+| **Wireflow** | Figma | <a href="https://www.figma.com/board/KAFi24QzlDrbm4DzuM1DgV/Untitled?node-id=0-1&t=xxM3mTqylB25csWf-1">Wireflows (Figma)</a> |
+| **User Flow** | Figma | <a href="https://www.figma.com/board/qh5vL4xQoPmKWNJbFj7TGj/Untitled?node-id=0-1&t=gEVZUOH5xRFhc4Dp-1">User Flows (Figma)</a> |
+| **Prototipo Desktop (Web App)** | Figma | <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=85-504&t=DTHiWfYH71axACfB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=123%3A494&show-proto-sidebar=1">Prototipo Desktop (Figma)</a> |
+| **Prototipo Mobile (Web App)** | Figma | <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=257-10099&t=g4J1J50GPL689wBS-1&scaling=scale-down&content-scaling=fixed&page-id=236%3A5996">Prototipo Mobile (Figma)</a> |
 
 </div>
 
@@ -5385,11 +5386,11 @@ Las grabaciones documentan las entrevistas iniciales con agricultores y comercia
 
 | Entrevistado | Tipo de Video | Enlace |
 | :--- | :--- | :---: |
-| **Rosa Flores** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBbQDY3p2SiRq-xBW2hRB-dARiTcCuKw4tJ7sUQ8oeVau8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iVsXEQ">Ver entrevista de Rosa Flores</a> |
-| **Gustavo Adolfo Suyo** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG">Ver entrevista de Gustavo Adolfo Suyo</a> |
-| **Irma Barreto Castro** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F">Ver entrevista de Irma Barreto Castro</a> |
-| **César Hugo Egocheaga** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQA2ALZ3uFutSaQ8ve7Nk7hqAXADf3-eTjCN6dlRHIPgDVI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MX0bNw">Ver entrevista de César Hugo Egocheaga</a> |
-| **Carolin Solsol** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ">Ver entrevista de Carolin Solsol</a> |
+| **Rosa Flores** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBbQDY3p2SiRq-xBW2hRB-dARiTcCuKw4tJ7sUQ8oeVau8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iVsXEQ">Entrevista – Rosa</a> |
+| **Gustavo Adolfo Suyo** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG">Entrevista – Gustavo</a> |
+| **Irma Barreto Castro** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F">Entrevista – Irma</a> |
+| **César Hugo Egocheaga** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQA2ALZ3uFutSaQ8ve7Nk7hqAXADf3-eTjCN6dlRHIPgDVI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MX0bNw">Entrevista – César</a> |
+| **Carolin Solsol** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ">Entrevista – Carolin</a> |
 
 </div>
 
@@ -5403,9 +5404,9 @@ Las demostraciones permiten recorrer los prototipos de escritorio y móvil y con
 
 | Video | Tipo | Enlace |
 | :--- | :--- | :---: |
-| **Navegación del prototipo Desktop** | Prototypes | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQDF54TKL6PlS58DK7p4wuJAAQiikz0rs6edE33i_ATjpPk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7pTDmu">Ver navegación del Prototipo</a> |
-| **Navegación del prototipo Mobile** | Prototypes | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQAF9cog3awORKq4HYfc7F9uAa-vd6s6V_oT3BiDwhjeADQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y3j1dP">Ver navegación del Prototipo</a> |
-| **Evidencia de ejecución del Sprint 1** | Sprint | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQApudu7-aW0R6zofbarn9-pAd96aUTXm_GwyTKAwac5l90?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7oUJHv">Ver ejecución histórica del Sprint 1</a> |
+| **Navegación del prototipo Desktop** | Prototypes | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQDF54TKL6PlS58DK7p4wuJAAQiikz0rs6edE33i_ATjpPk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7pTDmu">Demo Desktop (Stream)</a> |
+| **Navegación del prototipo Mobile** | Prototypes | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQAF9cog3awORKq4HYfc7F9uAa-vd6s6V_oT3BiDwhjeADQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y3j1dP">Demo Mobile (Stream)</a> |
+| **Evidencia de ejecución del Sprint 1** | Sprint | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQApudu7-aW0R6zofbarn9-pAd96aUTXm_GwyTKAwac5l90?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7oUJHv">Sprint 1 (Stream)</a> |
 
 </div>
 
@@ -5419,11 +5420,11 @@ Las grabaciones reúnen las sesiones de validación y las presentaciones de Allp
 
 | Video | Tipo | Enlace |
 | :--- | :--- | :---: |
-| **App Validation (1)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQCXWmxVVzRyTKLNnMjuRh8cAanVcxuNzSX2roCt7lOrZm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWoAks">Ver sesión de validación 1</a> |
-| **App Validation (2)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQDhDCYqAhxbSKhg92qWZNqhAYT4gneD9GoPPK-jzUowbr8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vkukAa">Ver sesión de validación 2</a> |
-| **App Validation (3)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA3Ki7VhhDdQIWWQzMUBKdlAX8OWAtP6xUPKwXCyBXh3w0?e=9NLXS5">Ver sesión de validación 3</a> |
-| **About the Product** | About the product | <a href="https://www.youtube.com/watch?v=se1KsUnUtmI">Ver en YouTube</a> |
-| **About the Team** | About the team | <a href="https://youtu.be/A21O5V0Lg9M">Ver en YouTube</a><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQA518jIj7mNSL1Y-mU3XkJNAbZQB-AB4fLiWgRK-5NOgVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7M7tir">Ver en Microsoft Stream</a> |
+| **App Validation (1)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQCXWmxVVzRyTKLNnMjuRh8cAanVcxuNzSX2roCt7lOrZm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWoAks">Validación Agricultor (Stream)</a> |
+| **App Validation (2)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQDhDCYqAhxbSKhg92qWZNqhAYT4gneD9GoPPK-jzUowbr8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vkukAa">Validación Agricultor (Stream)</a> |
+| **App Validation (3)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA3Ki7VhhDdQIWWQzMUBKdlAX8OWAtP6xUPKwXCyBXh3w0?e=9NLXS5">Validación Comerciante (Stream)</a> |
+| **About the Product** | About the product | <a href="https://www.youtube.com/watch?v=se1KsUnUtmI">YouTube</a> |
+| **About the Team** | About the team | <a href="https://youtu.be/A21O5V0Lg9M">YouTube</a><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQA518jIj7mNSL1Y-mU3XkJNAbZQB-AB4fLiWgRK-5NOgVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7M7tir">Stream</a> |
 
 </div>
 
@@ -5431,7 +5432,7 @@ Las grabaciones reúnen las sesiones de validación y las presentaciones de Allp
 
 ## Anexo I. Usuarios de Prueba
 
-Cuentas de prueba para los segmentos Agricultor Familiar y Comerciante Urbano de la [Web App de ALLPATEK](https://terranova-allpatek.netlify.app/).
+Cuentas de prueba para los segmentos Agricultor Familiar y Comerciante Urbano de la [Web App](https://terranova-allpatek.netlify.app/).
 
 <div align="center">
 
