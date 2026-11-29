@@ -218,27 +218,35 @@ Repositorios del proyecto:
 </div>
 
 
-#### Contribuciones Sprint 1 ( Landing )
+#### Contribuciones Sprint 1 
 
 <p align="center">
   <a href="assets/chapter-05/insight-spint-01.png">
-    <img src="assets/chapter-05/insight-spint-01.png" alt="GitHub Contributors de la Landing Page ALLPATEK con las contribuciones de los cinco integrantes" width="900" />
+    <img src="assets/chapter-05/insights-04-tb2.png" alt="GitHub Contributors de la Landing Page ALLPATEK con las contribuciones de los cinco integrantes" width="700" />
   </a>
 </p>
 
-#### Contribuciones Sprint 2 ( Frontend )
+#### Contribuciones Sprint 2 
 
 <p align="center">
-  <a href="assets/chapter-05/sprint02.png">
-    <img src="assets/chapter-05/sprint02.png" alt="Captura histórica de GitHub Contributors de allpatek-webapp con los cinco integrantes del equipo" width="900" />
+  <a href="assets/chapter-05/insights-04-tb2-web.png">
+    <img src="assets/chapter-05/sprint02.png" alt="Captura histórica de GitHub Contributors de allpatek-webapp con los cinco integrantes del equipo" width="700" />
   </a>
 </p>
 
-#### Contribuciones Sprint 3 ( Backend )
+#### Contribuciones Sprint 3 
 
 <p align="center">
   <a href="assets/chapter-05/insight03.png">
-    <img src="assets/chapter-05/insight03.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="900" />
+    <img src="assets/chapter-05/insight03.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="700" />
+  </a>
+</p>
+
+#### Contribuciones Sprint 4
+
+<p align="center">
+  <a href="assets/chapter-05/insights-04-tb2-platform.png">
+    <img src="assets/chapter-05/insight03.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="700" />
   </a>
 </p>
 
@@ -3173,7 +3181,7 @@ Los commits siguen Conventional Commits, en inglés. Las ramas se iban integrand
 Capturas de Insights / Contributors y Commits del repositorio. Ahí se ve quién committeó, con qué frecuencia y cuánto código sumó cada uno:
 
 <p align="center">
-  <a href="assets/chapter-05/insight-spint-01.png">
+  <a href="assets/chapter-05/insights-04-tb2.png">
     <img src="assets/chapter-05/insight-spint-01.png" alt="GitHub Contributors de la Landing Page ALLPATEK con las contribuciones de los cinco integrantes" width="900" />
   </a>
 </p>
@@ -3846,7 +3854,7 @@ Todos los miembros del equipo tienen commits de implementación en la **Web Appl
 
 <p align="center">
   <a href="assets/chapter-05/sprint02.png">
-    <img src="assets/chapter-05/sprint02.png" alt="Captura histórica de GitHub Contributors de allpatek-webapp con los cinco integrantes del equipo" width="900" />
+    <img src="assets/chapter-05/insights-04-tb2-web.png" alt="Captura histórica de GitHub Contributors de allpatek-webapp con los cinco integrantes del equipo" width="900" />
   </a>
 </p>
 
@@ -4801,13 +4809,23 @@ Para repetirlo, se configuran una contraseña local y una clave de firma como in
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
-| Integrante | Usuario GitHub | Repositorio |
-| :--- | :--- | :--- |
-| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | |
-| Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | allpatek-website (navegación y adaptación móvil), allpatek-webapp (bóveda y formulario de tarjeta), allpatek-platform (contenedores y pruebas) y allpatek-report (arquitectura y despliegue). |
-| Orellana Rodríguez, Mel Andree | melandree8 | |
-| Raymundo Villarroel, Abigail Nadhim | AbigailRV | |
-| Vera Solsol, Nayely Macarena | Macaxprogram29 | |
+
+
+En el Sprint 4 el trabajo pasó al backend: el repositorio allpatek-platform (Java, Spring Boot y MySQL). Cada integrante llevó su bounded context en una rama feature/* y, al cerrar, se integró a develop. Los commits siguen Conventional Commits en inglés, igual que en los sprints anteriores.
+
+
+
+<p align="center">
+  <a href="assets/chapter-05/insight03.png">
+    <img src="assets/chapter-05/insights-04-tb2-platform.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="900" />
+  </a>
+</p>
+
+
+
+
+
+
 
 ## 5.3. Validation Interviews
 
