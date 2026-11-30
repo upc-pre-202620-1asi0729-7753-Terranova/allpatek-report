@@ -30,12 +30,12 @@
 <h3 align="center">Integrantes</h3>
 
 <p align="center">
-  <b>Código</b> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <b>Apellidos y Nombres</b><br>
-  u20241f246 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Atauje Barreto, Alexander Sebastián<br>
-  u202215188 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Egocheaga Suyo, Miguel Angel<br>
-  u202116018 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Orellana Rodríguez, Mel Andree<br>
-  U20231h171 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Vera Solsol, Nayely Macarena<br>
-  u202318001 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Raymundo Villarroel, Abigail Nadhim
+  <b>Código</b> &emsp;&emsp;&emsp;&emsp; <b>Apellidos y Nombres</b> &emsp;&emsp;&emsp;&emsp;&emsp;&nbsp;<br>
+  <samp>u20241f246</samp> &emsp;&emsp; Atauje Barreto, Alexander Sebastián<br>
+  <samp>u202215188</samp> &emsp;&emsp; Egocheaga Suyo, Miguel Angel &emsp;&emsp;&nbsp;<br>
+  <samp>u202116018</samp> &emsp;&emsp; Orellana Rodríguez, Mel Andree &emsp;&nbsp;&nbsp;<br>
+  <samp>u20231h171</samp> &emsp;&emsp; Vera Solsol, Nayely Macarena &emsp;&emsp;&nbsp;&nbsp;<br>
+  <samp>u202318001</samp> &emsp;&emsp; Raymundo Villarroel, Abigail Nadhim
 </p>
 
 <p align="center">&nbsp;</p>
@@ -53,8 +53,10 @@
 
 ## Registro de Versiones del Informe
 
+El registro reúne las modificaciones relevantes del informe por entrega, fecha y autor. Permite seguir la evolución de los contenidos y las correcciones realizadas durante el proyecto.
+
 | Versión | Fecha | Autor | Descripción de modificación |
-|:-------:|:----------:|:-----------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| :---: | :---: | :--- | :--- |
 | AV1 | 06/09/2026 | Orellana Rodríguez, Mel Andree | Redacción de General Style Guidelines y Web Style Guidelines |
 | AV1 | 06/09/2026 | Orellana Rodríguez, Mel Andree | Definición de Organization, Labeling, Searching y Navigation Systems |
 | AV1 | 06/09/2026 | Orellana Rodríguez, Mel Andree | Configuración de SEO Tags y Meta Tags |
@@ -122,11 +124,45 @@
 | AV2 | 04/11/2026 | Egocheaga Suyo, Miguel Angel | Desarrollo de la capa de infraestructura de escrow-payments: entidad JPA wallets, embeddable de tarjeta, repositorio Spring Data y adaptador del repositorio |
 | AV2 | 04/11/2026 | Egocheaga Suyo, Miguel Angel | Implementación de la API REST del bounded context escrow-payments mediante los endpoints GET/POST /api/v1/wallets y PUT /api/v1/wallets/{id} para consultar el monto de demostración y la tarjeta enmascarada |
 | AV2 | 07/11/2026 | Egocheaga Suyo, Miguel Angel | Documentación de la API de custodia en Swagger UI con el tag escrow, cubriendo el alta de wallet, la consulta de saldo de demostración y la actualización por identificador |
+| TB2 | 25/11/2026 | Raymundo Villarroel, Abigail Nadhim | Implementación de los iconos de redes sociales (Facebook, Instagram, LinkedIn y YouTube) en el footer de la Landing Page, con enlaces a las páginas oficiales |
+| TB2 | 25/11/2026 | Raymundo Villarroel, Abigail Nadhim | Redacción de los Términos y Condiciones y la Política de Privacidad en español e inglés, con descarga en PDF desde el footer según el idioma activo |
+| TB2 | 25/11/2026 | Raymundo Villarroel, Abigail Nadhim | Implementación de la sección de Anexos: repositorios, enlaces de despliegue, tableros de Trello, artefactos de diseño y videos del proyecto |
+| TB2 | 25/11/2026 | Raymundo Villarroel, Abigail Nadhim | Registro de los reportes de participación de AV1, TB1, AV2 y TB2 en el Anexo A |
+| TB2 | 25/11/2026 | Raymundo Villarroel, Abigail Nadhim | Creación de la estructura de la sección 5.2.4 (Sprint 4) con las tablas de planificación, backlog, evidencias y colaboración para completar |
+| TB2 | 25/11/2026 | Raymundo Villarroel, Abigail Nadhim | Registro de los usuarios de prueba de la aplicación web (agricultor y comerciante) en el Anexo I |
+| TB2 | 25/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de referencias Trello de los Sprints 1, 2 y 3; incorporación del resumen visual del Sprint 2; revisión de figuras, leyendas y capturas ampliables; conciliación de historias, tareas y estimaciones; y verificación de identificadores, mensajes y fechas de commits contra GitHub |
+| TB2 | 25/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la captura original de Trello del Sprint 2, actualización de T020 a In-Process, registro de la diferencia entre 32 tarjetas y 33 tareas, y enlaces a las capturas en el Anexo D |
+| TB2 | 26/11/2026 | Atauje Barreto, Alexander Sebastián | Actualización de 5.2.4.5 con los resultados de 45 pruebas del backend; corrección de enlaces de anexos y videos; retiro de anotaciones fuera del alcance asignado y de la captura duplicada del Sprint 4. |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Implementación de Sprint Planning 4 y Team Collaboration Insights  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Implementación del Development Evidence for Sprint Review  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Actualización de About the Team añadiendo las Fotos de las Reuniones  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Actualización del About the Product implementando las reseñas positivas  |
+| TB2 | 26/11/2026 | Orellana Rodríguez, Mel Andree | Actualización del Trello Sprint 1, Sprint 2, Sprint 3 y Sprint 4  |
+| TB2 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Actualización del Lean UX Canvas en Miro y de su imagen en 1.2.2.4, con los segmentos del valle del Mantaro, las metas de negocio, la hipótesis principal y el experimento mínimo alineados con los problemas, supuestos e hipótesis del informe. |
+| TB2 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Actualización de los enlaces de YouTube y Microsoft Stream de About the Team en su sección y en el Anexo H. |
+| TB2 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Documentación de 5.2.4.6 con los enlaces de Swagger UI y OpenAPI, las 31 operaciones de la API publicada, la autenticación JWT, los esquemas de datos y las respuestas documentadas de los servicios del Sprint 4. |
+| TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Actualización de las tablas del anexo A,B,C,D |
+| TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Desarrollo del Sprint 1,2,3 |
+| TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Actualizacion del Sprint 1,2,3|
+| TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Desarrollo del PPT del proyecto |
+| TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Redacción de outcomes en Lean UX y enlace con personas, task matrix y journeys |
+| TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | User Stories y URLs de TS01, TS02 y TS04 alineadas con el API |
+| TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Acortar las introducciones de Lean UX, User Stories y diseño |
+| TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Retiro de US15, US18 y US27 del backlog; no están en la demo |
+| TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Conclusiones y recomendaciones en lenguaje de producto |
+| TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Retiro de TS05, US17 y SP01 del backlog; US09 como depósito de demostración |
+| TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Actualicé la arquitectura del Capítulo IV y expliqué en 5.2.4.7 cómo se activó y verificó la versión del backend en Proyecta. |
+| TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Corregí el desbordamiento de la Landing y el formulario de tarjeta de la Web App. Revisé ambas interfaces en español e inglés entre 320 y 1440 px. |
+| TB2 | 28/11/2026 | Egocheaga Suyo, Miguel Angel | Preparé el arranque local de la API y MySQL con Docker Compose y comprobé la bóveda y su relación con perfiles, contratos y evidencias mediante pruebas automatizadas. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Corrección de enlaces internos e índice; ajuste de la referencia de contraste WCAG AA; corrección de rótulos, imagen del frontend y descripciones de evidencias de Swagger del Sprint 4. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Incorporación de la hipótesis de alertas climáticas a partir del supuesto funcional existente y de la introducción de Student Outcome 3 indicada en el enunciado. |
+| TB2 | 28/11/2026 | Atauje Barreto, Alexander Sebastián | Revisión del informe con la rúbrica de TB2: corrección de una nota obsoleta, cierre de formato HTML, incorporación de textos alternativos y unificación de la descripción de los cuatro hitos agrícolas. |
+| TB2 | 29/11/2026 | Atauje Barreto, Alexander Sebastián | Conciliación de US05, US11, US19 y US23 en el Product Backlog; revisión de introducciones, conclusiones y recomendaciones; normalización de roles L/C, tablas, etiquetas de enlaces, vocabulario y ortografía. |
 
 
 ## Project Report Collaboration Insights
 
-El informe y el código están en GitHub. Cada integrante trabaja en el repositorio que le toca (landing, frontend, mock o backend) y el avance se ve por sprint, con ramas por entregable.
+La elaboración del informe reúne los aportes del equipo a lo largo de las entregas. Los registros de actividades y las evidencias de GitHub permiten relacionar ese trabajo con el desarrollo de la landing page, la aplicación web y los servicios de Allpatek.
 
 Repositorios del proyecto:
 
@@ -140,23 +176,23 @@ Repositorios del proyecto:
     </thead>
     <tbody>
       <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Orellana Rodríguez, Mel Andree</strong></td>
+        <td><strong>Orellana Rodríguez, Mel Andree</strong></td>
         <td style="border: 1px solid #dddddd; padding: 8px; text-align: center;">melandree08</td>
       </tr>
       <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Egocheaga Suyo, Miguel Angel</strong></td>
+        <td><strong>Egocheaga Suyo, Miguel Angel</strong></td>
         <td style="border: 1px solid #dddddd; padding: 8px; text-align: center;">MiguelAngel0107</td>
       </tr>
       <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Atauje Barreto, Alexander Sebastián</strong></td>
+        <td><strong>Atauje Barreto, Alexander Sebastián</strong></td>
         <td style="border: 1px solid #dddddd; padding: 8px; text-align: center;">Alexander1Alexander2</td>
       </tr>
       <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Vera Solsol, Nayely Macarena</strong></td>
+        <td><strong>Vera Solsol, Nayely Macarena</strong></td>
         <td style="border: 1px solid #dddddd; padding: 8px; text-align: center;">Macaxprogram29</td>
       </tr>
       <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Raymundo Villarroel, Abigail Nadhim</strong></td>
+        <td><strong>Raymundo Villarroel, Abigail Nadhim</strong></td>
         <td style="border: 1px solid #dddddd; padding: 8px; text-align: center;">AbigailRV</td>
       </tr>
     </tbody>
@@ -166,165 +202,197 @@ Repositorios del proyecto:
 
 
 | Integrante | Tareas Asignadas |
-|---|---|
-| Atauje Barreto, Alexander Sebastián | Capítulo I completo: Introduction, Startup Profile (Startup Description, Team Member Profiles), Solution Profile (Background & Problematic, Lean UX Process: Problem Statements, Assumptions, Hypothesis Statements, Lean UX Canvas), Target Segments. Alineación del Alcance General del Proyecto (Contratación Digital, Seguimiento de Hitos/Trazabilidad y Conexión Directa entre Actores). Maquetación e implementación web de las secciones Services (HTML5 & CSS Grid Layout) y Milestones / How It Works (HTML5 & CSS Layout) de la Landing Page. Modularización de estilos, refactorización y gestión de ramas en GitHub (feature/services, feature/how-it-works). Responsable del área alerts-management en el desarrollo de la solución para la entrega TB1. Elaboración del material de exposición, grabación del video de presentación del equipo/producto y correcciones del informe. |
-| Egocheaga Suyo, Miguel Angel | Domain-Driven Software Architecture (Chapter 4.6), Design-Level EventStorming, Software Architecture Context, Container and Component Diagrams, Software Object-Oriented Design, Class Diagrams, Database Design and Database Diagrams; Landing Page Header/Navbar and Hero Section implementation, responsive styles and navigation behavior (HTML5, CSS3 and JavaScript). TB1: desarrollo del bounded context escrow-payments de la aplicación web (bóveda, depósito y seguimiento de desembolsos por hito). AV2: desarrollo de escrow-payments en el backend (allpatek-platform), con el agregado Wallet, persistencia JPA, endpoints GET/POST /api/v1/wallets y PUT /api/v1/wallets/{id}, y el tag escrow en Swagger. |
-| Orellana Rodríguez, Mel Andree | Style Guidelines, General Style Guidelines, Web Style Guidelines, Information Architecture, Organization Systems, Labeling Systems, SEO Tags and Meta Tags, Searching Systems, Navigation Systems, Landing Page UI Design, Landing Page Wireframe, Landing Page Mock-up, Web Applications UX/UI Design, Web Applications Wireframes, Web Applications Wireflow Diagrams, Web Applications Mock-ups, Web Applications User Flow Diagrams, Web Applications Prototyping,  Desarrollo del bounded context Shared, Desarrollo del bounded context agreements-management, Desarrollo de la estructura de Aplicación Web, Despliegue del Mock API en Azure, Correcciones en el Product Backlog, About the Product, About the Team, Sprint 3  |
-| Vera Solsol, Nayely Macarena | Impact Mapping, User Stories and Product Backlog (Chapter 3). Desarrollo del bounded context tracking-evidence de la aplicación web (capas de dominio, infraestructura, aplicación y presentación). Desarrollo e implementación integral del bounded context tracking-evidence en el backend (allpatek-platform), incluyendo sus capas de dominio, aplicación, infraestructura y la exposición de endpoints REST (/api/v1/evidence) para la gestión y trazabilidad de evidencias por hito. Documentación de la implementación del bounded context tracking-evidence en el backend y registro detallado de sus commits correspondientes al Sprint 3, elaboración de entrevistas y correcciones del report. |
-| Raymundo Villarroel, Abigail Nadhim | Requirements Elicitation & Analysis (Chapter 2): Competitors, Competitive Analysis Landscape & SWOT, Competitive Strategies and Tactics, Interviews (Design, Record and Analysis for both segments), User Personas, User Task Matrix, User Journey Mapping (As-Is), Empathy Mapping, Big Picture Event Storming (Mermaid), Ubiquitous Language; Landing Page Contact Section and Footer Section (HTML5 & CSS). TB1: desarrollo del bounded context parcel-management de la aplicación web (capas de dominio, infraestructura, aplicación y presentación) y correcciones del Capítulo II (Empathy Mapping, guías de entrevista, Event Storming y nomenclatura de assets). Desarrollo del bounded context parcel-management en el backend (allpatek-platform) y documentación de sus commits en Sprint 3. |
+| :--- | :--- |
+| Atauje Barreto, Alexander Sebastián | Capítulo I completo: Introduction, Startup Profile (Startup Description, Team Member Profiles), Solution Profile (Background & Problematic, Lean UX Process: Problem Statements, Assumptions, Hypothesis Statements, Lean UX Canvas), Target Segments. Alineación del Alcance General del Proyecto (Contratación Digital, Seguimiento de Hitos/Trazabilidad y Conexión Directa entre Actores). Maquetación e implementación web de las secciones Services (HTML5 & CSS Grid Layout) y Milestones / How It Works (HTML5 & CSS Layout) de la Landing Page. Modularización de estilos, refactorización y gestión de ramas en GitHub (feature/services, feature/how-it-works). Responsable del área alerts-management en el desarrollo de la solución para la entrega TB1. Elaboración del material de exposición, grabación del video de presentación del equipo/producto y correcciones del informe. TB2: corrección de los enlaces de Trello y de la evidencia visual de los Sprints 1, 2 y 3, revisión de la trazabilidad entre historias y tareas, y verificación de los commits documentados en frontend y backend. Actualización del Lean UX Canvas de Miro y de su imagen en el informe, alineados con los problemas, supuestos e hipótesis del Capítulo I. Actualización de los enlaces de About the Team en su sección y en el Anexo H. Documentación de los servicios del Sprint 4 en 5.2.4.6, con autenticación JWT, matriz de operaciones, esquemas y respuestas de la API. Corrección de referencias internas y descripciones de evidencias conforme al enunciado de TB2. |
+| Egocheaga Suyo, Miguel Angel | Domain-Driven Software Architecture (Chapter 4.6), Design-Level EventStorming, Software Architecture Context, Container and Component Diagrams, Software Object-Oriented Design, Class Diagrams, Database Design and Database Diagrams; Landing Page Header/Navbar and Hero Section implementation, responsive styles and navigation behavior (HTML5, CSS3 and JavaScript). TB1: desarrollo del bounded context escrow-payments de la aplicación web (bóveda, depósito y seguimiento de desembolsos por hito). AV2: desarrollo de escrow-payments en el backend (allpatek-platform), con el agregado Wallet, persistencia JPA, endpoints GET/POST /api/v1/wallets y PUT /api/v1/wallets/{id}, y el tag escrow en Swagger. En el TB2 contrasté los diagramas con el código, corregí la navegación móvil y el formulario de tarjeta, y probé el flujo que une perfiles, firmas, evidencias y saldo de demostración. También documenté cómo revisar el despliegue público y cómo reproducir la API con MySQL en local. |
+| Orellana Rodríguez, Mel Andree | Style Guidelines, General Style Guidelines, Web Style Guidelines, Information Architecture, Organization Systems, Labeling Systems, SEO Tags and Meta Tags, Searching Systems, Navigation Systems, Landing Page UI Design, Landing Page Wireframe, Landing Page Mock-up, Web Applications UX/UI Design, Web Applications Wireframes, Web Applications Wireflow Diagrams, Web Applications Mock-ups, Web Applications User Flow Diagrams, Web Applications Prototyping, Desarrollo del bounded context Shared, Desarrollo del bounded context agreements-management, Desarrollo de la estructura de Aplicación Web, Despliegue del Mock API en Azure, Correcciones en el Product Backlog, About the Product (reseñas positivas), About the Team (fotos de reuniones), Sprint 3, Sprint Planning 4, Team Collaboration Insights, Development Evidence for Sprint Review, Actualización de tableros Trello (Sprints 1-4), Redacción de Sprint Goals y desglose de Sprint Backlogs |
+| Vera Solsol, Nayely Macarena | Impact Mapping, User Stories y Product Backlog (Chapter 3), así como la elaboración de los Sprint Backlogs 1, 2 y 3. Desarrollo del bounded context tracking-evidence de la aplicación web (capas de dominio, infraestructura, aplicación y presentación). Desarrollo e implementación integral del bounded context tracking-evidence en el backend (allpatek-platform), incluyendo sus capas de dominio, aplicación, infraestructura y la exposición de endpoints REST (/api/v1/evidence) para la gestión y trazabilidad de evidencias por hito. Documentación de la implementación del bounded context tracking-evidence en el backend y registro detallado de sus commits correspondientes al Sprint 3. Elaboración de la presentación (PPT) del proyecto, desarrollo de entrevistas y correcciones del report.|
+| Raymundo Villarroel, Abigail Nadhim | Requirements Elicitation & Analysis (Chapter 2): Competitors, Competitive Analysis Landscape & SWOT, Competitive Strategies and Tactics, Interviews (Design, Record and Analysis for both segments), User Personas, User Task Matrix, User Journey Mapping (As-Is), Empathy Mapping, Big Picture Event Storming (Mermaid), Ubiquitous Language; Landing Page Contact Section and Footer Section (HTML5 & CSS). TB1: desarrollo del bounded context parcel-management de la aplicación web (capas de dominio, infraestructura, aplicación y presentación) y correcciones del Capítulo II (Empathy Mapping, guías de entrevista, Event Storming y nomenclatura de assets). Desarrollo del bounded context parcel-management en el backend (allpatek-platform) y documentación de sus commits en Sprint 3. TB2: implementación de redes sociales y documentos legales (Términos y Condiciones y Política de Privacidad en PDF) en la Landing Page, sección de Anexos del informe (repositorios, despliegues, Trello, artefactos, videos, reportes de participación y usuarios de prueba) y estructura del Sprint 4 (5.2.4). |
 
 <div align="center">
     
 | Tipo | Repositorio | Enlace URL |
-| :--- | :--- | :--- |
-| **Landing** | allpatek-website | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website" style="text-decoration: none;">Ver Repositorio</a> |
-| **Frontend** | allpatek-webapp | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp" style="text-decoration: none;">Ver Repositorio</a> |
-| **Mock API** | allpatek-platform-mock | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock" style="text-decoration: none;">Ver Repositorio</a> |
-| **Backend** | allpatek-platform | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform" style="text-decoration: none;">Ver Repositorio</a> |
+| :--- | :---: | :---: |
+| **Landing** | allpatek-website | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website">TerraNova/allpatek-website</a> |
+| **Frontend** | allpatek-webapp | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp">TerraNova/allpatek-webapp</a> |
+| **Mock API** | allpatek-platform-mock | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock">TerraNova/allpatek-platform-mock</a> |
+| **Backend** | allpatek-platform | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">TerraNova/allpatek-platform</a> |
     
 </div>
 
 
-#### Contribuciones Sprint 1 ( Landing )
+#### Contribuciones Sprint 1 
 
 <p align="center">
-  <img src="./assets/chapter-05/insight-spint-01.png" alt="Sprint01" width="65%" />
+  <a href="assets/chapter-05/insight-spint-01.png">
+    <img src="assets/chapter-05/insights-04-tb2.png" alt="GitHub Contributors de la Landing Page ALLPATEK con las contribuciones de los cinco integrantes" width="700" />
+  </a>
 </p>
 
-#### Contribuciones Sprint 2 ( Frontend )
+#### Contribuciones Sprint 2 
 
 <p align="center">
-  <img src="./assets/chapter-05/sprint2-image-ins.jpeg" alt="Sprint02" width="65%" />
+  <a href="assets/chapter-05/insights-04-tb2-web.png">
+    <img src="assets/chapter-05/insights-04-tb2-web.png" alt="Captura histórica de GitHub Contributors de allpatek-webapp con los cinco integrantes del equipo" width="700" />
+  </a>
 </p>
 
-#### Contribuciones Sprint 3 ( Backend )
+#### Contribuciones Sprint 3 
 
 <p align="center">
-  <img src="./assets/chapter-05/insight03.png" alt="Sprint03" width="65%" />
+  <a href="assets/chapter-05/insight03.png">
+    <img src="assets/chapter-05/insight03.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="700" />
+  </a>
+</p>
+
+#### Contribuciones Sprint 4
+
+<p align="center">
+  <a href="assets/chapter-05/insights-04-tb2-platform.png">
+    <img src="assets/chapter-05/insight03.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="700" />
+  </a>
 </p>
 
 
 ## Tabla de Contenidos
 
-* <a href="#capítulo-i-introducción" style="text-decoration: none;">Capítulo I: Introducción</a>
-  * <a href="#11-startup-profile" style="text-decoration: none;">1.1. Startup Profile</a>
-    * <a href="#111-descripción-de-la-startup" style="text-decoration: none;">1.1.1. Descripción de la Startup</a>
-    * <a href="#112-perfiles-de-integrantes-del-equipo" style="text-decoration: none;">1.1.2. Perfiles de integrantes del equipo</a>
-  * <a href="#12-solution-profile" style="text-decoration: none;">1.2. Solution Profile</a>
-    * <a href="#121-antecedentes-y-problemática" style="text-decoration: none;">1.2.1. Antecedentes y problemática</a>
-    * <a href="#122-lean-ux-process" style="text-decoration: none;">1.2.2. Lean UX Process</a>
-      * <a href="#1221-lean-ux-problem-statements" style="text-decoration: none;">1.2.2.1. Lean UX Problem Statements</a>
-      * <a href="#1222-lean-ux-assumptions" style="text-decoration: none;">1.2.2.2. Lean UX Assumptions</a>
-      * <a href="#1223-lean-ux-hypothesis-statements" style="text-decoration: none;">1.2.2.3. Lean UX Hypothesis Statements</a>
-      * <a href="#1224-lean-ux-canvas" style="text-decoration: none;">1.2.2.4. Lean UX Canvas</a>
-  * <a href="#13-segmentos-objetivo" style="text-decoration: none;">1.3. Segmentos objetivo</a>
-* <a href="#capítulo-ii-requirements-elicitation--analysis" style="text-decoration: none;">Capítulo II: Requirements Elicitation & Analysis</a>
-  * <a href="#21-competidores" style="text-decoration: none;">2.1. Competidores</a>
-    * <a href="#211-análisis-competitivo" style="text-decoration: none;">2.1.1. Análisis competitivo</a>
-    * <a href="#212-estrategias-y-tácticas-frente-a-competidores" style="text-decoration: none;">2.1.2. Estrategias y tácticas frente a competidores</a>
-  * <a href="#22-entrevistas" style="text-decoration: none;">2.2. Entrevistas</a>
-    * <a href="#221-diseño-de-entrevistas" style="text-decoration: none;">2.2.1. Diseño de entrevistas</a>
-    * <a href="#222-registro-de-entrevistas" style="text-decoration: none;">2.2.2. Registro de entrevistas</a>
-    * <a href="#223-análisis-de-entrevistas" style="text-decoration: none;">2.2.3. Análisis de entrevistas</a>
-  * <a href="#23-needfinding" style="text-decoration: none;">2.3. Needfinding</a>
-    * <a href="#231-user-personas" style="text-decoration: none;">2.3.1. User Personas</a>
-    * <a href="#232-user-task-matrix" style="text-decoration: none;">2.3.2. User Task Matrix</a>
-    * <a href="#233-user-journey-mapping" style="text-decoration: none;">2.3.3. User Journey Mapping</a>
-    * <a href="#234-empathy-mapping" style="text-decoration: none;">2.3.4. Empathy Mapping</a>
-  * <a href="#24-big-picture-event-storming" style="text-decoration: none;">2.4. Big Picture Event Storming</a>
-  * <a href="#25-ubiquitous-language" style="text-decoration: none;">2.5. Ubiquitous Language</a>
-* <a href="#capítulo-iii-requirements-specification" style="text-decoration: none;">Capítulo III: Requirements Specification</a>
-  * <a href="#31-user-stories" style="text-decoration: none;">3.1. User Stories</a>
-  * <a href="#32-impact-mapping" style="text-decoration: none;">3.2. Impact Mapping</a>
-  * <a href="#33-product-backlog" style="text-decoration: none;">3.3. Product Backlog</a>
-* <a href="#capítulo-iv-product-design" style="text-decoration: none;">Capítulo IV: Product Design</a>
-  * <a href="#41-style-guidelines" style="text-decoration: none;">4.1. Style Guidelines</a>
-    * <a href="#411-general-style-guidelines" style="text-decoration: none;">4.1.1. General Style Guidelines</a>
-    * <a href="#412-web-style-guidelines" style="text-decoration: none;">4.1.2. Web Style Guidelines</a>
-  * <a href="#42-information-architecture" style="text-decoration: none;">4.2. Information Architecture</a>
-    * <a href="#421-organization-systems" style="text-decoration: none;">4.2.1. Organization Systems</a>
-    * <a href="#422-labeling-systems" style="text-decoration: none;">4.2.2. Labeling Systems</a>
-    * <a href="#423-seo-tags-and-meta-tags" style="text-decoration: none;">4.2.3. SEO Tags and Meta Tags</a>
-    * <a href="#424-searching-systems" style="text-decoration: none;">4.2.4. Searching Systems</a>
-    * <a href="#425-navigation-systems" style="text-decoration: none;">4.2.5. Navigation Systems</a>
-  * <a href="#43-landing-page-ui-design" style="text-decoration: none;">4.3. Landing Page UI Design</a>
-    * <a href="#431-landing-page-wireframe" style="text-decoration: none;">4.3.1. Landing Page Wireframe</a>
-    * <a href="#432-landing-page-mock-up" style="text-decoration: none;">4.3.2. Landing Page Mock-up</a>
-  * <a href="#44-web-applications-uxui-design" style="text-decoration: none;">4.4. Web Applications UX/UI Design</a>
-    * <a href="#441-web-applications-wireframes" style="text-decoration: none;">4.4.1. Web Applications Wireframes</a>
-    * <a href="#442-web-applications-wireflow-diagrams" style="text-decoration: none;">4.4.2. Web Applications Wireflow Diagrams</a>
-    * <a href="#443-web-applications-mock-ups" style="text-decoration: none;">4.4.3. Web Applications Mock-ups</a>
-    * <a href="#444-web-applications-user-flow-diagrams" style="text-decoration: none;">4.4.4. Web Applications User Flow Diagrams</a>
-  * <a href="#45-web-applications-prototyping" style="text-decoration: none;">4.5. Web Applications Prototyping</a>
-  * <a href="#46-domain-driven-software-architecture" style="text-decoration: none;">4.6. Domain-Driven Software Architecture</a>
-    * <a href="#461-design-level-event-storming" style="text-decoration: none;">4.6.1. Design-Level Event Storming</a>
-    * <a href="#462-software-architecture-context-diagram" style="text-decoration: none;">4.6.2. Software Architecture Context Diagram</a>
-    * <a href="#463-software-architecture-container-diagrams" style="text-decoration: none;">4.6.3. Software Architecture Container Diagrams</a>
-    * <a href="#464-software-architecture-components-diagrams" style="text-decoration: none;">4.6.4. Software Architecture Components Diagrams</a>
-  * <a href="#47-software-object-oriented-design" style="text-decoration: none;">4.7. Software Object-Oriented Design</a>
-    * <a href="#471-class-diagrams" style="text-decoration: none;">4.7.1. Class Diagrams</a>
-  * <a href="#48-database-design" style="text-decoration: none;">4.8. Database Design</a>
-    * <a href="#481-database-diagrams" style="text-decoration: none;">4.8.1. Database Diagrams</a>
-* <a href="#capítulo-v-product-implementation-validation--deployment" style="text-decoration: none;">Capítulo V: Product Implementation, Validation & Deployment</a>
-  * <a href="#51-software-configuration-management" style="text-decoration: none;">5.1. Software Configuration Management</a>
-    * <a href="#511-software-development-environment-configuration" style="text-decoration: none;">5.1.1. Software Development Environment Configuration</a>
-    * <a href="#512-source-code-management" style="text-decoration: none;">5.1.2. Source Code Management</a>
-    * <a href="#513-source-code-style-guide--conventions" style="text-decoration: none;">5.1.3. Source Code Style Guide & Conventions</a>
-    * <a href="#514-software-deployment-configuration" style="text-decoration: none;">5.1.4. Software Deployment Configuration</a>
-  * <a href="#52-landing-page-services--applications-implementation" style="text-decoration: none;">5.2. Landing Page, Services & Applications Implementation</a>
-    * <a href="#521-sprint-1" style="text-decoration: none;">5.2.1. Sprint 1</a>
-      * <a href="#5211-sprint-planning-1" style="text-decoration: none;">5.2.1.1. Sprint Planning 1</a>
-      * <a href="#5212-aspect-leaders-and-collaborators" style="text-decoration: none;">5.2.1.2. Aspect Leaders and Collaborators</a>
-      * <a href="#5213-sprint-backlog-1" style="text-decoration: none;">5.2.1.3. Sprint Backlog 1</a>
-      * <a href="#5214-development-evidence-for-sprint-review" style="text-decoration: none;">5.2.1.4. Development Evidence for Sprint Review</a>
-      * <a href="#5215-execution-evidence-for-sprint-review" style="text-decoration: none;">5.2.1.5. Execution Evidence for Sprint Review</a>
-      * <a href="#5216-services-documentation-evidence-for-sprint-review" style="text-decoration: none;">5.2.1.6. Services Documentation Evidence for Sprint Review</a>
-      * <a href="#5217-software-deployment-evidence-for-sprint-review" style="text-decoration: none;">5.2.1.7. Software Deployment Evidence for Sprint Review</a>
-      * <a href="#5218-team-collaboration-insights-during-sprint" style="text-decoration: none;">5.2.1.8. Team Collaboration Insights during Sprint</a>
-    * <a href="#522-sprint-2" style="text-decoration: none;">5.2.2. Sprint 2</a>
-      * <a href="#5221-sprint-planning-2" style="text-decoration: none;">5.2.2.1. Sprint Planning 2</a>
-      * <a href="#5222-aspect-leaders-and-collaborators" style="text-decoration: none;">5.2.2.2. Aspect Leaders and Collaborators</a>
-      * <a href="#5223-sprint-backlog-2" style="text-decoration: none;">5.2.2.3. Sprint Backlog 2</a>
-      * <a href="#5224-development-evidence-for-sprint-review" style="text-decoration: none;">5.2.2.4. Development Evidence for Sprint Review</a>
-      * <a href="#5225-execution-evidence-for-sprint-review" style="text-decoration: none;">5.2.2.5. Execution Evidence for Sprint Review</a>
-      * <a href="#5226-services-documentation-evidence-for-sprint-review" style="text-decoration: none;">5.2.2.6. Services Documentation Evidence for Sprint Review</a>
-      * <a href="#5227-software-deployment-evidence-for-sprint-review" style="text-decoration: none;">5.2.2.7. Software Deployment Evidence for Sprint Review</a>
-      * <a href="#5228-team-collaboration-insights-during-sprint" style="text-decoration: none;">5.2.2.8. Team Collaboration Insights during Sprint</a>
-    * <a href="#523-sprint-3" style="text-decoration: none;">5.2.3. Sprint 3</a>
-      * <a href="#5231-sprint-planning-3" style="text-decoration: none;">5.2.3.1. Sprint Planning 3</a>
-      * <a href="#5232-aspect-leaders-and-collaborators" style="text-decoration: none;">5.2.3.2. Aspect Leaders and Collaborators</a>
-      * <a href="#5233-sprint-backlog-3" style="text-decoration: none;">5.2.3.3. Sprint Backlog 3</a>
-      * <a href="#5234-development-evidence-for-sprint-review" style="text-decoration: none;">5.2.3.4. Development Evidence for Sprint Review</a>
-      * <a href="#5235-execution-evidence-for-sprint-review" style="text-decoration: none;">5.2.3.5. Execution Evidence for Sprint Review</a>
-      * <a href="#5236-services-documentation-evidence-for-sprint-review" style="text-decoration: none;">5.2.3.6. Services Documentation Evidence for Sprint Review</a>
-      * <a href="#5237-software-deployment-evidence-for-sprint-review" style="text-decoration: none;">5.2.3.7. Software Deployment Evidence for Sprint Review</a>
-      * <a href="#5238-team-collaboration-insights-during-sprint" style="text-decoration: none;">5.2.3.8. Team Collaboration Insights during Sprint</a>
-    * <a href="#524-sprint-4" style="text-decoration: none;">5.2.4. Sprint 4</a>
-      * <a href="#5241-sprint-planning-4" style="text-decoration: none;">5.2.4.1. Sprint Planning 4</a>
-      * <a href="#5242-aspect-leaders-and-collaborators" style="text-decoration: none;">5.2.4.2. Aspect Leaders and Collaborators</a>
-      * <a href="#5243-sprint-backlog-4" style="text-decoration: none;">5.2.4.3. Sprint Backlog 4</a>
-      * <a href="#5244-development-evidence-for-sprint-review" style="text-decoration: none;">5.2.4.4. Development Evidence for Sprint Review</a>
-      * <a href="#5245-execution-evidence-for-sprint-review" style="text-decoration: none;">5.2.4.5. Execution Evidence for Sprint Review</a>
-      * <a href="#5246-services-documentation-evidence-for-sprint-review" style="text-decoration: none;">5.2.4.6. Services Documentation Evidence for Sprint Review</a>
-      * <a href="#5247-software-deployment-evidence-for-sprint-review" style="text-decoration: none;">5.2.4.7. Software Deployment Evidence for Sprint Review</a>
-      * <a href="#5248-team-collaboration-insights-during-sprint" style="text-decoration: none;">5.2.4.8. Team Collaboration Insights during Sprint</a>
-  * <a href="#53-validation-interviews" style="text-decoration: none;">5.3. Validation Interviews</a>
-    * <a href="#531-diseño-de-entrevistas" style="text-decoration: none;">5.3.1. Diseño de Entrevistas</a>
-    * <a href="#532-registro-de-entrevistas" style="text-decoration: none;">5.3.2. Registro de Entrevistas</a>
-    * <a href="#533-evaluaciones-según-heurísticas" style="text-decoration: none;">5.3.3. Evaluaciones según heurísticas</a>
-  * <a href="#54-video-about-the-product" style="text-decoration: none;">5.4. Video About-the-Product</a>
-* <a href="#conclusiones-y-recomendaciones" style="text-decoration: none;">Conclusiones y Recomendaciones</a>
-* <a href="#video-app-validation" style="text-decoration: none;">Video App Validation</a>
-* <a href="#video-about-the-product" style="text-decoration: none;">Video About the product</a>
-* <a href="#video-about-the-team" style="text-decoration: none;">Video About the team</a>
-* <a href="#glosario" style="text-decoration: none;">Glosario</a>
-* <a href="#bibliografía" style="text-decoration: none;">Bibliografía</a>
-* <a href="#anexos" style="text-decoration: none;">Anexos</a>
+* <a href="#registro-de-versiones-del-informe">Registro de Versiones del Informe</a>
+* <a href="#project-report-collaboration-insights">Project Report Collaboration Insights</a>
+* <a href="#student-outcome-3">Student Outcome 3</a>
+* <a href="#capítulo-i-introducción">Capítulo I: Introducción</a>
+  * <a href="#11-startup-profile">1.1. Startup Profile</a>
+    * <a href="#111-descripción-de-la-startup">1.1.1. Descripción de la Startup</a>
+    * <a href="#112-perfiles-de-integrantes-del-equipo">1.1.2. Perfiles de integrantes del equipo</a>
+  * <a href="#12-solution-profile">1.2. Solution Profile</a>
+    * <a href="#121-antecedentes-y-problemática">1.2.1. Antecedentes y problemática</a>
+    * <a href="#122-lean-ux-process">1.2.2. Lean UX Process</a>
+      * <a href="#1221-lean-ux-problem-statements">1.2.2.1. Lean UX Problem Statements</a>
+      * <a href="#1222-lean-ux-assumptions">1.2.2.2. Lean UX Assumptions</a>
+      * <a href="#1223-lean-ux-hypothesis-statements">1.2.2.3. Lean UX Hypothesis Statements</a>
+      * <a href="#1224-lean-ux-canvas">1.2.2.4. Lean UX Canvas</a>
+  * <a href="#13-segmentos-objetivo">1.3. Segmentos objetivo</a>
+* <a href="#capítulo-ii-requirements-elicitation--analysis">Capítulo II: Requirements Elicitation & Analysis</a>
+  * <a href="#21-competidores">2.1. Competidores</a>
+    * <a href="#211-análisis-competitivo">2.1.1. Análisis competitivo</a>
+    * <a href="#212-estrategias-y-tácticas-frente-a-competidores">2.1.2. Estrategias y tácticas frente a competidores</a>
+  * <a href="#22-entrevistas">2.2. Entrevistas</a>
+    * <a href="#221-diseño-de-entrevistas">2.2.1. Diseño de entrevistas</a>
+    * <a href="#222-registro-de-entrevistas">2.2.2. Registro de entrevistas</a>
+    * <a href="#223-análisis-de-entrevistas">2.2.3. Análisis de entrevistas</a>
+  * <a href="#23-needfinding">2.3. Needfinding</a>
+    * <a href="#231-user-personas">2.3.1. User Personas</a>
+    * <a href="#232-user-task-matrix">2.3.2. User Task Matrix</a>
+    * <a href="#233-user-journey-mapping">2.3.3. User Journey Mapping</a>
+    * <a href="#234-empathy-mapping">2.3.4. Empathy Mapping</a>
+  * <a href="#24-big-picture-event-storming">2.4. Big Picture Event Storming</a>
+  * <a href="#25-ubiquitous-language">2.5. Ubiquitous Language</a>
+* <a href="#capítulo-iii-requirements-specification">Capítulo III: Requirements Specification</a>
+  * <a href="#31-user-stories">3.1. User Stories</a>
+  * <a href="#32-impact-mapping">3.2. Impact Mapping</a>
+  * <a href="#33-product-backlog">3.3. Product Backlog</a>
+* <a href="#capítulo-iv-product-design">Capítulo IV: Product Design</a>
+  * <a href="#41-style-guidelines">4.1. Style Guidelines</a>
+    * <a href="#411-general-style-guidelines">4.1.1. General Style Guidelines</a>
+    * <a href="#412-web-style-guidelines">4.1.2. Web Style Guidelines</a>
+  * <a href="#42-information-architecture">4.2. Information Architecture</a>
+    * <a href="#421-organization-systems">4.2.1. Organization Systems</a>
+    * <a href="#422-labeling-systems">4.2.2. Labeling Systems</a>
+    * <a href="#423-seo-tags-and-meta-tags">4.2.3. SEO Tags and Meta Tags</a>
+    * <a href="#424-searching-systems">4.2.4. Searching Systems</a>
+    * <a href="#425-navigation-systems">4.2.5. Navigation Systems</a>
+  * <a href="#43-landing-page-ui-design">4.3. Landing Page UI Design</a>
+    * <a href="#431-landing-page-wireframe">4.3.1. Landing Page Wireframe</a>
+    * <a href="#432-landing-page-mock-up">4.3.2. Landing Page Mock-up</a>
+  * <a href="#44-web-applications-uxui-design">4.4. Web Applications UX/UI Design</a>
+    * <a href="#441-web-applications-wireframes">4.4.1. Web Applications Wireframes</a>
+    * <a href="#442-web-applications-wireflow-diagrams">4.4.2. Web Applications Wireflow Diagrams</a>
+    * <a href="#443-web-applications-mock-ups">4.4.3. Web Applications Mock-ups</a>
+    * <a href="#444-web-applications-user-flow-diagrams">4.4.4. Web Applications User Flow Diagrams</a>
+  * <a href="#45-web-applications-prototyping">4.5. Web Applications Prototyping</a>
+  * <a href="#46-domain-driven-software-architecture">4.6. Domain-Driven Software Architecture</a>
+    * <a href="#461-design-level-event-storming">4.6.1. Design-Level Event Storming</a>
+    * <a href="#462-software-architecture-context-diagram">4.6.2. Software Architecture Context Diagram</a>
+    * <a href="#463-software-architecture-container-diagrams">4.6.3. Software Architecture Container Diagrams</a>
+    * <a href="#464-software-architecture-components-diagrams">4.6.4. Software Architecture Components Diagrams</a>
+  * <a href="#47-software-object-oriented-design">4.7. Software Object-Oriented Design</a>
+    * <a href="#471-class-diagrams">4.7.1. Class Diagrams</a>
+  * <a href="#48-database-design">4.8. Database Design</a>
+    * <a href="#481-database-diagrams">4.8.1. Database Diagrams</a>
+* <a href="#capítulo-v-product-implementation-validation--deployment">Capítulo V: Product Implementation, Validation & Deployment</a>
+  * <a href="#51-software-configuration-management">5.1. Software Configuration Management</a>
+    * <a href="#511-software-development-environment-configuration">5.1.1. Software Development Environment Configuration</a>
+    * <a href="#512-source-code-management">5.1.2. Source Code Management</a>
+    * <a href="#513-source-code-style-guide--conventions">5.1.3. Source Code Style Guide & Conventions</a>
+    * <a href="#514-software-deployment-configuration">5.1.4. Software Deployment Configuration</a>
+  * <a href="#52-landing-page-services--applications-implementation">5.2. Landing Page, Services & Applications Implementation</a>
+    * <a href="#521-sprint-1">5.2.1. Sprint 1</a>
+      * <a href="#5211-sprint-planning-1">5.2.1.1. Sprint Planning 1</a>
+      * <a href="#5212-aspect-leaders-and-collaborators">5.2.1.2. Aspect Leaders and Collaborators</a>
+      * <a href="#5213-sprint-backlog-1">5.2.1.3. Sprint Backlog 1</a>
+      * <a href="#5214-development-evidence-for-sprint-review">5.2.1.4. Development Evidence for Sprint Review</a>
+      * <a href="#5215-execution-evidence-for-sprint-review">5.2.1.5. Execution Evidence for Sprint Review</a>
+      * <a href="#5216-services-documentation-evidence-for-sprint-review">5.2.1.6. Services Documentation Evidence for Sprint Review</a>
+      * <a href="#5217-software-deployment-evidence-for-sprint-review">5.2.1.7. Software Deployment Evidence for Sprint Review</a>
+      * <a href="#5218-team-collaboration-insights-during-sprint">5.2.1.8. Team Collaboration Insights during Sprint</a>
+    * <a href="#522-sprint-2">5.2.2. Sprint 2</a>
+      * <a href="#5221-sprint-planning-2">5.2.2.1. Sprint Planning 2</a>
+      * <a href="#5222-aspect-leaders-and-collaborators">5.2.2.2. Aspect Leaders and Collaborators</a>
+      * <a href="#5223-sprint-backlog-2">5.2.2.3. Sprint Backlog 2</a>
+      * <a href="#5224-development-evidence-for-sprint-review">5.2.2.4. Development Evidence for Sprint Review</a>
+      * <a href="#5225-execution-evidence-for-sprint-review">5.2.2.5. Execution Evidence for Sprint Review</a>
+      * <a href="#5226-services-documentation-evidence-for-sprint-review">5.2.2.6. Services Documentation Evidence for Sprint Review</a>
+      * <a href="#5227-software-deployment-evidence-for-sprint-review">5.2.2.7. Software Deployment Evidence for Sprint Review</a>
+      * <a href="#5228-team-collaboration-insights-during-sprint">5.2.2.8. Team Collaboration Insights during Sprint</a>
+    * <a href="#523-sprint-3">5.2.3. Sprint 3</a>
+      * <a href="#5231-sprint-planning-3">5.2.3.1. Sprint Planning 3</a>
+      * <a href="#5232-aspect-leaders-and-collaborators">5.2.3.2. Aspect Leaders and Collaborators</a>
+      * <a href="#5233-sprint-backlog-3">5.2.3.3. Sprint Backlog 3</a>
+      * <a href="#5234-development-evidence-for-sprint-review">5.2.3.4. Development Evidence for Sprint Review</a>
+      * <a href="#5235-execution-evidence-for-sprint-review">5.2.3.5. Execution Evidence for Sprint Review</a>
+      * <a href="#5236-services-documentation-evidence-for-sprint-review">5.2.3.6. Services Documentation Evidence for Sprint Review</a>
+      * <a href="#5237-software-deployment-evidence-for-sprint-review">5.2.3.7. Software Deployment Evidence for Sprint Review</a>
+      * <a href="#5238-team-collaboration-insights-during-sprint">5.2.3.8. Team Collaboration Insights during Sprint</a>
+    * <a href="#524-sprint-4">5.2.4. Sprint 4</a>
+      * <a href="#5241-sprint-planning-4">5.2.4.1. Sprint Planning 4</a>
+      * <a href="#5242-aspect-leaders-and-collaborators">5.2.4.2. Aspect Leaders and Collaborators</a>
+      * <a href="#5243-sprint-backlog-4">5.2.4.3. Sprint Backlog 4</a>
+      * <a href="#5244-development-evidence-for-sprint-review">5.2.4.4. Development Evidence for Sprint Review</a>
+      * <a href="#5245-execution-evidence-for-sprint-review">5.2.4.5. Execution Evidence for Sprint Review</a>
+      * <a href="#5246-services-documentation-evidence-for-sprint-review">5.2.4.6. Services Documentation Evidence for Sprint Review</a>
+      * <a href="#5247-software-deployment-evidence-for-sprint-review">5.2.4.7. Software Deployment Evidence for Sprint Review</a>
+      * <a href="#5248-team-collaboration-insights-during-sprint">5.2.4.8. Team Collaboration Insights during Sprint</a>
+  * <a href="#53-validation-interviews">5.3. Validation Interviews</a>
+    * <a href="#531-diseño-de-entrevistas">5.3.1. Diseño de Entrevistas</a>
+    * <a href="#532-registro-de-entrevistas">5.3.2. Registro de Entrevistas</a>
+    * <a href="#533-evaluaciones-según-heurísticas">5.3.3. Evaluaciones según heurísticas</a>
+  * <a href="#54-video-about-the-product">5.4. Video About-the-Product</a>
+* <a href="#conclusiones-y-recomendaciones">Conclusiones y Recomendaciones</a>
+* <a href="#532-registro-de-entrevistas">Videos de validación</a>
+* <a href="#video-about-the-team">Video About the Team</a>
+* <a href="#25-ubiquitous-language">Glosario (Ubiquitous Language)</a>
+* <a href="#bibliografía">Bibliografía</a>
 
 
 
+
+* [Anexos](#anexos)
+  * [A. Registros de Participación del Equipo (Participant Performance Report)](#anexo-a-registros-de-participación-del-equipo-participant-performance-report)
+  * [B. Repositorios de Código Fuente y Control de Versiones](#anexo-b-repositorios-de-código-fuente-y-control-de-versiones)
+  * [C. Enlaces de Despliegue en Entornos de Operación (Cloud Deployments)](#anexo-c-enlaces-de-despliegue-en-entornos-de-operación-cloud-deployments)
+  * [D. Gestión del Proyecto y Product Backlog (Trello)](#anexo-d-gestión-del-proyecto-y-product-backlog-trello)
+  * [E. Artefactos de Descubrimiento y Diseño (Miro y Figma)](#anexo-e-artefactos-de-descubrimiento-y-diseño-miro-y-figma)
+  * [F. Videos de Entrevistas (Needfinding)](#anexo-f-videos-de-entrevistas-needfinding)
+  * [G. Videos de Prototipos y Evidencias de Sprint](#anexo-g-videos-de-prototipos-y-evidencias-de-sprint)
+  * [H. Videos de Validación, Producto y Equipo](#anexo-h-videos-de-validación-producto-y-equipo)
+  * [I. Usuarios de Prueba](#anexo-i-usuarios-de-prueba)
 
 # Student Outcome 3
+
+El curso contribuye al cumplimiento del Student Outcome ABET:
+ABET – EAC - Student Outcome 3
+
+Criterio: Capacidad de comunicarse efectivamente con un rango de audiencias.
+En el siguiente cuadro se describen las acciones realizadas y enunciados de conclusiones por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET – EAC - Student Outcome 3.
 
 <div align="center">
   <table style="width:100%; border-collapse: collapse; font-family: Arial, sans-serif; font-size: 14px;">
@@ -356,14 +424,20 @@ Repositorios del proyecto:
             <li><b>AV2 - Atauje Barreto, Alexander Sebastián:</b> Preparación de la explicación oral del bounded context alerts-management para la sustentación del AV2, organizando una presentación comprensible de su arquitectura en Java y Spring Boot, la integración con la API Open-Meteo, el uso de una Anti-Corruption Layer (ACL) para consultar datos de parcelas y la exposición de alertas climáticas mediante el endpoint /api/v1/alerts. La explicación se orientó a relacionar las decisiones técnicas con la utilidad de las advertencias de heladas, inundaciones y vientos fuertes para los agricultores.</li>
               <li><b>AV2 - Raymundo Villarroel, Abigail Nadhim:</b> Exposición oral de la entrega AV2, explicando el desarrollo del bounded context parcel-management en el backend (modelo de parcelas, casos de uso, endpoints REST y persistencia) y los avances de la documentación del Sprint 3, adaptando el lenguaje técnico para evaluadores académicos y el lenguaje del negocio para audiencias agrícolas y comerciales.</li>
             <li><b>AV2 - Egocheaga Suyo, Miguel Angel:</b> Exposición oral de la entrega AV2, explicando el bounded context escrow-payments del backend: cómo quedó la wallet, cómo se consulta el saldo de demostración y para qué sirven los endpoints de /api/v1/wallets. Lo armé para que se entienda en la sustentación y también si alguien del lado comercial solo quiere saber dónde queda el dinero en custodia.</li>
-             <li><b>AV2 - Vera Solsol, Nayely Macarena:</b> Exposición oral de la entrega AV2, explicando el desarrollo integral del bounded context tracking-evidence<code> tanto en el backend (allpatek-platform, detallando sus capas de dominio, aplicación, infraestructura y los endpoints REST <code>/api/v1/evidence<code>) como en la aplicación web..</li>
+            <li><b>TB2 - Egocheaga Suyo, Miguel Angel:</b> Preparé una explicación para la sustentación. Primero mostraré qué ve un comerciante cuando consulta su saldo y luego explicaré al docente cómo se valida una evidencia y cómo llega la API al servidor. La presentación oral de este avance queda pendiente de acreditar.</li>
+             <li><b>AV2 - Vera Solsol, Nayely Macarena:</b> Exposición oral de la entrega AV2, explicando el desarrollo integral del bounded context <code>tracking-evidence</code> tanto en el backend (allpatek-platform, detallando sus capas de dominio, aplicación, infraestructura y los endpoints REST <code>/api/v1/evidence</code>) como en la aplicación web.</li>
+           <li><b>TB2 - Atauje Barreto, Alexander Sebastián:</b> Preparación de la sustentación de las correcciones del Capítulo I, explicando las mejoras del proceso Lean UX y su alineación con la propuesta de valor de Allpatek, utilizando un lenguaje claro para diferentes audiencias.</li>
+            <li><b>TB2 - Raymundo Villarroel, Abigail Nadhim:</b> Exposición oral de la entrega TB2, explicando mis avances y aportes: los iconos de redes sociales y los documentos legales de la Landing Page, los anexos del informe y la estructura del Sprint 4, con un lenguaje claro para evaluadores y audiencias no técnicas.</li>
+           <li><b>TB2 - Orellana Rodríguez, Mel Andree:</b> Sustentación oral de la arquitectura de software, los bounded contexts implementados (Shared y agreements-management) y los avances de los Sprints ante audiencia técnica y académica, así como conducción de entrevistas de validación con agricultores familiares y comerciantes urbanos adaptando el mensaje a un lenguaje claro y accesible.</li>
+            <li><b>TB2 - Vera Solsol, Nayely Macarena:</b> Elaboré la presentación (PPT) del proyecto para la sustentación de TB2.</li>
           </ul>
         </td>
         <td style="border: 1px solid #dddddd; padding: 10px; vertical-align: top;">
           <ul>
             <li><b>AV1:</b> Se demostró capacidad para exponer de manera clara el avance de cada capítulo del informe, adaptando el lenguaje técnico al perfil de los interlocutores (evaluadores, agricultores y comerciantes).</li>
             <li><b>TB1:</b> Se sustentaron con claridad las soluciones implementadas y las correcciones realizadas tras la retroalimentación, defendiendo las decisiones del sistema ante audiencias académicas y de negocio.</li>
-            <li><b>AV2:</b> Se explicó el avance del backend del Sprint 3, incluyendo las alertas climáticas y la bóveda de demostración (<code>escrow-payments), bajando el tecnicismo de Spring Boot cuando hacía falta para la sustentación.</li>
+            <li><b>AV2:</b> Se explicó el avance del backend del Sprint 3, incluyendo las alertas climáticas y la bóveda de demostración (<code>escrow-payments</code>), adaptando el lenguaje técnico de Spring Boot a las diferentes audiencias durante la sustentación.</li>
+            <li><b>TB2:</b> En el Release Review se presentó la versión final del proyecto: el informe con todos sus capítulos y la sección 5.2.4 (Sprint 4), los artefactos corregidos y mejorados, los videos About the Product y About the Team, y los productos digitales desplegados. También se explicaron las correcciones del Capítulo I y del proceso Lean UX, con un lenguaje breve y comprensible para evaluadores y audiencias no técnicas.</li>
           </ul>
         </td>
       </tr>
@@ -388,6 +462,11 @@ Repositorios del proyecto:
             <li><b>AV2 - Raymundo Villarroel, Abigail Nadhim:</b> Documentación de la entrega AV2: actualización del informe con las tareas, el bounded context parcel-management y los commits de Sprint 3, redactados con descripciones claras para perfiles técnicos y de negocio.</li>
             <li><b>AV2 - Vera Solsol, Nayely Macarena:</b> Redacté los artefactos de gestión ágil (Capítulo 3: Impact Mapping, User Stories y Product Backlog) y la documentación técnica del bounded context tracking-evidence (frontend y backend en allpatek-platform, incluyendo los endpoints REST /api/v1/evidence), además de mantener el registro detallado de commits del Sprint 3 y las correcciones del reporte formal.</li>
             <li><b>AV2 - Egocheaga Suyo, Miguel Angel:</b> Documenté el bounded context escrow-payments en el backend. Dejé el agregado Wallet, la tabla wallets y los endpoints GET/POST /api/v1/wallets y PUT /wallets/{id} para consultar el monto de demostración y la tarjeta. También puse el tag escrow en Swagger y completé mis filas AV2 en el Registro de Versiones.</li>
+            <li><b>TB2 - Egocheaga Suyo, Miguel Angel:</b> Para el docente describí en la sección 5.2.4.7 el recorrido de una versión desde develop hasta la consulta pública. Para quien deba ejecutar la demo dejé en el README de Platform los pasos para levantar la API y MySQL y comprobar la respuesta. En ambos casos distinguí el saldo de demostración de un desembolso bancario.</li>
+            <li><b>TB2 - Atauje Barreto, Alexander Sebastián:</b> Corrección y actualización del Capítulo I según la retroalimentación del docente, incluyendo la redacción en español de los enunciados del problema y las hipótesis, la mejora de los supuestos Lean UX y la ampliación de información sobre la custodia Escrow, los pagos por hitos, las evidencias agrícolas, las alertas climáticas y la trazabilidad. Asimismo, se mejoró la redacción y coherencia del informe, registrando los cambios mediante commits descriptivos en GitHub. También se revisaron las respuestas HTTP y los accesos de los anexos, así como la correspondencia entre las evidencias del Sprint 4 y sus descripciones. Además, se corrigieron los enlaces internos, los rótulos de capturas y las descripciones de respuestas de Swagger para mantener la coherencia entre el texto y las evidencias del informe.</li>
+            <li><b>TB2 - Raymundo Villarroel, Abigail Nadhim:</b> Redacción de los Términos y Condiciones y la Política de Privacidad de la Landing Page en español e inglés, y de la sección de Anexos del informe (repositorios, enlaces de despliegue, Trello, artefactos, videos y usuarios de prueba), además de la estructura del Sprint 4, con commits descriptivos para perfiles técnicos y de negocio.</li>
+           <li><b>TB2 - Orellana Rodríguez, Mel Andree:</b> Redacción de documentación técnica y de gestión del proyecto (especificaciones de arquitectura, contratos de servicio en OpenAPI, Sprint Plannings, Sprint Backlogs y evidencias de desarrollo) dirigida al equipo y audiencia académica, así como elaboración de Sprint Goals, guías de validación y contenidos informativos de la plataforma redactados en lenguaje claro y orientado al negocio para agricultores familiares y comerciantes urbanos.</li>
+           <li><b>TB2 - Vera Solsol, Nayely Macarena:</b> Redacté los outcomes del proceso Lean UX y su enlace con las personas, la task matrix y los journeys, y alineé las User Stories y las URLs de TS01, TS02 y TS04 con la API publicada. Retiré del backlog las historias que no están en la demo (US15, US18, US27, TS05, US17 y SP01), ajusté las conclusiones y recomendaciones al lenguaje de producto, y actualicé las tablas de los anexos A, B y C, los enlaces de Trello y el Registro de Versiones. También concilié los Velocity y Sum of Story Points de los Sprint Planning con sus Sprint Backlogs.</li>
           </ul>
         </td>
         <td style="border: 1px solid #dddddd; padding: 10px; vertical-align: top;">
@@ -395,6 +474,7 @@ Repositorios del proyecto:
             <li><b>AV1:</b> Se evidenció rigor y claridad en la redacción de los capítulos del informe, con contenido estructurado y comprensible para supervisores académicos y perfiles técnicos y de negocio.</li>
             <li><b>TB1:</b> Se corrigió y amplió la documentación a partir de la retroalimentación, y los commits descriptivos de cada bounded context dejaron un registro organizado y entendible para desarrolladores y supervisores.</li>
             <li><b>AV2:</b> Con la documentación del backend (alertas, parcelas, evidencias y la wallet de custodia) se puede seguir el Sprint 3 sin perderse entre repositorios, tanto en lo técnico como en lo de negocio.</li>
+            <li><b>TB2:</b> El informe quedó en su versión final, con todos los capítulos, la sección 5.2.4 (Sprint 4), las conclusiones, la bibliografía y los anexos, además del Registro de Versiones, el Project Report Collaboration Insights y este Student Outcome actualizados. Se fortaleció la claridad del proceso Lean UX (traducción, corrección y ampliación) y los anexos y documentos legales reúnen los enlaces del proyecto y las condiciones de uso de la plataforma.</li>
           </ul>
         </td>
       </tr>
@@ -402,15 +482,17 @@ Repositorios del proyecto:
   </table>
 </div>
 
-
-
 # Capítulo I: Introducción
+
+Allpatek propone vincular a agricultores familiares y comerciantes mediante acuerdos por temporada. Su planteamiento parte de los problemas de intermediación, incertidumbre de ingresos y falta de información sobre el cultivo, y establece los objetivos y supuestos que orientan el producto.
 
 ## 1.1. Startup Profile
 
+TerraNova desarrolla Allpatek para facilitar la contratación directa del trabajo agrícola y el seguimiento de una temporada de cultivo. La propuesta reúne la experiencia y las responsabilidades de los integrantes del equipo en torno a ese propósito.
+
 ### 1.1.1. Descripción de la Startup
 
-Allpatek se posiciona como una propuesta de innovación tecnológica aplicada al sector agrotech en el Perú, orientada a reestructurar la cadena tradicional de intermediación agrícola. La iniciativa introduce el modelo de *Agro-as-a-Service* (AaaS), una modalidad mediante la cual los comerciantes que abarcan desde familias y restaurantes hasta empresas del sector agroindustrial no compran cosechas listas para la venta ni interactúan con intermediarios comerciales. En su lugar, suscriben un acuerdo comercial para alquilar parcelas específicas y contratar de forma directa la labor del agricultor familiar durante todo el ciclo productivo de una temporada. Bajo este esquema, el comerciante obtiene alimentos trazables a costo directo de producción, mientras que la familia agricultora asegura una retribución económica predecible vinculada al trabajo realizado durante la campaña, mitigando su vulnerabilidad frente a las fluctuaciones de precios del mercado y las contingencias climáticas.
+Allpatek es una propuesta tecnológica para el sector agrícola peruano que busca facilitar la contratación directa entre agricultores y comerciantes. La iniciativa introduce el modelo de *Agro-as-a-Service* (AaaS), una modalidad mediante la cual los comerciantes que abarcan desde familias y restaurantes hasta empresas del sector agroindustrial no compran cosechas listas para la venta ni interactúan con intermediarios comerciales. En su lugar, suscriben un acuerdo comercial para alquilar parcelas específicas y contratar de forma directa la labor del agricultor familiar durante todo el ciclo productivo de una temporada. Bajo este esquema, el comerciante obtiene alimentos trazables a costo directo de producción, mientras que la familia agricultora asegura una retribución económica predecible vinculada al trabajo realizado durante la campaña, mitigando su vulnerabilidad frente a las fluctuaciones de precios del mercado y las contingencias climáticas.
 
 La identidad de la startup sintetiza esta visión desde su denominación: el término proviene de la conjunción de la voz quechua *allpa* ("tierra") y la raíz *tek* (tecnología), formalizando el compromiso de digitalizar la gestión técnica y operativa del campo. La plataforma integra la oferta de terrenos cultivables, perfiles de agricultores, formalización contractual y canales de seguimiento en un solo entorno digital. El producto contempla automatizar el envío del contrato en PDF y las notificaciones de seguimiento con n8n. La demo contiene llamadas a webhooks desde el navegador; la generación del PDF tras un pago confirmado permanece como diseño objetivo.
 
@@ -421,8 +503,10 @@ Desde el punto de vista teórico y sectorial, el modelo de Allpatek se fundament
 
 ### 1.1.2. Perfiles de integrantes del equipo
 
+El equipo TerraNova está integrado por cinco estudiantes de Ingeniería de Software. Sus perfiles reúnen la formación, los intereses y las habilidades con las que participan en el desarrollo de Allpatek.
+
 | Foto | Descripción |
-|:---:|:---|
+| :--- | :--- |
 | <img src="assets/chapter-01/foto-alexander.jpg" alt="Foto de Alexander Sebastián Atauje Barreto" width="120"> | **Atauje Barreto, Alexander Sebastián** - U20241F246<br><br>Soy estudiante de Ingeniería de Software, actualmente curso el quinto ciclo, me interesa el área de IoT, tengo ciertos conocimientos de las herramientas de programación conocidas como C++, HTML, CSS y C#, actualmente refuerzo mi nivel de inglés y mejoro en otras áreas para tener un mejor desempeño. |
 | <img src="assets/chapter-01/foto-miguel.jpg" alt="Foto de Miguel Angel Egocheaga Suyo" width="120"> | **Egocheaga Suyo, Miguel Angel** - U202215188<br><br>Soy estudiante de Ingeniería de Software y cuento con experiencia profesional en el desarrollo de aplicaciones web y la automatización de procesos. Trabajo principalmente con Python, Django, React, TypeScript y PostgreSQL, y tengo experiencia en la creación de APIs y la integración de sistemas. Me interesa desarrollar soluciones que respondan a necesidades reales, comprendiendo tanto los aspectos técnicos como los procesos del negocio. Me caracterizo por el aprendizaje autónomo, la organización y la resolución de problemas. Dentro del equipo, puedo aportar al análisis de requisitos, al diseño de la solución y al desarrollo del backend, además de colaborar en la planificación de tareas y la integración de los componentes del proyecto. |
 | <img src="assets/chapter-01/foto-andree.jpg" alt="Foto de Mel Andree Orellana Rodríguez" width="120"> | **Orellana Rodríguez, Mel Andree** - U202116018<br><br>Soy estudiante de Ingeniería de Software, actualmente cursando el séptimo ciclo. Me interesa desarrollar e implementar soluciones tecnológicas innovadoras que generen un impacto positivo y ayuden a resolver necesidades reales. Cuento con conocimientos en desarrollo web utilizando HTML, CSS y JavaScript, así como en Python para análisis y procesamiento de datos. También tengo conocimientos en bases de datos y Supabase. Además, manejo herramientas de automatización como n8n y soluciones Low-Code como Power BI, Power Automate y Power Apps. Tengo especial interés en desarrollarme profesionalmente en las áreas de análisis de datos, automatización e Inteligencia Artificial Generativa, particularmente dentro del ecosistema de Microsoft. |
@@ -431,15 +515,15 @@ Desde el punto de vista teórico y sectorial, el modelo de Allpatek se fundament
 
 ## 1.2. Solution Profile
 
-En esta sección se fundamenta el diseño estratégico de Allpatek a partir del diagnóstico de las fricciones comerciales y los riesgos estructurales que afectan al agro peruano. Para ello, la arquitectura de la solución parte del marco conceptual de la literatura académica sobre acceso a mercados, modelos de agricultura por contrato y mitigación del riesgo climático en unidades de producción familiar. Sobre esta base analítica se implementa el proceso Lean UX, el cual permite articular las suposiciones del negocio, formular hipótesis de valor contrastables y estructurar el Canvas del producto. Este enfoque garantiza que las funcionalidades de la plataforma respondan directamente a los puntos de dolor detectados tanto en las familias agricultoras como en los comerciantes urbanos y corporativos.
+La propuesta de Allpatek responde a las dificultades que enfrentan agricultores y comerciantes para establecer acuerdos claros y dar seguimiento a su cumplimiento. Los antecedentes del sector y el proceso Lean UX permiten definir los problemas prioritarios, los resultados esperados y las hipótesis que deben contrastarse con los usuarios.
 
-**Product Description**
+**Descripción del producto**
 
 Allpatek propone una plataforma web para que comerciantes contraten por temporada parcelas y la labor de agricultores familiares bajo el modelo *Agro-as-a-Service*. El alcance objetivo incluye reserva, pago, contrato en PDF, seguimiento, trazabilidad y reputación. La demo actual muestra el catálogo, aceptaciones, evidencias, clima y una bóveda simulada. El registro con verificación de identidad, la custodia real, la reputación y el funcionamiento sin conexión siguen pendientes.
 
 ### 1.2.1. Antecedentes y problemática
 
-La estructura productiva de la agricultura peruana es predominantemente familiar y de pequeña escala, y el acceso a información de mercado es uno de los factores que más condiciona su desempeño comercial. Fan y Salas Garcia (2018), utilizando datos a nivel de hogar del IV Censo Nacional Agropecuario del Perú (2012) y un modelo econométrico de triple obstáculo (triple-hurdle-model), encuentran que el acceso a internet y a telefonía tiene un efecto positivo y significativo sobre la decisión de los pequeños agricultores de participar en el mercado, sobre el canal de comercialización que eligen y sobre el volumen que logran vender. Los productores con acceso a tecnologías de información tienen mayor probabilidad de vender en el mercado nacional e incluso de exportar frente a quienes carecen de dicho acceso, y el efecto del internet sobre el volumen de venta es incluso mayor que el de la telefonía móvil. Este hallazgo evidencia que la asimetría de información, y no solo la distancia física al mercado, es una barrera central que limita el ingreso de los pequeños productores peruanos a canales de comercialización más rentables.
+La agricultura peruana reúne principalmente a familias y pequeños productores cuyo acceso a información de mercado influye en las condiciones en que venden su producción. Fan y Salas Garcia (2018), utilizando datos a nivel de hogar del IV Censo Nacional Agropecuario del Perú (2012) y un modelo econométrico de triple obstáculo (triple-hurdle-model), encuentran que el acceso a internet y a telefonía tiene un efecto positivo y significativo sobre la decisión de los pequeños agricultores de participar en el mercado, sobre el canal de comercialización que eligen y sobre el volumen que logran vender. Los productores con acceso a tecnologías de información tienen mayor probabilidad de vender en el mercado nacional e incluso de exportar frente a quienes carecen de dicho acceso, y el efecto del internet sobre el volumen de venta es incluso mayor que el de la telefonía móvil. Este hallazgo evidencia que la asimetría de información, y no solo la distancia física al mercado, es una barrera central que limita el ingreso de los pequeños productores peruanos a canales de comercialización más rentables.
 
 Esta desventaja estructural del pequeño agricultor frente a la cadena de comercialización tradicional ha sido abordada en la literatura económica mediante el concepto de contract farming o agricultura por contrato, definido como un acuerdo previo entre el productor y el comerciante sobre volumen, calidad, tiempo de entrega y precio (Otsuka et al., 2016). La revisión sistemática de Otsuka et al. (2016) sobre agricultura por contrato en países en desarrollo concluye que este mecanismo contribuye a mejorar el ingreso de los agricultores al introducir nuevos cultivos y métodos de producción, aunque advierte que su efecto sobre la reducción de la pobreza depende del diseño institucional y de políticas complementarias que eviten la exclusión de los productores menos organizados. El modelo de Allpatek, contratación de parcela y trabajo por temporada, con pago garantizado por labor realizada, constituye una aplicación directa de este mecanismo al contexto peruano, con la particularidad de resolver mediante una plataforma digital la misma asimetría de información que Fan y Salas Garcia (2018) identifican como barrera de participación, y de automatizar además su formalización legal y seguimiento.
 
@@ -503,107 +587,186 @@ El desarrollo de Allpatek está sujeto a las siguientes restricciones tecnológi
 
 ### 1.2.2. Lean UX Process
 
+El proceso Lean UX orienta la propuesta de Allpatek a partir de las necesidades de agricultores familiares y comerciantes urbanos. Los problemas identificados dan lugar a resultados esperados, supuestos e hipótesis que pueden contrastarse con ambos segmentos y sintetizarse en el Canvas del producto.
+
 #### 1.2.2.1. Lean UX Problem Statements
 
-El Problem Statement se deriva directamente del análisis 5W2H: el estado actual del mercado recoge el *Who*, el *What*, el *Where*, el *When* y el *Why*; la brecha que las soluciones existentes no cubren resume el *How*; y los criterios de éxito se anclan en el *How Much*.
+Los problemas de agricultores y comerciantes delimitan las oportunidades de Allpatek: reducir la incertidumbre en los acuerdos por temporada y facilitar el seguimiento del trabajo agrícola. Los resultados esperados expresan los cambios que se busca lograr para el negocio y para sus usuarios.
 
-**The current state of** agricultural commercialization in Peru has focused mainly on fragmented, information-asymmetric channels in which smallholder family farmers with limited internet and phone access are less likely to reach profitable markets and sell smaller volumes (Fan & Salas Garcia, 2018), while absorbing on their own both the market-price risk and a growing climate risk of droughts, frosts and heavy rains (Heikkinen, 2021; Tambet & Stopnitzky, 2021). On the other side of the chain, urban buyers depend on intermediaries and cannot anticipate the final cost of their produce or trace its origin.
+**El estado actual de** la comercialización agrícola en el Perú se caracteriza por canales fragmentados y con asimetría de información. Los pequeños agricultores familiares con acceso limitado a internet y telefonía tienen menores posibilidades de acceder a mercados rentables y comercializar mayores volúmenes de producción (Fan & Salas Garcia, 2018).
 
-**What existing products and services fail to address is** a formal, digital, season-based contracting model (contract farming; Otsuka et al., 2016) that lets a buyer secure a parcel and farmer labor in advance at direct production cost, while guaranteeing the farmer a predictable income for labor performed rather than for harvest or price outcomes. Such a model must be automated end to end, without manual legal paperwork, and designed inclusively so that less-connected producers are not excluded (Otsuka et al., 2016).
+Asimismo, asumen directamente los riesgos asociados a la variación de precios y a fenómenos climáticos como sequías, heladas y lluvias intensas (Heikkinen, 2021; Tambet & Stopnitzky, 2021). Por otro lado, los comerciantes urbanos dependen de intermediarios y presentan dificultades para anticipar el costo final de los productos y verificar su procedencia.
 
-**Our product, Allpatek, will address this gap by** offering a web platform where buyers browse and reserve parcels and farmer labor for a season, pay digitally, and automatically receive a legally structured PDF contract and crop-progress notifications through an n8n workflow. Farmers, in turn, receive a guaranteed payment schedule and a lightweight mobile panel to log seasonal progress, and buyers gain a traceability record of the origin of their produce.
+**Lo que los productos y servicios existentes no logran resolver es** la ausencia de un modelo formal y digital de agricultura por contrato (Otsuka et al., 2016), que permita a los comerciantes reservar anticipadamente una parcela y contratar la mano de obra del agricultor a costos directos de producción.
 
-**Our initial focus will be** smallholder farming families operating small parcels in agricultural valleys with documented climate exposure, such as the Mantaro river valley in central Peru (Heikkinen, 2021; Tambet & Stopnitzky, 2021), and urban buyers (households, restaurants and small food businesses) seeking predictable-cost, traceable produce directly from the source. The solution operates under the following constraints: (1) the farmer interface must work on low-end Android devices with intermittent connectivity; (2) contracts and notifications must be generated automatically after payment confirmation through n8n; (3) farmers are paid for labor performed per season, not for yield; and (4) the initial scope is limited to the Mantaro valley and its urban buyers.
+Este modelo busca proporcionar al agricultor una remuneración predecible por las labores realizadas, independientemente del rendimiento de la cosecha y de las fluctuaciones de precios. Asimismo, debe automatizar los procesos administrativos y facilitar la participación de productores con acceso limitado a tecnologías digitales.
 
-**We will know we are successful when we see** at least 150 seasonal contracts formalized through the platform within the first 8 months of operation; a farmer income predictability rate of 100% (share of contracted farmers receiving their full agreed payment regardless of yield outcome); a buyer saving of at least 25% compared to the equivalent retail price of the same produce; a formalization time under 5 minutes per transaction; and a season-to-season contract renewal rate above 60%.
+**Nuestro producto, Allpatek, abordará esta problemática mediante** una plataforma web que permitirá a los comerciantes explorar y reservar parcelas agrícolas, contratar la mano de obra necesaria para una temporada y gestionar pagos digitales.
+
+La solución contempla la generación automatizada de contratos en PDF mediante n8n, un mecanismo de custodia Escrow, un calendario de pagos por hitos agrícolas y un panel móvil para registrar evidencias del progreso de los cultivos.
+Los comerciantes podrán consultar dichas evidencias, verificar el origen de los productos y autorizar la liberación de fondos conforme al cumplimiento de las condiciones contractuales.
+
+**Nuestro enfoque inicial estará dirigido a** las familias agricultoras que trabajan en pequeñas parcelas ubicadas en valles agrícolas con exposición documentada a riesgos climáticos, como el valle del Mantaro, en la región central del Perú (Heikkinen, 2021; Tambet & Stopnitzky, 2021).
+
+Asimismo, estará dirigido a comerciantes urbanos, propietarios de restaurantes y pequeños negocios de alimentos que buscan costos predecibles y productos agrícolas con trazabilidad desde su origen.
+
+La solución contempla las siguientes restricciones:
+
+1. La interfaz del agricultor deberá funcionar en dispositivos Android de gama baja y en condiciones de conectividad intermitente.
+2. Los contratos y las notificaciones deberán generarse automáticamente mediante n8n tras la confirmación del pago correspondiente.
+3. Los agricultores recibirán una remuneración por las labores realizadas durante la temporada, independientemente del rendimiento de la cosecha.
+4. El alcance geográfico inicial estará limitado al valle del Mantaro y a los comerciantes urbanos objetivo.
+5. La liberación de fondos estará asociada al cumplimiento de los hitos agrícolas establecidos en el contrato.
+
+**Outcomes.** Sabremos que hemos alcanzado el éxito cuando se observen estos resultados:
+
+Outcomes de negocio:
+- Formalizar al menos 150 contratos agrícolas durante los primeros ocho meses de operación.
+- Reducir el tiempo de formalización administrativa a menos de cinco minutos por transacción.
+- Alcanzar una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas.
+
+Resultados esperados para los usuarios:
+- Agricultor familiar: tasa de previsibilidad de ingresos del 100 % para quien cumpla las labores acordadas, con pago asociado a hitos y sin depender del precio del día de cosecha.
+- Comerciante urbano: ahorro de al menos el 25 % respecto al precio minorista equivalente, con costo de temporada conocido de antemano y origen del producto verificable.
 
 #### 1.2.2.2. Lean UX Assumptions
 
-**Business Assumptions**
-1. Creemos que existen comerciantes urbanos (hogares, restaurantes y pymes de alimentos) dispuestos a pagar por adelantado el costo de una temporada agrícola a cambio de costo directo de producción y trazabilidad del origen.
-2. Creemos que las familias agricultoras de valles como el Mantaro aceptarán pasar de la venta a intermediarios a una retribución fija por labor de temporada, en línea con los mecanismos de *contract farming* (Otsuka et al., 2016).
-3. Creemos que un modelo de comisión por servicio sobre cada contrato es aceptable tanto para agricultores como para comerciantes.
-4. Creemos que vender a costo directo permite ofrecer al comerciante un ahorro de al menos 25 % frente al precio minorista, sin reducir el pago pactado al agricultor.
-5. Creemos que la plataforma es técnicamente factible mediante n8n, una pasarela de pagos digitales y notificaciones por correo y WhatsApp, dentro del alcance del proyecto y del ciclo académico.
+La propuesta parte de supuestos sobre cómo agricultores y comerciantes contratarían una temporada, revisarían sus avances y gestionarían los pagos. Estos supuestos describen expectativas que requieren validación con ambos segmentos antes de considerarse confirmadas.
 
-**Business Outcome Assumptions**
-1. Creemos que la plataforma logrará formalizar al menos 150 contratos de temporada en sus primeros 8 meses de operación.
-2. Creemos que más del 60 % de los usuarios registrados renovará su contrato en temporadas consecutivas.
-3. Creemos que la formalización automatizada reducirá el tiempo administrativo a menos de 5 minutos por transacción.
-4. Creemos que las comisiones por servicio permitirán alcanzar el punto de equilibrio operativo durante el primer año de despliegue.
-5. Creemos que los contratos cumplidos y las calificaciones acumuladas generarán confianza y atraerán a nuevos agricultores y comerciantes por recomendación.
+**Supuestos de negocio**
 
-**User Assumptions**
-1. Creemos que el primer segmento de usuarios está conformado por familias agricultoras de parcelas pequeñas en valles andinos con alta exposición climática, como el Mantaro.
-2. Creemos que estos agricultores usan teléfonos Android de gama baja con datos móviles intermitentes, tienen a WhatsApp como su canal digital principal y poca experiencia con software de gestión agrícola.
-3. Creemos que el segundo segmento está conformado por hogares, restaurantes y pymes de alimentos urbanos, habituados al comercio electrónico, las billeteras digitales y las reservas en línea.
-4. Creemos que estos comerciantes valoran conocer el origen de sus alimentos y prefieren gestionar sus compras en un entorno digital unificado.
-5. Creemos que los agricultores con menor acceso a información de mercado tienen menor capacidad de negociación y de venta (Fan & Salas Garcia, 2018).
+1. Creemos que existen comerciantes urbanos dispuestos a financiar anticipadamente una temporada agrícola a cambio de costos directos de producción, transparencia y trazabilidad.
 
-**User Outcome and Benefit Assumptions**
-1. Creemos que los agricultores buscan un ingreso predecible por su trabajo, desvinculado del precio de mercado en la cosecha y de los eventos climáticos.
-2. Creemos que los agricultores quieren acceder a compradores directos sin intermediarios ni trámites legales manuales.
-3. Creemos que los comerciantes necesitan conocer y fijar su costo desde el inicio de la temporada, con un ahorro frente al precio minorista.
-4. Creemos que los comerciantes necesitan seguir el avance del cultivo y verificar el origen del producto sin tener que consultar directamente al agricultor.
-5. Creemos que ambos perfiles necesitan un contrato formal inmediato tras el pago para confiar en el acuerdo.
+2. Creemos que las familias agricultoras de valles como el Mantaro aceptarán pasar de la venta tradicional a intermediarios a un modelo de remuneración por labores agrícolas realizadas durante la temporada (Otsuka et al., 2016).
 
-**Feature Assumptions**
-1. Creemos que un catálogo de parcelas con ubicación, tipo de cultivo, duración de la temporada y desglose de costos directos permitirá al comerciante evaluar y decidir su reserva de forma autónoma.
-2. Creemos que un módulo de contratación con pasarela de pagos digitales aumentará la tasa de conversión de reservas frente a la negociación presencial e informal.
-3. Creemos que la generación y el envío del contrato en PDF mediante n8n tras la confirmación del pago eliminará la redacción manual de documentos para ambas partes.
-4. Creemos que las notificaciones automatizadas por hitos (preparación del terreno, siembra, riego y fecha estimada de cosecha) reducirán en al menos 50 % las consultas directas del comerciante al agricultor.
-5. Creemos que un panel móvil ligero para el agricultor, usable en Android de gama baja, permitirá su adopción sin programas extensos de capacitación, considerando que el uso de tecnologías móviles ya muestra un impacto favorable en los resultados comerciales de la agricultura familiar (Fan & Salas Garcia, 2018).
-6. Creemos que un sistema bidireccional de reputación y calificaciones fortalecerá la confianza entre las partes e impulsará la renovación de acuerdos entre temporadas.
-7. Creemos que un calendario de pagos garantizado, visible desde la firma del contrato, dará al agricultor la certeza de ingreso que busca.
-8. Creemos que un registro de trazabilidad por temporada (parcela, agricultor, hitos y fecha de cosecha) dará al comerciante la verificación de origen que necesita.
+3. Creemos que un modelo de comisión por servicio aplicado a cada contrato será aceptable tanto para agricultores como para comerciantes urbanos.
+
+4. Creemos que la comercialización a costos directos permitirá ofrecer al comerciante un ahorro de al menos el 25 % respecto al precio minorista, sin reducir la remuneración acordada con el agricultor.
+
+5. Creemos que es técnicamente viable desarrollar una plataforma que integre contratación digital, automatización mediante n8n, notificaciones y mecanismos de seguimiento de pagos dentro del alcance del proyecto.
+
+**Supuestos sobre los resultados de negocio**
+
+1. Creemos que la plataforma logrará formalizar al menos 150 contratos agrícolas durante sus primeros ocho meses de operación.
+
+2. Creemos que más del 60 % de los usuarios que hayan contratado una temporada renovará sus acuerdos en temporadas consecutivas.
+
+3. Creemos que la automatización de contratos reducirá el tiempo de formalización administrativa a menos de cinco minutos por transacción.
+
+4. Creemos que los ingresos obtenidos mediante las comisiones por servicio permitirán alcanzar el punto de equilibrio operativo durante el primer año.
+
+5. Creemos que el cumplimiento de los contratos, la transparencia de los pagos y las calificaciones de los usuarios fortalecerán la confianza y favorecerán la incorporación de nuevos agricultores y comerciantes.
+
+**Supuestos sobre los usuarios**
+
+1. Creemos que el primer segmento está conformado por familias agricultoras que trabajan pequeñas parcelas en valles andinos con exposición a riesgos climáticos, como el valle del Mantaro.
+
+2. Creemos que estos agricultores utilizan principalmente teléfonos Android de gama baja, presentan conectividad intermitente y emplean WhatsApp como uno de sus principales canales de comunicación digital.
+
+3. Creemos que el segundo segmento está conformado por comerciantes urbanos, propietarios de restaurantes y pequeñas empresas de alimentos familiarizados con herramientas de comercio electrónico y pagos digitales.
+
+4. Creemos que los comerciantes valoran conocer el origen, la calidad y el progreso de los productos agrícolas contratados.
+
+5. Creemos que los agricultores con menor acceso a información de mercado presentan una capacidad de negociación y comercialización limitada (Fan & Salas Garcia, 2018).
+
+**Supuestos sobre los resultados y beneficios para los usuarios**
+
+1. Creemos que los agricultores buscan obtener ingresos predecibles por su trabajo, independientemente de las fluctuaciones de precios y del rendimiento de la cosecha.
+
+2. Creemos que los agricultores necesitan acceder directamente a compradores y reducir los trámites administrativos asociados a los acuerdos comerciales.
+
+3. Creemos que los comerciantes necesitan conocer y establecer sus costos de abastecimiento desde el inicio de la temporada agrícola.
+
+4. Creemos que los comerciantes necesitan consultar el progreso de los cultivos y verificar el origen de los productos mediante evidencias digitales, sin depender exclusivamente de consultas directas al agricultor.
+
+5. Creemos que ambos segmentos requieren contratos claros, transparencia en los pagos y mecanismos que permitan verificar el cumplimiento de los acuerdos agrícolas.
+
+**Supuestos sobre las funcionalidades**
+
+1. Creemos que un catálogo digital de parcelas que incluya ubicación, tipo de cultivo, duración de la temporada y desglose de costos permitirá al comerciante comparar alternativas y seleccionar una parcela de manera autónoma.
+
+2. Creemos que un módulo de contratación digital que integre mecanismos de pago y custodia Escrow incrementará la confianza de los comerciantes y favorecerá la conversión de reservas frente a la negociación informal.
+
+3. Creemos que la generación y el envío automatizado de contratos en PDF mediante n8n, después de la confirmación del pago correspondiente, reducirán la necesidad de redactar documentos manualmente.
+
+4. Creemos que las notificaciones automatizadas sobre los hitos agrícolas, como la preparación del terreno, la siembra, el riego y la fecha estimada de cosecha, reducirán en al menos un 50 % las consultas directas de los comerciantes hacia los agricultores.
+
+5. Creemos que un panel móvil ligero, compatible con dispositivos Android de gama baja y optimizado para conectividad limitada, facilitará la adopción de la plataforma y el registro de evidencias agrícolas sin requerir procesos extensos de capacitación (Fan & Salas Garcia, 2018).
+
+6. Creemos que un sistema bidireccional de reputación y calificaciones fortalecerá la confianza entre agricultores y comerciantes, favoreciendo la renovación de contratos entre temporadas.
+
+7. Creemos que un calendario de pagos visible desde la formalización del contrato, acompañado de un mecanismo de custodia Escrow y liberación de fondos por hitos validados, proporcionará al agricultor mayor previsibilidad sobre sus ingresos.
+
+8. Creemos que un registro digital de trazabilidad por temporada, que incluya la parcela, el agricultor responsable, los hitos agrícolas y la fecha de cosecha, permitirá al comerciante verificar el origen de los productos contratados.
+
+9. Creemos que un sistema de alertas climáticas basado en información meteorológica permitirá a los agricultores identificar condiciones adversas y tomar decisiones preventivas durante la temporada agrícola.
+
+10. Creemos que un mecanismo de presentación, revisión y validación de evidencias agrícolas incrementará la confianza de los comerciantes y facilitará la autorización de desembolsos asociados al cumplimiento de los hitos contractuales.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
-**Hypothesis 1: Parcel and Season Catalog**
-We believe we will achieve a 25% increase in conversion from visitor to reserved parcel if urban buyers attain transparent and comparable information regarding land parcels, crops, season duration, and direct costs with a Parcel catalog featuring search options, location maps, crop calendars, and detailed pricing.
+Las hipótesis relacionan las funciones propuestas para Allpatek con los beneficios que se espera obtener para agricultores y comerciantes. Cada enunciado plantea un resultado que debe contrastarse durante la validación del producto.
 
-**Hypothesis 2: Digital Contracting and Seasonal Payment**
-We believe we will achieve at least 150 seasonal contracts formalized within the first 8 months of operation if urban buyers and smallholder farmers attain a digital, contactless mechanism to agree upon and pay for parcel leasing and agricultural labor addressing market access barriers identified by Fan & Salas Garcia (2018) with a Digital contracting and payment module that locks the reservation upon payment confirmation.
+**Hipótesis 1: Catálogo de parcelas y temporadas**
 
-**Hypothesis 3: Automated Contract Generation (n8n)**
-We believe we will achieve a reduction in administrative processing time to under 5 minutes per transaction if farmers and urban buyers attain an instantly generated legal contract sent via email without manual drafting with an Automated n8n workflow that generates and delivers the PDF contract upon payment verification.
+Creemos que lograremos un incremento del 25 % en la tasa de conversión de visitantes a reservas de parcelas si los comerciantes urbanos pueden acceder a información transparente y comparable sobre la ubicación de las parcelas, los tipos de cultivo, la duración de las temporadas y los costos de producción, mediante un catálogo digital que facilite la búsqueda y evaluación de las alternativas disponibles.
 
-**Hypothesis 4: Crop Progress Notifications**
-We believe we will achieve at least a 50% reduction in direct buyer-to-farmer inquiries if urban buyers attain automated progress tracking for planting, irrigation milestones, and estimated harvest dates with an Automated crop progress notification system via email and WhatsApp.
+**Hipótesis 2: Contratación digital y pagos por temporada**
 
-**Hypothesis 5: Lightweight Mobile Panel for Farmers**
-We believe we will achieve a weekly progress logging rate above 70% if farmers with low digital literacy and limited connectivity (Fan & Salas Garcia, 2018) attain a simple, low-data interface usable on low-end Android devices without extensive training with a Lightweight mobile panel for logging agricultural milestones.
+Creemos que lograremos formalizar al menos 150 contratos agrícolas durante los primeros ocho meses de operación si los comerciantes urbanos y los agricultores familiares disponen de un mecanismo digital para establecer acuerdos comerciales, formalizar la contratación de parcelas y gestionar los pagos correspondientes a cada temporada mediante un sistema de custodia Escrow.
 
-**Hypothesis 6: Bidirectional Reputation and Ratings**
-We believe we will achieve a season-to-season contract renewal rate above 60% if urban buyers and farmers attain mutual visibility into historical performance prior to committing mitigating the risk of excluding less-connected producers (Otsuka et al., 2016) with a Bidirectional reputation and ratings module.
+**Hipótesis 3: Generación automatizada de contratos mediante n8n**
 
-**Hypothesis 7: Guaranteed Payment Schedule**
-We believe we will achieve a 100% income predictability rate (full agreed payout regardless of harvest yield) if family farmers attain predictable compensation for labor performed, independent of market price fluctuations and climate events, with a Guaranteed payment schedule visible from contract signing that releases milestone-based disbursements.
+Creemos que lograremos reducir el tiempo de formalización administrativa a menos de cinco minutos por transacción si los agricultores familiares y los comerciantes urbanos pueden recibir sus contratos digitales en formato PDF sin necesidad de realizar trámites manuales, mediante un flujo de automatización con n8n encargado de generar y enviar los documentos una vez confirmado el pago correspondiente.
 
-**Hypothesis 8: Cost Transparency and Buyer Savings**
-We believe we will achieve buyer savings of at least 25% compared to equivalent retail prices if urban buyers attain a fixed, itemized direct cost breakdown before committing to a season with a Direct-cost-to-retail price comparison tool integrated into the catalog.
+**Hipótesis 4: Notificaciones de progreso agrícola**
 
-**Hypothesis 9: Origin Traceability Record**
-We believe we will achieve complete traceability records in at least 80% of completed seasons if urban buyers attain verifiable information regarding the origin and progress of their produce with a Seasonal traceability record (parcel, farmer, milestones, and harvest date) accessible directly from the contract view.
+Creemos que lograremos reducir en al menos un 50 % las consultas directas de los comerciantes hacia los agricultores si los comerciantes urbanos reciben información oportuna sobre el avance de la siembra, el desarrollo del cultivo, los hitos agrícolas y la fecha estimada de cosecha, mediante un sistema de notificaciones automatizadas por correo electrónico y WhatsApp.
+
+**Hipótesis 5: Panel móvil accesible para agricultores**
+
+Creemos que lograremos una tasa semanal de registro de avances agrícolas superior al 70 % si los agricultores familiares con conocimientos digitales limitados y conectividad intermitente disponen de una interfaz sencilla, adaptable a dispositivos Android de gama baja y optimizada para el consumo reducido de datos, mediante un panel que facilite el registro de hitos y evidencias del trabajo agrícola.
+
+**Hipótesis 6: Sistema bidireccional de reputación y calificaciones**
+
+Creemos que lograremos una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas si los comerciantes urbanos y los agricultores familiares pueden consultar el historial de cumplimiento y las experiencias de otros usuarios antes de establecer nuevos acuerdos, mediante un sistema bidireccional de reputación y calificaciones que fortalezca la confianza entre ambas partes.
+
+**Hipótesis 7: Previsibilidad de ingresos mediante pagos por hitos**
+
+Creemos que lograremos que el 100 % de los agricultores que cumplan las labores pactadas reciban la remuneración acordada si disponen de un calendario de pagos transparente desde la formalización del contrato, mediante un sistema de custodia Escrow que contemple la liberación progresiva de fondos conforme se presenten y aprueben las evidencias correspondientes a cada hito agrícola.
+
+**Hipótesis 8: Transparencia de costos y ahorro para comerciantes**
+
+Creemos que lograremos un ahorro de al menos el 25 % para los comerciantes urbanos respecto al precio minorista de productos agrícolas equivalentes si pueden conocer anticipadamente el desglose de los costos directos de producción y las condiciones económicas de cada temporada, mediante una herramienta de comparación de costos integrada al catálogo de parcelas.
+
+**Hipótesis 9: Registro de trazabilidad del origen agrícola**
+
+Creemos que lograremos disponer de registros completos de trazabilidad en al menos el 80 % de las temporadas agrícolas finalizadas si los comerciantes urbanos pueden consultar información verificable sobre el origen y desarrollo de los productos contratados, mediante un registro digital que integre los datos de la parcela, el agricultor responsable, las evidencias de los hitos agrícolas y la fecha de cosecha.
+
+**Hipótesis 10: Alertas climáticas para la prevención de riesgos agrícolas**
+
+Creemos que lograremos una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas si los agricultores familiares pueden identificar condiciones climáticas adversas y tomar decisiones preventivas durante la temporada agrícola, mediante un sistema de alertas climáticas basado en información meteorológica de sus parcelas.
 
 #### 1.2.2.4. Lean UX Canvas
 
-El Lean UX Canvas es una herramienta ágil que sintetiza los elementos clave del proceso Lean UX en un único artefacto visual colaborativo. A continuación, se presenta el canvas desarrollado por el equipo para el diseño y concepción de Allpatek:
+El Lean UX Canvas reúne los problemas, los resultados esperados, los usuarios, los beneficios y las ideas de solución de Allpatek. También recoge la hipótesis principal y el experimento mínimo con el que se propone evaluar las incertidumbres del modelo.
 
 *Lean UX Canvas*
 
 <p align="center">
-  <img src="assets/chapter-01/lean-ux-canvas1.png" alt="Lean UX Canvas de Allpatek" width="800"><br>
+  <a href="assets/chapter-01/lean-ux-canvas1.png">
+    <img src="assets/chapter-01/lean-ux-canvas1.png" alt="Lean UX Canvas de Allpatek" width="800">
+  </a><br>
   <i>Nota. Elaboración propia.</i>
 </p>
 
 
-<p align="center"> Enlace público del Lean UX Canvas: (<a href="https://miro.com/app/board/uXjVHInt5w4=/" style="text-decoration: none;">https://miro.com/app/board/uXjVHInt5w4=/</a>) </p>
+<p align="center"> Enlace público del Lean UX Canvas: (<a href="https://miro.com/app/board/uXjVHInt5w4=/">Lean UX (Miro)</a>) </p>
 
 
 ## 1.3. Segmentos objetivo
 
-Allpatek dirige su propuesta de valor a dos segmentos objetivo que se ubican en extremos opuestos, pero complementarios, del modelo de Agro-as-a-Service: quienes ofrecen la tierra y el trabajo agrícola, y quienes contratan ese trabajo por temporada.
+Allpatek se dirige a dos grupos que participan en un mismo acuerdo por temporada: las familias agricultoras que ofrecen la parcela y el trabajo, y los comerciantes que contratan la producción. Sus necesidades de ingresos previsibles, abastecimiento y confianza determinan la propuesta de valor.
 
 ---
 
@@ -649,13 +812,15 @@ El análisis de Otsuka et al. (2016) sobre modelos de agricultura por contrato e
 
 # Capítulo II: Requirements Elicitation & Analysis
 
+La investigación del mercado y las entrevistas permiten comprender cómo agricultores y comerciantes realizan sus acuerdos y qué dificultades encuentran. Sus experiencias sustentan los perfiles de usuario, los recorridos de trabajo y el lenguaje con el que se describe el negocio de Allpatek.
+
 ## 2.1. Competidores
 
-Comprender el entorno competitivo resulta clave para el posicionamiento de cualquier modelo de negocio digital. En esta sección se realiza un análisis de los competidores de TerraNova, tanto directos como indirectos, evaluando las estrategias que aplican, así como sus principales fortalezas y debilidades frente a la propuesta de agricultura por contrato automatizada del negocio.
+El análisis de competidores permite reconocer otras formas de conectar la oferta agrícola con los compradores. Comparar sus servicios, fortalezas y limitaciones ayuda a precisar el lugar de Allpatek y las oportunidades de su modelo de contratación por temporada.
 
 ### 2.1.1. Análisis competitivo
 
-Llevar a cabo un análisis competitivo es clave para reconocer oportunidades y riesgos en el mercado, así como para posicionar a TerraNova de manera estratégica. Este análisis permite comprender cómo los competidores atienden las necesidades de los clientes, identificar vacíos en el mercado y destacar nuestra solución a través de ventajas diferenciadoras. También facilita la elaboración de estrategias más efectivas de marketing, precios y distribución, garantizando una propuesta de valor sólida y sostenible.
+La comparación considera cómo las alternativas del mercado atienden el acceso a compradores, la información comercial y la confianza entre las partes. Sus diferencias permiten identificar oportunidades para la contratación directa, la trazabilidad y el seguimiento de pagos que propone Allpatek.
 
 <table>
     <tr>
@@ -671,10 +836,10 @@ Llevar a cabo un análisis competitivo es clave para reconocer oportunidades y r
     <tr>
     <td rowspan="3" class="sub">PERFIL</td>
     <td rowspan="2" class="sub">Overview</td>
-    <td> Allpatek <img src="./assets/chapter-02/logo-startup-terranova.jpg" width="160"></td>
-    <td> Agromercado (MIDAGRI) <img src="./assets/chapter-02/agromercado.jpg" width="140"></td>
-    <td> VeryAgro <img src="./assets/chapter-02/veryagro.jpg" width="140"></td>
-    <td> Procesadora Perú <img src="./assets/chapter-02/procesadora-peru.jpg" width="140"></td>
+    <td> Allpatek <img src="./assets/chapter-02/logo-startup-terranova.jpg" alt="TerraNova" width="160"></td>
+    <td> Agromercado (MIDAGRI) <img src="./assets/chapter-02/agromercado.jpg" alt="Agromercado" width="140"></td>
+    <td> VeryAgro <img src="./assets/chapter-02/veryagro.jpg" alt="VeryAgro" width="140"></td>
+    <td> Procesadora Perú <img src="./assets/chapter-02/procesadora-peru.jpg" alt="Procesadora Perú" width="140"></td>
 </tr>
     <tr>
         <td>Modelo Agro-as-a-Service (AaaS): el comerciante alquila una parcela y contrata la labor del agricultor por una temporada, con formalización contractual y notificaciones automatizadas.</td>
@@ -759,7 +924,7 @@ Llevar a cabo un análisis competitivo es clave para reconocer oportunidades y r
 
 ### 2.1.2. Estrategias y tácticas frente a competidores
 
-Entre las principales estrategias y tácticas que ejecutaremos como startup son las siguientes:
+Las estrategias de TerraNova buscan diferenciar Allpatek por la claridad de sus acuerdos, el seguimiento del cultivo y la relación directa entre agricultores y comerciantes. Las acciones propuestas responden a las oportunidades identificadas en la comparación competitiva.
 
 Por un lado, estas son las estrategias preliminares:
 
@@ -778,11 +943,11 @@ Por otro lado, estas son nuestras tácticas específicas:
 
 ## 2.2. Entrevistas
 
-Se diseñaron guías de entrevista semiestructuradas para cada segmento, cubriendo características demográficas (edad, distrito, ocupación) y subjetivas (uso del celular, conectividad, confianza, canales digitales, objetivos, frustraciones), siguiendo buenas prácticas de needfinding.
+Las entrevistas exploran cómo agricultores y comerciantes trabajan, negocian y utilizan herramientas digitales. Las preguntas recogen datos sobre conectividad, confianza, objetivos y dificultades para comprender qué condiciones debe atender Allpatek.
 
 ### 2.2.1. Diseño de entrevistas
 
-Se diseñaron guías de entrevista semiestructuradas para cada segmento. Cada guía tiene cuatro partes: una **apertura** con presentación y consentimiento, **preguntas básicas** sobre características objetivas (nombre, ocupación, dispositivo), **preguntas principales** sobre el proceso actual, los problemas y las expectativas del entrevistado, y **bloques de profundización** sobre características subjetivas (personalidad, familia, marcas e influencias y canales digitales). Estos últimos alimentan las fichas de User Persona.
+Las guías semiestructuradas se adaptan a cada segmento y recorren cuatro momentos: presentación y consentimiento, preguntas de perfil, exploración del trabajo actual y profundización en hábitos y expectativas. Esta organización permite conocer tanto las condiciones de uso como las motivaciones de los participantes.
 
 #### Apertura de la entrevista (ambos segmentos)
 
@@ -860,12 +1025,14 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
     
 ### 2.2.2. Registro de entrevistas
 
+Los registros reúnen la identificación de los participantes, los enlaces a las grabaciones y una síntesis de sus experiencias. La información se organiza por segmento para conservar el contexto de las necesidades expresadas por agricultores y comerciantes.
+
 ### A. Entrevistas al segmento de agricultores familiares
 
 #### Entrevista 1: Rosa Flores
 
 | Campo | Información |
-|-------|-------------|
+| :--- | :--- |
 | **Título** | **Entrevista 1: Rosa Flores** |
 | Segmento | Agricultor familiar |
 | Nombres y apellidos | Rosa Flores |
@@ -876,7 +1043,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Extensión aproximada de la parcela |  950 m² |
 | Inicio de la entrevista | 00:00 |
 | Duración | 06:09 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBbQDY3p2SiRq-xBW2hRB-dARiTcCuKw4tJ7sUQ8oeVau8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iVsXEQ" style="text-decoration: none;">Video evidencia</a> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBbQDY3p2SiRq-xBW2hRB-dARiTcCuKw4tJ7sUQ8oeVau8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iVsXEQ">Entrevista – Rosa</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-agricultor-1.jpeg" alt="Captura de la entrevista a Rosa Flores" width="300"></div> |
 | **Resumen de la entrevista** | Entrevista realizada a Rosa Flores, agricultora a tiempo completo encargada de la gestión, supervisión y trabajo diario en una parcela familiar de palta con más de 6 años de experiencia en el cultivo. Utiliza un dispositivo Android (Xiaomi Redmi Note 11) para coordinar las labores agrícolas, tomar evidencias fotográficas del calibre de la fruta y comunicarse vía WhatsApp con el dueño de la parcela y los compradores. Señala serios problemas de conectividad a internet en las partes altas del huerto, lo que retrasa la entrega de reportes y negociaciones. Asimismo, destaca la necesidad de un sistema automatizado de guardado y envío de fotos con geolocalización/fecha y un servicio de alertas climáticas tempranas para proteger la floración del palto. |
 
@@ -886,7 +1053,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 #### Entrevista 2: Gustavo Adolfo Suyo
 
 | Campo | Información |
-|-------|-------------|
+| :--- | :--- |
 | **Título** | **Entrevista 2: Gustavo Adolfo Suyo** |
 | Segmento | Agricultor familiar |
 | Nombres y apellidos | Gustavo Adolfo Suyo |
@@ -897,9 +1064,9 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Extensión aproximada de la parcela | 1000 m² |
 | Inicio de la entrevista | 00:00 |
 | Duración | 09:28 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG" style="text-decoration: none;">Video Evidencia</a> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG">Entrevista – Gustavo</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-agricultor-2.png" alt="Captura de la entrevista a Gustavo Adolfo Suyo" width="300"></div> |
-| **Resumen de la entrevista** | Entrevista realizada a Gustavo Adolfo Suyo, agricultor de 48 años del distrito de Yauyos. Indicó que cultiva paltas en una parcela de aproximadamente 1000 m². El enlace del video se incorporará cuando esté disponible. |
+| **Resumen de la entrevista** | Entrevista realizada a Gustavo Adolfo Suyo, agricultor de 48 años del distrito de Yauyos. Indicó que cultiva paltas en una parcela de aproximadamente 1000 m². |
 
 
 
@@ -908,7 +1075,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 #### Entrevista 1: Irma Barreto Castro
 
 | Campo | Información |
-|-------|-------------|
+| :--- | :--- |
 | **Título** | **Entrevista 1: Irma Barreto Castro** |
 | Segmento | Comerciante urbano |
 | Nombres y apellidos | Irma Barreto Castro |
@@ -919,14 +1086,14 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Volumen de compra aproximado | 30-40kg por semana |
 | Inicio de la entrevista | 00:00 |
 | Duración | 7:27 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F" style="text-decoration: none;">Video evidencia</a> |
-| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-1.png" width="300"></div> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F">Entrevista – Irma</a> |
+| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-1.png" alt="Captura de la entrevista a Irma Barreto Castro" width="300"></div> |
 | **Resumen de la entrevista** | Irma Barreto, dueña y administradora de un pequeño restaurante familiar, comentó que actualmente compra frutas y verduras principalmente a proveedores conocidos, mercados mayoristas y mediante pedidos por WhatsApp. Sus principales dificultades son la variación frecuente de precios, la incertidumbre sobre la calidad y frescura de los productos y la falta de información sobre su origen. Mostró interés en conocer directamente al agricultor, la ubicación de la parcela y el avance de los cultivos antes de realizar una compra. También consideró atractiva la posibilidad de pagar por adelantado una temporada a un precio fijo, siempre que exista un contrato claro y garantías de cumplimiento. Para Irma, las notificaciones sobre el progreso de los cultivos y la fecha estimada de cosecha serían útiles, prefiriendo WhatsApp como principal medio de comunicación. Además, señaló que confiaría más en la plataforma si los agricultores estuvieran verificados, existieran calificaciones de otros comerciantes y se ofrecieran mecanismos de respaldo ante incumplimientos. En general, la entrevista evidencia que el comerciante busca reducir la incertidumbre en precio, calidad, origen y cumplimiento, además de contar con un proceso de compra directo, rápido y transparente. |
 
 #### Entrevista 2: César Hugo Egocheaga
 
 | Campo | Información |
-|-------|-------------|
+| :--- | :--- |
 | **Título** | **Entrevista 2: César Hugo Egocheaga** |
 | Segmento | Comerciante urbano |
 | Nombres y apellidos | César Hugo Egocheaga |
@@ -937,7 +1104,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Volumen de compra aproximado | 400 kg por semana |
 | Inicio de la entrevista | 00:00 |
 | Duración | 10:33 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQA2ALZ3uFutSaQ8ve7Nk7hqAXADf3-eTjCN6dlRHIPgDVI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MX0bNw" style="text-decoration: none;">Video evidencia</a> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQA2ALZ3uFutSaQ8ve7Nk7hqAXADf3-eTjCN6dlRHIPgDVI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MX0bNw">Entrevista – César</a> |
 | **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-2.png" alt="Captura de la entrevista a César Hugo Egocheaga" width="300"></div> |
 | **Resumen de la entrevista** | Entrevista realizada a César Hugo Egocheaga, concesionario de un puesto en el Mercado Mayorista de Frutas. Explicó que no compra la mercadería, sino que los productores de ceja de selva (zona de Chanchamayo) llevan su fruta al mercado, él la vende al público y cobra una comisión acordada con el agricultor. Trabaja principalmente con papaya, mandarina, naranja y, en algunos casos, manzana. Señala como principales dificultades el clima en época de lluvias, que daña o retrasa el transporte por la carretera central, la estacionalidad de los productos y el costo del flete, que se duplicó por el aumento del combustible y encarece el producto final. Indicó que, cuando la fruta llega maltratada, debe bajar el precio para venderla. Su relación con los productores se basa en la confianza de años y en cobrar sin engañarse. Usa WhatsApp para comunicarse con ellos. Sobre comprar por adelantado a precio fijo, indicó que no es una práctica habitual, aunque algunos concesionarios con capital sí lo hacen, y que una aplicación le sería interesante solo si cuenta con capital y con bastante confianza, porque hoy los tratos se hacen presencialmente para ver la mercadería. Como mejora, propone ampliar los espacios de estacionamiento y las instalaciones del mercado para atender mejor a los clientes. |
 
@@ -945,7 +1112,7 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 #### Entrevista 3: Carolin Solsol
 
 | Campo | Información |
-|-------|-------------|
+| :--- | :--- |
 | **Título** | **Entrevista 3: Carolin Solsol** |
 | Segmento | Comerciante urbano |
 | Nombres y apellidos | Carolin Solsol |
@@ -956,13 +1123,13 @@ Antes de la primera pregunta, el entrevistador sigue este orden:
 | Volumen de compra aproximado | 35-45 kg por semana |
 | Inicio de la entrevista | 00:00 |
 | Duración | 9:40 |
-| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ" style="text-decoration: none;">Video evidencia</a> |
-| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-3.png" width="300"></div> |
+| URL del video | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ">Entrevista – Carolin</a> |
+| **Fotografía** | <div align="center"><img src="./assets/chapter-02/entrevista-comprador-3.png" alt="Captura de la entrevista a Carolin Solsol" width="300"></div> |
 | **Resumen de la entrevista** | La entrevista realizada a Carolin, dueña de un restaurante familiar en Lima, revela que realiza sus compras de insumos agrícolas principalmente por WhatsApp con proveedores de confianza, valorando más la calidad y la seguridad que el costo más bajo. Sus principales dolores de cabeza son la inestabilidad semanal de los precios, la incertidumbre sobre la frescura y peso de la mercadería, y los retrasos en las entregas. Ante una posible aplicación de compra directa al agricultor o modelos de precios fijos por temporada, se mostraría interesada siempre y cuando la plataforma garantice transparencia, verificación de identidad de los productores, soporte ante problemas y un canal de comunicación ágil como WhatsApp. |
 
 ### 2.2.3. Análisis de entrevistas
 
-El presente análisis sintetiza la información recopilada a partir de las entrevistas en profundidad realizadas a los representantes de los dos segmentos objetivos.
+Las respuestas de los participantes permiten reconocer coincidencias y diferencias en las necesidades de ambos segmentos. El análisis reúne los hábitos, las dificultades y las expectativas que orientan la definición de la experiencia de Allpatek.
 
 **Análisis Primer Segmento: Agricultores Familiares (Productores de Palta):** En primer lugar, se evidencia una severa limitación técnica y operativa ocasionada por la baja conectividad en campo y la falta de herramientas digitales automatizadas. De acuerdo con los testimonios recopilados, el 100% (2 de 2) de los agricultores gestiona parcelas pequeñas a medianas (entre 950 m² y 1000 m²) dedicadas a cultivos perecibles como la palta en zonas como Cieneguilla y Yauyos. En este contexto, el 100% depende de dispositivos móviles Android para coordinar labores y registrar evidencias, pero enfrentan problemas críticos de cobertura en las partes altas de sus terrenos, lo que retrasa las negociaciones, el envío de reportes visuales y el contacto oportuno con los compradores.
 
@@ -990,11 +1157,11 @@ En cuarto lugar, respecto a la viabilidad comercial y seguridad de las transacci
 
 ## 2.3. Needfinding
 
-En esta sección se presentarán los artefactos resultantes del proceso de análisis de la información recolectada de los segmentos objetivos. Aquí se incluyen secciones para User Personas, User Task Matrix, User Journey Maps y Empathy Mapping.
+Las experiencias recogidas en las entrevistas permiten reconocer qué necesitan agricultores y comerciantes al negociar una temporada. Los perfiles, las tareas, los recorridos y los mapas de empatía reúnen esos hallazgos para orientar una experiencia cercana a su trabajo cotidiano.
 
 ### 2.3.1. User Personas
 
-A continuación, se presentan los User Personas diseñados para representar a los segmentos objetivo identificados durante la fase de investigación. Estos arquetipos detallan variables demográficas, rasgos psicográficos, motivaciones y comportamientos, así como los pains (frustraciones) y gains (objetivos) que enfrentan en su gestión diaria. Asimismo, se analiza su nivel digital y su interacción con soluciones tecnológicas del sector agropecuario. Toda la información ha sido sintetizada a partir de los insights recolectados en las entrevistas y estructurada mediante la plataforma UXPressia para garantizar una representación fiel de las necesidades del usuario.
+Los perfiles de Gustavo Adolfo Suyo e Irma Barreto Castro representan las necesidades del agricultor familiar y del comerciante urbano. Elaborados en UXPressia a partir de las entrevistas, reúnen sus objetivos, hábitos y dificultades para orientar las decisiones de diseño.
 
 ### User Persona: Agricultor
 
@@ -1006,25 +1173,28 @@ A continuación, se presentan los User Personas diseñados para representar a lo
 
 ### 2.3.2. User Task Matrix
 
-A través de la User Task Matrix, es posible identificar y organizar las principales actividades que los usuarios realizan actualmente dentro de su contexto de trabajo, de forma independiente a la existencia de Allpatek. Al categorizar estas tareas según su frecuencia e importancia, se logra comprender cuáles representan mayores dificultades y necesidades para cada perfil de usuario, permitiendo detectar oportunidades de mejora en la relación comercial entre agricultores familiares y compradores urbanos.
+La matriz compara las tareas cotidianas de agricultores familiares y comerciantes antes de utilizar Allpatek. La frecuencia y la importancia que tienen para Gustavo Adolfo Suyo e Irma Barreto Castro permiten reconocer dónde se concentran el esfuerzo, las demoras y los riesgos de su trabajo.
 
-| **User Task** | **Gustavo Adolfo Suyo (Frecuencia)** | **Gustavo Adolfo Suyo (Importancia)** | **Irma Barreto Castro (Frecuencia)** | **Irma Barreto Castro (Importancia)** |
-|---|---|---|---|---|
-| Buscar información sobre precios antes de vender/comprar | Often | High | Often | High |
-| Coordinar pedidos o ventas por WhatsApp | Often | High | Often | High |
-| Verificar la calidad, frescura u origen del producto antes de aceptarlo | Sometimes | High | Often | High |
-| Comprar/vender a proveedores o compradores conocidos por costumbre | Often | Medium | Often | High |
-| Registrar información del cultivo/pedido en cuadernos u hojas físicas | Often | High | Sometimes | Medium |
-| Informarse sobre el clima antes de tomar decisiones de siembra o cosecha | Sometimes | High | Rarely | Low |
-| Firmar acuerdos o compromisos de forma manual (papel o verbal) | Rarely | Medium | Rarely | Medium |
-| Buscar alternativas cuando el precio no es favorable | Sometimes | High | Often | Medium |
-| Controlar el presupuesto o gasto de la temporada/semana | Sometimes | Medium | Often | High |
+| User Task | Gustavo Adolfo Suyo (Frecuencia) | Gustavo Adolfo Suyo (Importancia) | Irma Barreto Castro (Frecuencia) | Irma Barreto Castro (Importancia) |
+| :--- | :---: | :---: | :---: | :---: |
+| Buscar información sobre precios antes de vender/comprar | Frecuente | Alta | Frecuente | Alta |
+| Coordinar pedidos o ventas por WhatsApp | Frecuente | Alta | Frecuente | Alta |
+| Verificar la calidad, frescura u origen del producto antes de aceptarlo | A veces | Alta | Frecuente | Alta |
+| Comprar/vender a proveedores o compradores conocidos por costumbre | Frecuente | Media | Frecuente | Alta |
+| Registrar información del cultivo/pedido en cuadernos u hojas físicas | Frecuente | Alta | A veces | Media |
+| Informarse sobre el clima antes de tomar decisiones de siembra o cosecha | A veces | Alta | Rara vez | Baja |
+| Firmar acuerdos o compromisos de forma manual (papel o verbal) | Rara vez | Media | Rara vez | Media |
+| Buscar alternativas cuando el precio no es favorable | A veces | Alta | Frecuente | Media |
+| Controlar el presupuesto o gasto de la temporada/semana | A veces | Media | Frecuente | Alta |
 
-La matriz se construyó a partir de las entrevistas a Gustavo Adolfo Suyo (Segmento 1: Agricultor Familiar) e Irma Barreto Castro (Segmento 2: Comprador Urbano). Muestra que la coordinación de pedidos por WhatsApp, la búsqueda de información de precios y la verificación de calidad u origen son tareas frecuentes y de alta importancia, especialmente para la compradora. Para el agricultor, destacan el registro manual de información del cultivo y la búsqueda de información del clima antes de decidir la siembra o la cosecha. En ambos casos, la firma de acuerdos de forma manual o verbal es una tarea poco frecuente, lo que evidencia que hoy los acuerdos se cierran sin un respaldo formal. La matriz se validará y ajustará con las entrevistas restantes de cada segmento.
+Al revisar los resultados obtenidos tras las entrevistas con ambos perfiles, encontramos puntos en común muy claros. Tanto Gustavo como Irma coinciden en que consultar precios antes de negociar y coordinar los pedidos por WhatsApp son tareas de todos los días y críticas para su negocio (Frecuente / Alta). Asimismo, ambos casi nunca firman un contrato o acuerdo formal (Rara vez), lo que confirma que hoy cierran sus tratos de palabra y sin respaldo si algo sale mal.
+
+Por otro lado, sus rutinas se diferencian según el rol que cumplen en la cadena. Para Gustavo (agricultor), lo más delicado es anotar los datos de su campaña en cuadernos físicos y revisar el pronóstico del clima antes de decidir cuándo sembrar o cosechar. En cambio, para Irma (compradora urbana), lo más urgente y constante es verificar la frescura y calidad de la mercadería al recibirla, trabajar con caseros de confianza y controlar su presupuesto semanal para no perder margen de ganancia.
+
 
 ### 2.3.3. User Journey Mapping
 
-Esta sección presenta el User Journey Map de cada User Persona, ilustrando el recorrido end-to-end que atraviesa cada segmento desde que identifica la necesidad de vender o comprar, hasta que evalúa el resultado de esa temporada o compra. Ambos journeys se elaboran en su versión As-Is: representan la situación actual de cada segmento sin que exista todavía Allpatek como solución, por lo que no se presenta ni se anticipa ninguna funcionalidad de la plataforma en esta etapa — el objetivo es exclusivamente identificar los puntos de dolor reales del proceso vigente. Cada Journey Map se construye en UXPressia y queda vinculado a la ficha de User Persona correspondiente, elaborada en la misma herramienta.
+Los recorridos muestran cómo cada usuario vende o compra la producción y cierra una temporada en las condiciones actuales. Elaborados en UXPressia, describen la experiencia sin Allpatek, incluidos los acuerdos de palabra, la intermediación y la incertidumbre sobre precios y origen.
 
 ### User Agricultor:
 
@@ -1036,12 +1206,12 @@ Esta sección presenta el User Journey Map de cada User Persona, ilustrando el r
 
 ### 2.3.4. Empathy Mapping
 
-Los Empathy Maps se elaboraron en UXPressia a partir de las entrevistas a Gustavo Adolfo Suyo (Segmento 1: Agricultor Familiar) e Irma Barreto Castro (Segmento 2: Comprador Urbano). Cada mapa organiza lo que la persona necesita hacer, ve, dice, hace, escucha, piensa y siente, junto con sus esfuerzos y ganancias.
+Los mapas de empatía reúnen lo que Gustavo Adolfo Suyo e Irma Barreto Castro expresan, observan, hacen y sienten durante su trabajo. Las entrevistas permiten reconocer sus esfuerzos y expectativas, y comprender qué condiciones generan confianza o dificultad al contratar una temporada.
 
 ### User Agricultor:
 
 <p align="center">
-  <img src="./assets/chapter-02/user-agricultor-empathy.png" width="600">
+  <img src="./assets/chapter-02/user-agricultor-empathy.png" alt="Empathy Map del agricultor Gustavo Adolfo Suyo" width="600">
 </p>
 
 Gustavo es un agricultor de 48 años de Yauyos que cultiva paltas en una parcela de aproximadamente 1000 m². Necesita cuidar su cultivo sin perderlo por un evento climático, encontrar comprador antes de que la cosecha pierda calidad y cerrar la temporada con un ingreso estable. Hoy se informa del clima por radio y por comentarios de otros agricultores, y vende a intermediarios que fijan el precio el día de la entrega. Sus esfuerzos principales son no poder anticipar heladas o sequías, depender de intermediarios sin poder de negociación y no tener garantía de que el pago se cumpla. Sus ganancias esperadas son recibir una alerta anticipada, tener un ingreso predecible y vender sin intermediarios. Siente incertidumbre por depender del clima y del comprador, y desconfía de formalizar acuerdos digitales que no maneja del todo.
@@ -1049,7 +1219,7 @@ Gustavo es un agricultor de 48 años de Yauyos que cultiva paltas en una parcela
 ### User Comprador Urbano:
 
 <p align="center">
-  <img src="./assets/chapter-02/user-comprador-empathy.png" width="600">
+  <img src="./assets/chapter-02/user-comprador-empathy.png" alt="Empathy Map de la compradora urbana Irma Barreto Castro" width="600">
 </p>
 
 Irma es una mujer de 40 años que administra un restaurante familiar en La Molina y compra entre 30 y 40 kg de frutas y verduras por semana. Necesita conseguir insumos frescos sin quedarse sin stock, mantener un costo predecible y confirmar que lo que recibe corresponde a lo acordado. Hoy contacta a varios proveedores por WhatsApp para comparar precio y disponibilidad, revisa el pedido a simple vista y anota en una hoja de cálculo cuánto gastó. Sus esfuerzos principales son la variación de precios entre semanas, no poder verificar el origen del producto y no tener respaldo formal más allá del chat. Sus ganancias esperadas son un costo fijo por temporada, verificar de forma remota el origen y el avance, y un acuerdo respaldado formalmente. Piensa si el proveedor realmente va a entregar lo que promete y siente desconfianza al no poder verificar el origen.
@@ -1058,7 +1228,7 @@ Irma es una mujer de 40 años que administra un restaurante familiar en La Molin
 
 ## 2.4. Big Picture Event Storming.
 
-El modelo de esta sección representa el ciclo de temporada propuesto. El alcance implementado y las reglas pendientes se distinguen en 4.6.1.
+El recorrido de una temporada agrícola conecta la oferta de la parcela, la contratación, el seguimiento del cultivo y los pagos. El modelo representa los eventos y las decisiones del negocio propuesto, distinguiendo sus participantes y los puntos que requieren acuerdos entre las partes.
 
 El equipo realizó una sesión colaborativa de Big Picture Event Storming con el objetivo de explorar a alto nivel el dominio de negocio de Allpatek, identificando los eventos significativos del proceso de contratación de una parcela y sus relaciones cronológicas, desde la publicación de la parcela hasta el cierre de la temporada. Para la elaboración del diagrama se utilizó **Mermaid** como herramienta de Diagram-as-Code.
 
@@ -1069,7 +1239,7 @@ El proceso se desarrolló en cinco etapas: (1) exploración de eventos, en la qu
 ### Fases y eventos
 
 | Fase | Eventos | Actor o sistema involucrado |
-|---|---|---|
+| :--- | :--- | :--- |
 | 1. Publicación y reserva | Parcela publicada, Plan de producción registrado, Parcela reservada, Plan de suscripción elegido | Agricultor Familiar, Comprador Urbano |
 | 2. Contratación | Contrato de temporada generado, Firma digital registrada, Fondos depositados en custodia Escrow, Hito 1 liberado (firma y bloqueo de capital) | Agricultor, Comprador, n8n, Pasarela de pagos |
 | 3. Cultivo y seguimiento | Evidencia de siembra registrada, Hito 2 liberado (verificación de siembra), Evidencia de desarrollo registrada, Notificación de avance enviada, Alerta climática emitida, Hito 3 liberado (inspección de desarrollo) | Agricultor, Comprador, Servicio meteorológico |
@@ -1090,15 +1260,15 @@ Los tres hotspots quedan como insumo para el Design-Level Event Storming del Cap
 </p>
 
 
- **Enlace Event Storming:** <a href="https://miro.com/app/board/uXjVEOzTlmg=/?share_link_id=401600368120" style="text-decoration: none;">Enlace</a>
+ **Enlace Event Storming:** <a href="https://miro.com/app/board/uXjVEOzTlmg=/?share_link_id=401600368120">Event Storming (Miro)</a>
 
 
 ## 2.5. Ubiquitous Language
 
-Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Complexity in the Heart of Software* - "Ubiquitous Language is modeled within a Limited context, where the terms and concepts of the business domain are identified, and there should be no ambiguity", se presenta a continuación el glosario de términos del dominio de negocio de Allpatek. Los términos se redactan en inglés, con su equivalente en español entre paréntesis; la definición correspondiente se redacta en español. Se incluyen únicamente términos del dominio de negocio agrícola y comercial, sin términos técnicos propios de la ingeniería de software.
+Un vocabulario compartido permite que el equipo describa los acuerdos agrícolas con el mismo significado. Siguiendo el enfoque de Eric Evans en *Domain-Driven Design: Tackling Complexity in the Heart of Software*, el glosario reúne términos del negocio en inglés, su equivalente en español y una definición centrada en la actividad agrícola y comercial.
 
 | Term (Spanish equivalent) | Definición |
-|---|---|
+| :--- | :--- |
 | Agro-as-a-Service (AaaS) | Modelo de negocio de Allpatek en el que el comprador alquila una parcela y contrata la labor agrícola de una temporada, en lugar de comprar la cosecha ya producida. |
 | Climate Risk (Riesgo Climático) | Exposición del agricultor a eventos como sequías, heladas o lluvias intensas que afectan la producción, riesgo que Allpatek busca mitigar mediante alertas anticipadas. |
 | Contract Farming (Agricultura por Contrato) | Acuerdo previo entre productor y comprador sobre volumen, calidad, tiempo de entrega y precio, base conceptual del modelo de negocio de Allpatek. |
@@ -1107,7 +1277,7 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 | Direct Production Cost (Costo Directo de Producción) | Costo que paga el comprador al contratar la temporada, equivalente al costo de producción sin intermediarios. |
 | Escrow Custody (Custodia Escrow) | Bóveda financiera donde se retienen los fondos depositados por el comprador, liberándose de forma progresiva conforme se cumplen los hitos de la temporada. |
 | Field Evidence (Evidencia de Campo) | Registro fotográfico georreferenciado y fechado del estado del cultivo, utilizado para verificar el cumplimiento de un hito. |
-| Milestone (Hito) | Etapa predefinida del ciclo de la temporada (firma del contrato, siembra, desarrollo del cultivo, validación de cosecha, entrega final) que determina cuándo se libera una porción de los fondos en custodia Escrow. |
+| Milestone (Hito) | Una de las cuatro etapas del ciclo agrícola (preparación del suelo, siembra, desarrollo del cultivo y cosecha) que determina cuándo se libera una porción de los fondos en custodia Escrow. |
 | Plot (Parcela) | Unidad de tierra agrícola registrada en la plataforma, disponible para ser contratada por un comprador durante una temporada. |
 | Production Plan (Plan de Producción) | Modalidad de suscripción (Básico, Pro o Empresarial) que define cuántas parcelas puede gestionar un comprador y qué funcionalidades de seguimiento y alertas tiene disponibles. |
 | Progress Notification (Notificación de Avance) | Mensaje automatizado que informa al comprador sobre hitos de siembra, cuidado y fecha estimada de cosecha de su parcela contratada. |
@@ -1122,52 +1292,51 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 
 # Capítulo III: Requirements Specification
 
+Las necesidades de agricultores y comerciantes se traducen en historias de usuario y criterios de aceptación. Las épicas, el mapa de impacto y el Product Backlog organizan el alcance de Allpatek y las prioridades de su desarrollo.
+
 ## 3.1. User Stories
 
-
-
+Las historias describen lo que cada usuario necesita conseguir con Allpatek y los criterios que permiten evaluar el resultado. Las épicas EP01–EP05 agrupan la aplicación web y EP06 reúne la experiencia informativa de la landing page. Las historias técnicas TS01–TS04 especifican las operaciones de la API REST, sus rutas y sus verbos HTTP.
 
 ## Epics
 
+Las épicas agrupan las historias según el propósito que cumplen para el usuario: acreditar su identidad, contratar una temporada, gestionar la custodia, seguir el cultivo y conocer el servicio.
+
 | Epic ID | Título | Descripción |
-| :--- | :--- | :--- |
+| :---: | :--- | :--- |
 | **EP01** | Identidad, perfiles y visibilidad de la oferta | Epic que agrupa la acreditación de identidad de productores y compradores, la publicación de la oferta productiva y la visibilidad de disponibilidad. |
 | **EP02** | Descubrimiento, negociación y contratación | Epic que contempla la localización de parcelas, negociación de volumen y precio, y la reserva exclusiva de la temporada agrícola. |
 | **EP03** | Custodia Escrow y liberación de fondos | Epic que abarca la formalización del contrato digital, custodia del capital y desembolsos condicionados a la validación de hitos. |
 | **EP04** | Trazabilidad y evidencia de hitos | Epic que gestiona el registro de evidencias con geolocalización, control de insumos y retroalimentación técnica del comprador. |
-| **EP05** | Confianza operativa, alertas y reputación | Epic que incluye la emisión de alertas climáticas, programación de visitas a campo, reporte de incidencias y sistema de evaluaciones al cerrar el contrato. |
+| **EP05** | Confianza operativa, alertas y reputación | Epic que incluye la emisión de alertas climáticas, programación de visitas a campo y reporte de incidencias. |
 | **EP06** | Experiencia informativa de la Landing Page | Epic que agrupa la presentación pública de la propuesta de valor, catálogo de servicios, planes, testimonios y captura de solicitudes informativas en el sitio web estático. |
 
 
 
 ## User Stories 
 
+Cada historia expresa una necesidad desde la perspectiva de quien utilizará el producto. Los escenarios de aceptación describen las condiciones iniciales, la acción y el resultado esperado, y mantienen la relación con su épica.
 
 | Epic / Story ID | Título | Descripción | Criterios de Aceptación | Relacionado con (Epic ID) |
-| :--- | :--- | :--- | :--- | :--- |
+| :---: | :--- | :--- | :--- | :---: |
 | **US01** | Registro de perfil y verificación de identidad | **Como** productor agrícola,<br>**quiero** registrar mi perfil y verificar mis datos de identidad,<br>**para** transmitir confianza a los comerciantes y ofrecer mis hectáreas de cultivo. | **Escenario 1: Registro exitoso con datos válidos**<br>- Given que el productor no cuenta con un registro previo en la plataforma.<br>- When proporciona nombres completos, documento de identidad y número telefónico válido.<br>- Then el sistema crea la cuenta en estado pendiente de verificación y genera un código de confirmación asociado al número telefónico.<br><br>**Escenario 2: Documento de identidad ya registrado**<br>- Given que existe un usuario registrado con el mismo número de documento.<br>- When el productor intenta registrar sus datos.<br>- Then el sistema rechaza el registro e informa que el documento de identidad ya está asociado a una cuenta existente. | EP01 |
-| **TS01** | API RESTful para autenticación y emisión de tokens JWT | **Como** developer,<br>**quiero** implementar un servicio RESTful de autenticación,<br>**para** validar las credenciales de los usuarios y emitir tokens JWT seguros para los clientes de la plataforma. | **Escenario 1: Autenticación correcta**<br>- Given que el cliente envía una petición POST a /api/v1/auth/login con credenciales válidas.<br>- When el servicio valida las credenciales.<br>- Then responde con 200 OK y un cuerpo JSON que contiene el token JWT y su fecha de expiración.<br><br>**Escenario 2: Credenciales inválidas**<br>- Given que el cliente envía una petición de autenticación con credenciales inválidas.<br>- When el servicio valida las credenciales.<br>- Then responde con 401 Unauthorized y un cuerpo JSON que identifica el error de autenticación. | EP01 |
+| **TS01** | API RESTful para autenticación y emisión de tokens JWT | **Como** developer,<br>**quiero** implementar un servicio RESTful de autenticación,<br>**para** validar las credenciales de los usuarios y emitir tokens JWT seguros para los clientes de la plataforma. | **Escenario 1: Autenticación correcta**<br>- Given que el cliente envía una petición POST a /api/v1/tokens con credenciales válidas (`username` y `password`).<br>- When el servicio valida las credenciales.<br>- Then responde con 200 OK y un cuerpo JSON que contiene `id`, `username`, `token`, `roles` y `profileId` cuando existe un perfil asociado.<br><br>**Escenario 2: Credenciales inválidas**<br>- Given que el cliente envía una petición POST a /api/v1/tokens con credenciales inválidas.<br>- When el servicio valida las credenciales.<br>- Then responde con 400 Bad Request o 404 Not Found, según corresponda, y un cuerpo JSON que identifica el error de autenticación. | EP01 |
 | **US02** | Búsqueda y filtrado de parcelas disponibles | **Como** comerciante,<br>**quiero** filtrar parcelas agrícolas por tipo de cultivo, zona geográfica y extensión de hectáreas,<br>**para** seleccionar la opción que mejor se ajuste a mis necesidades de abastecimiento. | **Escenario 1: Filtrado con resultados**<br>- Given que existen parcelas activas que coinciden con los criterios de búsqueda.<br>- When el comerciante consulta las parcelas utilizando región y tipo de cultivo.<br>- Then el sistema devuelve las parcelas activas que cumplen los criterios especificados.<br><br>**Escenario 2: Sin coincidencias**<br>- Given que no existen parcelas activas que coincidan con los criterios especificados.<br>- When el comerciante ejecuta la consulta.<br>- Then el sistema devuelve un resultado vacío e informa que no existen coincidencias. | EP02 |
 | **US03** | Aprobación de hito y orden de liberación de fondos | **Como** comerciante,<br>**quiero** revisar las evidencias de un hito cumplido y aprobar la liberación parcial de los fondos en custodia,<br>**para** que el productor disponga del capital correspondiente a la etapa completada. | **Escenario 1: Aprobación y liberación**<br>- Given que un hito se encuentra pendiente de validación y cuenta con las evidencias requeridas.<br>- When el comerciante aprueba el cumplimiento del hito.<br>- Then el sistema cambia el estado del hito a aprobado y genera la orden de liberación de los fondos correspondientes.<br><br>**Escenario 2: Fondos insuficientes**<br>- Given que el saldo disponible en custodia es inferior al monto requerido para la liberación.<br>- When el comerciante aprueba el hito.<br>- Then el sistema no ejecuta la liberación y registra que el saldo disponible es insuficiente. | EP03 |
-| **TS02** | API RESTful para consulta e integración del estado Escrow | **Como** developer,<br>**quiero** implementar una API RESTful para consultar el saldo y estado de las cuentas Escrow asociadas a contratos,<br>**para** integrar la custodia de fondos con los servicios de pago y el historial de transacciones. | **Escenario 1: Consulta exitosa**<br>- Given que el cliente envía una petición GET a /api/v1/escrow/{contractId} con un contrato válido y credenciales autorizadas.<br>- When la API procesa la solicitud.<br>- Then responde con 200 OK y un JSON que contiene el saldo retenido, el saldo liberado y el detalle de los hitos.<br><br>**Escenario 2: Contrato inexistente**<br>- Given que el identificador de contrato no existe.<br>- When la API procesa la consulta.<br>- Then responde con 404 Not Found y un objeto JSON estructurado con el error correspondiente. | EP03 |
+| **TS02** | API RESTful para consulta e integración del estado Escrow | **Como** developer,<br>**quiero** implementar una API RESTful para consultar el saldo y estado de las cuentas Escrow asociadas a contratos,<br>**para** integrar la custodia de fondos con los servicios de pago y el historial de transacciones. | **Escenario 1: Consulta exitosa**<br>- Given que el cliente envía una petición GET a /api/v1/wallets con un token JWT válido.<br>- When la API procesa la solicitud.<br>- Then responde con 200 OK y un JSON con las billeteras de demostración (`id`, `profileId`, `holder`, `last4`, `openingCents`).<br><br>**Escenario 2: Sin autenticación**<br>- Given que el cliente no envía la cabecera Authorization o el token no es válido.<br>- When la API procesa la consulta GET a /api/v1/wallets.<br>- Then responde con 401 Unauthorized y un objeto JSON estructurado con el error correspondiente. | EP03 |
 | **US04** | Registro y carga de evidencias fotográficas por hito | **Como** productor agrícola,<br>**quiero** registrar evidencias fotográficas de mi cultivo con información de ubicación,<br>**para** demostrar el avance de cada hito y solicitar la liberación de fondos. | **Escenario 1: Registro exitoso de evidencia**<br>- Given que el productor se encuentra dentro de la ubicación autorizada de la parcela asociada al contrato.<br>- When registra una fotografía y la información correspondiente al hito.<br>- Then el sistema almacena la evidencia con las coordenadas GPS verificadas y cambia el estado del hito a "En Revisión".<br><br>**Escenario 2: Ubicación no válida**<br>- Given que las coordenadas registradas no coinciden con la ubicación autorizada de la parcela.<br>- When el productor intenta registrar la evidencia.<br>- Then el sistema rechaza la evidencia e informa la inconsistencia de geolocalización. | EP04 |
-| **SP01** | Evaluación de almacenamiento y sincronización offline de fotografías | **Como** developer,<br>**quiero** evaluar mecanismos de almacenamiento local y sincronización de fotografías sin conexión,<br>**para** garantizar el registro de evidencias en zonas con conectividad intermitente. | **Escenario 1: Almacenamiento sin conexión**<br>- Given que el dispositivo pierde temporalmente la conectividad.<br>- When se registran 20 fotografías localmente.<br>- Then las evidencias permanecen almacenadas hasta que se restablece la conexión.<br><br>**Escenario 2: Sincronización posterior**<br>- Given que existen evidencias pendientes de sincronización y se restablece la conectividad.<br>- When se ejecuta el proceso de sincronización.<br>- Then las evidencias se envían al servidor y se registra la tasa de sincronización exitosa. | EP04 |
 | **US05** | Recepción de alertas climáticas de riesgo | **Como** comerciante,<br>**quiero** recibir alertas ante eventos climáticos adversos en las parcelas contratadas,<br>**para** coordinar medidas preventivas con el productor. | **Escenario 1: Evento climático crítico**<br>- Given que una parcela contratada presenta una anomalía climática.<br>- When el evento supera el umbral de riesgo configurado.<br>- Then el sistema genera una alerta dirigida al comerciante y al productor e incluye el nivel de riesgo identificado.<br><br>**Escenario 2: Evento de riesgo bajo no notificable**<br>- Given que el usuario tiene desactivadas las alertas de riesgo bajo.<br>- When se registra un evento climático clasificado como riesgo bajo.<br>- Then el sistema no genera una notificación para ese usuario. | EP05 |
 | **US06** | Publicación y geolocalización de lote agrícola | **Como** productor agrícola,<br>**quiero** registrar las dimensiones, características y ubicación de mi parcela,<br>**para** hacer visible mi oferta productiva a los comerciantes. | **Escenario 1: Publicación exitosa**<br>- Given que el productor tiene un perfil verificado.<br>- When registra las características de la parcela y una ubicación válida.<br>- Then el sistema valida la información y publica la parcela como oferta disponible.<br><br>**Escenario 2: Ubicación no válida**<br>- Given que la ubicación registrada no pertenece a una zona autorizada.<br>- When el productor intenta publicar la parcela.<br>- Then el sistema rechaza la publicación e informa que la ubicación no es válida. | EP01 |
 | **US07** | Solicitud de cotización y negociación directa de volumen | **Como** comerciante,<br>**quiero** enviar una propuesta formal de compra indicando volumen, precio y fecha de entrega,<br>**para** iniciar una negociación directa con el productor agrícola. | **Escenario 1: Envío de propuesta válida**<br>- Given que existe una parcela activa con capacidad productiva disponible.<br>- When el comerciante registra un volumen requerido, precio propuesto y fecha de entrega válidos.<br>- Then el sistema registra la propuesta y notifica al productor.<br><br>**Escenario 2: Volumen superior a la capacidad disponible**<br>- Given que el volumen solicitado supera la capacidad productiva disponible de la parcela.<br>- When el comerciante intenta enviar la propuesta.<br>- Then el sistema rechaza la propuesta e informa que el volumen solicitado excede la capacidad disponible. | EP02 |
 | **US08** | Aceptación de propuesta y firma de contrato digital Escrow | **Como** productor agrícola,<br>**quiero** aceptar las condiciones acordadas y formalizar digitalmente el acuerdo de venta,<br>**para** establecer el compromiso comercial y activar el proceso de custodia de fondos. | **Escenario 1: Firma exitosa**<br>- Given que existe una propuesta con condiciones comerciales acordadas.<br>- When el productor confirma su aceptación mediante el mecanismo de verificación establecido.<br>- Then el sistema registra el contrato como pendiente de depósito Escrow y genera una copia del acuerdo para ambas partes.<br><br>**Escenario 2: Rechazo de condiciones**<br>- Given que el productor no está de acuerdo con las condiciones propuestas.<br>- When rechaza la propuesta y registra sus observaciones.<br>- Then el sistema devuelve la propuesta al comerciante para su modificación. | EP03 |
-| **TS05** | API e integración con n8n para generación y envío de contratos en PDF | **Como** developer,<br>**quiero** exponer un webhook e integrar el servicio con n8n,<br>**para** generar automáticamente el contrato en PDF y enviarlo por correo electrónico a las partes firmantes. | **Escenario 1: Generación y envío exitoso del contrato PDF**<br>- Given que un contrato digital ha sido firmado exitosamente por el productor y el comerciante (US08).<br>- When el backend emite el evento de formalización y activa el webhook de n8n con los datos del contrato.<br>- Then n8n procesa la plantilla, genera el archivo PDF con las condiciones y firmas digitales, y lo envía por correo electrónico al productor y comerciante con respuesta de confirmación exitosa (200 OK).<br><br>**Escenario 2: Reintento ante fallo en el envío por n8n**<br>- Given que el servicio de n8n o la pasarela de correo responde con un error de red o timeout.<br>- When falla el procesamiento del webhook.<br>- Then el sistema reintenta la petición según la política de reintentos configurada y registra la incidencia en el log de ejecuciones de n8n sin afectar el estado del contrato en la base de datos. | EP03 |
-| **US09** | Depósito de fondos iniciales en custodia | **Como** comerciante,<br>**quiero** transferir el capital acordado a la cuenta de custodia,<br>**para** garantizar la disponibilidad de los fondos y habilitar el inicio del trabajo del productor. | **Escenario 1: Depósito confirmado**<br>- Given que existe un contrato pendiente de depósito.<br>- When el pago es validado por el sistema.<br>- Then los fondos pasan al estado "En Custodia" y el productor recibe la confirmación correspondiente.<br><br>**Escenario 2: Pago rechazado**<br>- Given que la entidad financiera rechaza la transacción.<br>- When el sistema recibe la confirmación del rechazo.<br>- Then los fondos no ingresan a custodia y el contrato permanece pendiente de depósito. | EP03 |
+| **US09** | Depósito de fondos iniciales en custodia | **Como** comerciante,<br>**quiero** dejar el capital acordado en la bóveda de prueba,<br>**para** que el trabajo del productor quede respaldado en la plataforma. | **Escenario 1: Depósito de demostración**<br>- Given que hay un contrato pendiente de depósito.<br>- When el comerciante registra una tarjeta de prueba y el monto.<br>- Then los fondos quedan En Custodia y el productor ve la confirmación.<br><br>**Escenario 2: Datos incompletos**<br>- Given que faltan el titular o los datos de la tarjeta de prueba.<br>- When intenta guardar.<br>- Then no se registra el depósito y el contrato sigue pendiente. | EP03 |
 | **US10** | Solicitud de prórroga por imprevisto técnico o ambiental | **Como** productor agrícola,<br>**quiero** solicitar la reprogramación de la fecha límite de un hito cuando ocurre un imprevisto justificado,<br>**para** evitar penalizaciones cuando el retraso sea atribuible a causas válidas. | **Escenario 1: Solicitud de prórroga válida**<br>- Given que el productor identifica un retraso justificado en el cumplimiento de un hito.<br>- When registra una nueva fecha estimada y proporciona la justificación correspondiente.<br>- Then el sistema registra la solicitud y la envía al comerciante para su revisión.<br><br>**Escenario 2: Solicitud fuera de plazo**<br>- Given que la fecha límite del hito ha vencido sin una solicitud previa.<br>- When el productor solicita una prórroga.<br>- Then el sistema rechaza la solicitud y registra que el plazo permitido ha expirado. | EP04 |
 | **US11** | Programación de visita presencial a la parcela | **Como** comerciante,<br>**quiero** programar una visita de inspección a la parcela en producción,<br>**para** verificar las condiciones de la cosecha antes del desembolso de la fase final. | **Escenario 1: Fecha disponible**<br>- Given que existe una fecha disponible para inspección y la parcela permite visitas.<br>- When el comerciante solicita la visita para esa fecha.<br>- Then el sistema registra la visita y notifica al productor.<br><br>**Escenario 2: Fecha restringida**<br>- Given que la parcela se encuentra en un periodo en el que no se permiten visitas.<br>- When el comerciante solicita una visita durante ese periodo.<br>- Then el sistema rechaza la solicitud y proporciona las fechas disponibles. | EP05 |
 | **US12** | Gestión de disponibilidad y calendario de siembra | **Como** productor agrícola,<br>**quiero** registrar las fechas estimadas de siembra y cosecha de mi parcela,<br>**para** informar a los comerciantes sobre los periodos de disponibilidad de mi producción. | **Escenario 1: Registro válido**<br>- Given que el productor tiene una parcela registrada.<br>- When registra una fecha de siembra y una fecha de cosecha posteriores a la fecha de siembra.<br>- Then el sistema almacena el periodo de disponibilidad asociado a la parcela.<br><br>**Escenario 2: Fechas inconsistentes**<br>- Given que la fecha de cosecha es anterior o igual a la fecha de siembra.<br>- When el productor registra las fechas.<br>- Then el sistema rechaza la solicitud e informa que el rango de fechas es inconsistente. | EP01 |
 | **US13** | Configuración de cuenta bancaria para recepción de desembolsos | **Como** productor agrícola,<br>**quiero** vincular una cuenta bancaria a mi perfil,<br>**para** recibir los fondos liberados de la custodia Escrow. | **Escenario 1: Cuenta válida**<br>- Given que el productor no tiene una cuenta bancaria activa asociada.<br>- When proporciona datos bancarios válidos y la titularidad coincide con su identidad registrada.<br>- Then el sistema valida la información y asocia la cuenta al perfil.<br><br>**Escenario 2: Titularidad no coincidente**<br>- Given que la titularidad de la cuenta bancaria no coincide con la identidad del productor.<br>- When el sistema valida los datos.<br>- Then rechaza la asociación de la cuenta. | EP03 |
 | **US14** | Revisión y observación técnica de evidencias de hito | **Como** comerciante,<br>**quiero** revisar las evidencias enviadas por el productor y solicitar correcciones cuando sean insuficientes,<br>**para** asegurar que el cultivo cumpla los estándares establecidos antes del desembolso. | **Escenario 1: Evidencia insuficiente**<br>- Given que las evidencias de un hito no cumplen los requisitos establecidos.<br>- When el comerciante registra una observación y solicita una corrección.<br>- Then el sistema cambia el hito al estado "Requiere Corrección" y notifica al productor.<br><br>**Escenario 2: Hito previamente aprobado**<br>- Given que el hito ya fue aprobado y los fondos correspondientes fueron liberados.<br>- When el comerciante intenta modificar el resultado de la validación.<br>- Then el sistema rechaza la modificación porque el resultado se encuentra cerrado. | EP04 |
 | **US26** | Notificaciones de actualización de avance de cultivo | **Como** comerciante,<br>**quiero** recibir notificaciones automáticas cuando el productor registre nuevos avances o evidencias en un hito,<br>**para** hacer seguimiento oportuno al progreso del cultivo y validar los entregables dentro del plazo. | **Escenario 1: Envío de notificación por carga de evidencias**<br>- Given que el productor registra exitosamente las fotografías y datos de avance de un hito (US04).<br>- When el hito pasa al estado "En Revisión".<br>- Then el sistema genera automáticamente una notificación Push y correo electrónico dirigida al comerciante con el resumen del avance y el enlace directo al detalle del hito.<br><br>**Escenario 2: Consolidado de actualizaciones no críticas**<br>- Given que el comerciante configuró su preferencia de notificaciones en modo "Resumen diario".<br>- When el productor realiza múltiples registros de avance durante el día.<br>- Then el sistema no envía notificaciones individuales instantáneas y consolida las novedades en un único reporte al final de la jornada. | EP04 |
-| **US15** | Calificación y reseña del comerciante al finalizar contrato | **Como** productor agrícola,<br>**quiero** calificar la puntualidad y comunicación del comerciante después de completar un contrato,<br>**para** contribuir a una reputación transparente dentro de la plataforma. | **Escenario 1: Evaluación de contrato finalizado**<br>- Given que el contrato ha finalizado después del último desembolso.<br>- When el productor registra una puntuación y una reseña.<br>- Then el sistema registra la evaluación y la asocia al perfil del comerciante.<br><br>**Escenario 2: Contrato en ejecución**<br>- Given que el contrato mantiene hitos pendientes.<br>- When el productor intenta registrar una evaluación.<br>- Then el sistema rechaza la evaluación hasta que el contrato finalice. | EP05 |
 | **US16** | Registro de perfil corporativo y validación fiscal | **Como** comerciante,<br>**quiero** registrar los datos de mi empresa y validar su identificación fiscal,<br>**para** acreditar la formalidad de mi negocio frente a los productores agrícolas. | **Escenario 1: Empresa válida**<br>- Given que el comerciante proporciona un número de identificación fiscal válido.<br>- When el sistema consulta la fuente tributaria correspondiente.<br>- Then valida la existencia de la empresa y confirma que su estado permite operar.<br><br>**Escenario 2: Empresa no habilitada**<br>- Given que el número de identificación fiscal corresponde a una empresa suspendida o inactiva.<br>- When el sistema realiza la validación.<br>- Then rechaza el registro del perfil empresarial. | EP01 |
-| **US17** | Canal de mensajería para coordinación técnica | **Como** comerciante,<br>**quiero** intercambiar mensajes con el productor durante la ejecución de un contrato,<br>**para** resolver dudas técnicas y coordinar aspectos de la operación. | **Escenario 1: Mensaje durante contrato activo**<br>- Given que existe un contrato activo entre el comerciante y el productor.<br>- When el comerciante envía un mensaje.<br>- Then el sistema registra el mensaje y notifica al productor.<br><br>**Escenario 2: Ausencia de vínculo comercial**<br>- Given que no existe una negociación ni un contrato activo entre las partes.<br>- When el comerciante intenta enviar un mensaje.<br>- Then el sistema rechaza el envío. | EP04 |
-| **US18** | Evaluación y reseña de calidad del productor agrícola | **Como** comerciante,<br>**quiero** evaluar el cumplimiento y la calidad del producto entregado por el productor,<br>**para** contribuir a su reputación y facilitar futuras decisiones de compra. | **Escenario 1: Evaluación de contrato finalizado**<br>- Given que un contrato ha finalizado con la liquidación total de los fondos.<br>- When el comerciante registra una calificación y un comentario.<br>- Then el sistema registra la evaluación y actualiza la reputación del productor.<br><br>**Escenario 2: Evaluación duplicada**<br>- Given que el comerciante ya registró una evaluación para un contrato.<br>- When intenta registrar una segunda evaluación para la misma operación.<br>- Then el sistema rechaza el nuevo registro y conserva la evaluación existente. | EP05 |
 | **US19** | Reporte de incidencias y soporte técnico | **Como** productor agrícola,<br>**quiero** reportar incidencias técnicas y solicitar soporte sobre el uso de la plataforma,<br>**para** recibir asistencia ante problemas relacionados con las operaciones realizadas. | **Escenario 1: Registro de incidencia**<br>- Given que el productor identifica una incidencia relacionada con la plataforma.<br>- When registra la descripción del problema y la evidencia disponible.<br>- Then el sistema crea un ticket de soporte y asigna un identificador de seguimiento.<br><br>**Escenario 2: Incidencia sin conectividad**<br>- Given que el productor registra una incidencia mientras no existe conectividad.<br>- When se recupera la conexión.<br>- Then el sistema envía automáticamente la incidencia pendiente al servicio de soporte. | EP05 |
 | **US20** | Suscripción a alertas de disponibilidad de cosechas futuras | **Como** comerciante,<br>**quiero** suscribirme a alertas según cultivos, zonas y volúmenes de interés,<br>**para** recibir información sobre nuevas parcelas que coincidan con mis necesidades de abastecimiento. | **Escenario 1: Coincidencia con una nueva parcela**<br>- Given que el comerciante tiene una suscripción activa con criterios definidos.<br>- When un productor publica una parcela que coincide con dichos criterios.<br>- Then el sistema genera una notificación para el comerciante.<br><br>**Escenario 2: Actualización no relevante**<br>- Given que un productor modifica únicamente información descriptiva de una parcela existente.<br>- When se registra la modificación.<br>- Then el sistema no genera una alerta de nueva disponibilidad. | EP01 |
 | **US21** | Envío de contraofertas durante la negociación | **Como** productor agrícola,<br>**quiero** enviar una contrapropuesta modificando las condiciones económicas o de entrega,<br>**para** negociar los términos comerciales sin rechazar definitivamente la propuesta. | **Escenario 1: Contraoferta válida**<br>- Given que existe una propuesta de compra pendiente.<br>- When el productor modifica el precio, volumen o fecha de entrega dentro de los límites permitidos.<br>- Then el sistema registra la contraoferta y establece un plazo de respuesta de 48 horas.<br><br>**Escenario 2: Falta de respuesta**<br>- Given que el comerciante no responde dentro del plazo establecido.<br>- When finaliza el periodo de 48 horas.<br>- Then el sistema cambia el estado de la negociación a "Vencido" y libera la capacidad comprometida. | EP02 |
@@ -1177,10 +1346,9 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 | **US25** | Solicitar una propuesta técnica desde el sitio | **Como** visitante,<br>**quiero** dejar mis datos de contacto y pedir el desglose de costos y el modelo de custodia,<br>**para** recibir información comercial sin tener que registrarme todavía. | **Escenario 1: Solicitud con datos válidos**<br>- Given que el visitante completa nombres, apellidos, correo y teléfono con valores válidos.<br>- When envía la solicitud de información.<br>- Then el sistema registra la solicitud y confirma que la propuesta técnica será enviada.<br><br>**Escenario 2: Datos incompletos o correo no válido**<br>- Given que falta un dato obligatorio o el correo no tiene un formato válido.<br>- When el visitante intenta enviar la solicitud.<br>- Then el sistema no registra la solicitud e informa que los datos están incompletos o no son válidos. | EP06 |
 | **US42** | Envío automático de dossier informativo al solicitar más información | **Como** comerciante,<br>**quiero** recibir automáticamente en mi correo electrónico el dossier comercial y la propuesta técnica al presionar "Quiero conocer más información",<br>**para** revisar el detalle de la custodia Escrow y costos antes de decidir una contratación. | **Escenario 1: Envío exitoso del dossier informativo por correo**<br>- Given que el comerciante ingresa sus datos válidos en el formulario de la Landing Page.<br>- When presiona el botón "Quiero conocer más información".<br>- Then el sistema registra la solicitud y desencadena el envío automático por correo electrónico del dossier en PDF con la propuesta técnica y comercial de ALLPATEK.<br><br>**Escenario 2: Notificación inmediata en pantalla**<br>- Given que la solicitud se procesó correctamente.<br>- When se confirma el envío del correo.<br>- Then el sistema muestra un mensaje en pantalla indicando que el dossier informativo ha sido enviado a la casilla de correo registrada. | EP06 |
 | **TS03** | API RESTful para consulta del catálogo de parcelas | **Como** developer,<br>**quiero** implementar el endpoint GET /api/v1/parcels,<br>**para** entregar a las aplicaciones cliente el listado filtrado de parcelas disponibles. | **Escenario 1: Consulta exitosa**<br>- Given que la aplicación cliente solicita parcelas con parámetros de búsqueda válidos y existen ofertas activas.<br>- When la API procesa la solicitud.<br>- Then responde con 200 OK y un listado JSON de parcelas que cumplen los filtros.<br><br>**Escenario 2: Sin resultados para los filtros**<br>- Given que no existen parcelas activas que coincidan con los parámetros enviados.<br>- When la API procesa la solicitud.<br>- Then responde con 200 OK y una colección vacía, sin tratar la ausencia de resultados como error de servidor. | EP02 |
-| **US27** | Checkout y reserva de temporada agrícola | **Como** comerciante urbano o corporativo,<br>**quiero** completar el pago de la tarifa de temporada mediante la pasarela digital,<br>**para** reservar la parcela y asegurar la retribución del agricultor. | **Escenario 1: Checkout exitoso**<br>- Given que el comerciante selecciona una parcela disponible.<br>- When confirma la transacción con un medio de pago válido.<br>- Then el sistema procesa el cobro y genera el comprobante de reserva.<br><br>**Escenario 2: Pago no autorizado**<br>- Given que la pasarela rechaza el medio de pago.<br>- When el sistema recibe el resultado de la transacción.<br>- Then no reserva la parcela y el comerciante conserva la posibilidad de reintentar el pago. | EP02 |
 | **US28** | Bloqueo automático de disponibilidad de la parcela | **Como** pequeño agricultor,<br>**quiero** que mi parcela deje de ofrecerse en el mismo momento en que el cliente paga,<br>**para** não quedar con dos reservas sobre la misma temporada. | **Escenario 1: Actualización de estado**<br>- Given que la pasarela confirma la transacción del comerciante.<br>- When el sistema procesa la confirmación.<br>- Then el estado de la parcela pasa a "Contratada" y deja de aparecer en el catálogo público.<br><br>**Escenario 2: Confirmación ausente**<br>- Given que el checkout quedó iniciado pero la pasarela no confirma el cobro.<br>- When el sistema consulta el resultado.<br>- Then la parcela permanece disponible y no se registra un contrato. | EP02 |
 | **US29** | Cancelación y política de reembolso pre-siembra | **Como** comerciante urbano o corporativo,<br>**quiero** cancelar la reserva antes de que empiece la siembra,<br>**para** recuperar los fondos según los términos del servicio. | **Escenario 1: Cancelación dentro del plazo**<br>- Given que el contrato aún no inicia la fase de preparación de tierra.<br>- When el comerciante solicita la cancelación.<br>- Then el sistema procesa la devolución ajustada a los términos y libera la parcela.<br><br>**Escenario 2: Cancelación fuera de plazo**<br>- Given que la parcela ya inició la preparación de tierra o la siembra.<br>- When el comerciante solicita la cancelación.<br>- Then el sistema rechaza la devolución total e informa que el periodo de reembolso pre-siembra ya no aplica. | EP02 |
-| **TS04** | API RESTful para gestión de órdenes de contratación | **Como** developer,<br>**quiero** implementar POST /api/v1/orders y GET /api/v1/orders/{id},<br>**para** que los clientes de la plataforma gestionen el ciclo de vida de una temporada contratada. | **Escenario 1: Creación de orden**<br>- Given que el cliente envía los datos de contratación de una parcela disponible.<br>- When el servicio valida la disponibilidad.<br>- Then crea la orden en estado pendiente y responde 201 Created con el identificador de la orden.<br><br>**Escenario 2: Parcela ya no disponible**<br>- Given que la parcela indicada está contratada o no existe.<br>- When el cliente intenta crear la orden.<br>- Then el servicio no crea el recurso y responde 409 Conflict o 404 Not Found, según corresponda, con un JSON de error. | EP02 |
+| **TS04** | API RESTful para gestión de órdenes de contratación | **Como** developer,<br>**quiero** implementar POST /api/v1/agreements y GET /api/v1/agreements/{id},<br>**para** que los clientes de la plataforma gestionen el ciclo de vida de una temporada contratada. | **Escenario 1: Creación de acuerdo**<br>- Given que el cliente envía los datos de contratación de una parcela disponible (`parcelId` y firma del comerciante).<br>- When el servicio valida la solicitud.<br>- Then crea el acuerdo y responde 201 Created con el identificador del recurso. La firma del agricultor se registra después con POST /api/v1/agreements/{id}/farmer-signature.<br><br>**Escenario 2: Acuerdo inexistente**<br>- Given que el identificador de acuerdo no existe.<br>- When el cliente consulta GET /api/v1/agreements/{id}.<br>- Then el servicio responde 404 Not Found con un JSON de error. | EP02 |
 | **US31** | Recorrer las áreas informativas del sitio | **Como** visitante,<br>**quiero** pasar de la presentación inicial a servicios, hitos, testimonios, planes y contacto,<br>**para** armarme una idea completa de ALLPATEK sin perder el hilo. | **Escenario 1: Recorrido entre áreas del sitio**<br>- Given que el visitante se encuentra en el sitio público.<br>- When elige un área informativa distinta a la actual.<br>- Then el sistema lo lleva a esa área y el contenido correspondiente queda disponible.<br><br>**Escenario 2: Retorno al inicio**<br>- Given que el visitante se encuentra en un área distinta a la presentación inicial.<br>- When solicita volver al inicio.<br>- Then el sistema lo sitúa nuevamente en la propuesta de valor principal. | EP06 |
 | **US32** | Conocer los servicios de producción garantizada | **Como** visitante del segmento comerciante,<br>**quiero** ver cómo ALLPATEK cubre parcela, trazabilidad, custodia y clima,<br>**para** reconocer si el servicio cubre el riesgo que hoy asumo al comprar a campo. | **Escenario 1: Consulta de los cuatro servicios**<br>- Given que el visitante busca entender qué incluye la oferta.<br>- When consulta los servicios publicados.<br>- Then el sistema presenta selección de parcelas verificadas, trazabilidad con evidencias de campo, fondos en custodia por hitos y asistencia climática.<br><br>**Escenario 2: Servicio de custodia como diferenciador**<br>- Given que el visitante compara ALLPATEK con una compra directa sin intermediación formal.<br>- When consulta el servicio de fondos protegidos.<br>- Then entiende que el capital permanece retenido y solo se libera cuando un hito queda cumplido. | EP06 |
 | **US33** | Entender el esquema de pagos por hitos | **Como** visitante,<br>**quiero** conocer las etapas desde el contrato hasta la entrega,<br>**para** saber cuándo entra el dinero a custodia y cuándo se libera. | **Escenario 1: Consulta del flujo completo**<br>- Given que el visitante aún no conoce el modelo Escrow de ALLPATEK.<br>- When consulta cómo funciona el pago por hitos.<br>- Then el sistema presenta las cinco etapas: firma y bloqueo del capital, verificación de siembra, inspección de desarrollo, validación de cosecha y entrega con liberación del saldo.<br><br>**Escenario 2: Relación hito-desembolso**<br>- Given que el visitante ya vio el listado de etapas.<br>- When profundiza en el sentido de cada hito.<br>- Then cada etapa queda asociada a una verificación de campo y a una liberación parcial de fondos, no a un pago único por adelantado. | EP06 |
@@ -1197,6 +1365,9 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 
 
 ## 3.2. Impact Mapping
+
+El mapa de impacto relaciona los objetivos de Allpatek con los actores que pueden contribuir a alcanzarlos y los cambios que se espera facilitar en su trabajo. Esta relación permite evaluar la utilidad de las funciones propuestas para el negocio.
+
 <div align="center">
   <img src="assets/chapter-03/impact_mapping1.jpg" alt="Impact Mapping" width="850">
 </div>
@@ -1208,10 +1379,10 @@ Siguiendo la definición de Eric Evans en *Domain-Driven Design: Tackling Comple
 
 ## 3.3. Product Backlog
 
-El Product Backlog agrupa y prioriza el conjunto de User Stories identificadas. En cumplimiento con los requisitos de la guía, la priorización está determinada por el valor entregado al negocio, ubicando en el primer Sprint las funcionalidades correspondientes al sitio web estático (Landing Page) para habilitar la captación pública de usuarios y la presentación del modelo de negocio de ALLPATEK.
+El Product Backlog ordena las historias por su prioridad de desarrollo y recoge su estimación en puntos. La secuencia parte de la landing page para comunicar el servicio y continúa con las funciones de la aplicación y los servicios que respaldan la contratación y el seguimiento agrícola.
 
 | Orden | User Story Id | Título | Descripción | Story Points |
-| :---: | :--- | :--- | :--- | :---: |
+| :---: | :---: | :--- | :--- | :---: |
 | 1 | US24 | Consultar la propuesta de valor de ALLPATEK | Como visitante deseo entender la propuesta de valor y métricas de ALLPATEK para decidir si el modelo de producción garantizada me conviene antes de registrarme. | 2 |
 | 2 | US32 | Conocer los servicios de producción garantizada | Como visitante del segmento comerciante deseo ver la cobertura de parcelas, trazabilidad, custodia y clima para reconocer si el servicio reduce mi riesgo a campo. | 3 |
 | 3 | US33 | Entender el esquema de pagos por hitos | Como visitante deseo conocer las etapas del flujo de fondos para saber cuándo entra el dinero a custodia y cuándo se libera. | 2 |
@@ -1234,47 +1405,55 @@ El Product Backlog agrupa y prioriza el conjunto de User Stories identificadas. 
 | 20 | US12 | Gestión de disponibilidad y calendario de siembra | Como productor deseo actualizar las fechas estimadas de siembra y cosecha de mis parcelas para que los comerciantes conozcan las temporadas disponibles. | 3 |
 | 21 | US16 | Registro de perfil corporativo y validación fiscal | Como comerciante deseo ingresar los datos fiscales de mi empresa para asociarlos a mis futuras contrataciones comerciales. | 3 |
 | 22 | US20 | Suscripción a alertas de disponibilidad de cosechas futuras | Como comerciante deseo suscribirme a avisos automáticos sobre parcelas de mi interés para asegurar contratos antes de que empiece la temporada. | 3 |
-| 23 | US07 | Solicitud de cotización y negociación directa de volumen | Como comerciante deseo enviar una propuesta formal indicando volumen, precio y plazos para negociar directamente con el productor. | 5 |
-| 24 | US21 | Envío de contraofertas durante la negociación | Como productor agrícola deseo responder con contraofertas de precio o volumen para llegar a un acuerdo comercial equitativo. | 3 |
-| 25 | TS04 | API RESTful para gestión de órdenes de contratación | Como desarrollador deseo programar la lógica backend para procesar el ciclo de vida de las órdenes de compra y contratos preliminares. | 5 |
-| 26 | US27 | Checkout y reserva de temporada agrícola | Como comerciante deseo realizar el pago de la tarifa inicial de reserva para asegurar la temporada agrícola seleccionada. | 5 |
+| 23 | US05 | Recepción de alertas climáticas de riesgo | Como comerciante deseo recibir alertas de riesgo climático en las parcelas contratadas para coordinar medidas preventivas con el productor. | 1 |
+| 24 | US07 | Solicitud de cotización y negociación directa de volumen | Como comerciante deseo enviar una propuesta formal indicando volumen, precio y plazos para negociar directamente con el productor. | 5 |
+| 25 | US21 | Envío de contraofertas durante la negociación | Como productor agrícola deseo responder con contraofertas de precio o volumen para llegar a un acuerdo comercial equitativo. | 3 |
+| 26 | TS04 | API RESTful para gestión de órdenes de contratación | Como desarrollador deseo programar la lógica backend para procesar el ciclo de vida de las órdenes de compra y contratos preliminares. | 5 |
 | 27 | US28 | Bloqueo automático de disponibilidad de la parcela | Como sistema, deseo retirar de forma automática la parcela del catálogo público al concretarse la reserva para evitar sobrecontrataciones. | 3 |
 | 28 | US29 | Cancelación y política de reembolso pre-siembra | Como usuario deseo gestionar la cancelación de un contrato antes de la siembra bajo las políticas establecidas para tramitar la devolución de fondos. | 3 |
 | 29 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | Como usuario involucrado deseo aceptar los términos comerciales finales para formalizar el contrato digital de custodia. | 3 |
-| 30 | TS05 | API e integración con n8n para generación y envío de contratos en PDF | Como desarrollador deseo configurar un flujo en n8n conectado al backend para generar automáticamente el contrato en PDF y enviarlo por correo a los firmantes. | 5 |
-| 31 | US03 | Aprobación de hito y orden de liberación de fondos | Como comerciante deseo revisar y aprobar las evidencias de cada hito para autorizar la liberación de fondos correspondientes al productor. | 5 |
-| 32 | TS02 | API RESTful para consulta e integración del estado Escrow | Como desarrollador deseo crear servicios seguros para consultar saldos retenidos, liberados y el avance de los hitos financieros. | 5 |
-| 33 | US09 | Depósito de fondos iniciales en custodia | Como comerciante deseo transferir el capital inicial acordado a la cuenta centralizada de custodia para garantizar la solvencia del proyecto. | 5 |
-| 34 | US13 | Configuración de cuenta bancaria para recepción de desembolsos | Como productor agrícola deseo registrar y verificar mi cuenta bancaria personal o corporativa para recibir los desembolsos de los hitos aprobados. | 3 |
-| 35 | US22 | Adendas y modificación de hitos de pago en custodia | Como usuario autorizado deseo registrar adendas para modificar fechas o montos de hitos en contratos que lo requieran por acuerdos mutuos. | 3 |
-| 36 | US04 | Registro y carga de evidencias fotográficas por hito | Como productor agrícola deseo subir fotografías y coordenadas GPS del estado actual del cultivo para cumplir con los entregables del hito. | 3 |
-| 37 | SP01 | Evaluación de almacenamiento y sincronización offline de fotografías | Como desarrollador deseo evaluar mecanismos de almacenamiento local en la app para permitir la captura de evidencias en zonas rurales sin señal. | 3 |
-| 38 | US10 | Solicitud de prórroga por imprevisto técnico o ambiental | Como productor agrícola deseo solicitar una extensión de plazo justificada ante factores climáticos adversos para evitar penalizaciones en el hito. | 3 |
-| 39 | US14 | Revisión y observación técnica de evidencias de hito | Como comerciante deseo emitir observaciones técnicas si la evidencia fotográfica no es clara, solicitando un reenvío al productor. | 3 |
-| 40 | US26 | Notificaciones de actualización de avance de cultivo | Como comerciante deseo recibir notificaciones automáticas (push y correo) cuando el productor registre nuevos avances o evidencias en un hito para validar el progreso a tiempo. | 3 |
-| 41 | US17 | Canal de mensajería para coordinación técnica | Como usuario deseo utilizar un chat interno de coordinación entre comerciante y productor para resolver dudas operativas durante el contrato. | 5 |
+| 30 | US03 | Aprobación de hito y orden de liberación de fondos | Como comerciante deseo revisar y aprobar las evidencias de cada hito para autorizar la liberación de fondos correspondientes al productor. | 5 |
+| 31 | TS02 | API RESTful para consulta e integración del estado Escrow | Como desarrollador deseo crear servicios seguros para consultar saldos retenidos, liberados y el avance de los hitos financieros. | 5 |
+| 32 | US09 | Depósito de fondos iniciales en custodia | Como comerciante deseo registrar el capital acordado en la bóveda de demostración para dejar el contrato en custodia. | 5 |
+| 33 | US13 | Configuración de cuenta bancaria para recepción de desembolsos | Como productor agrícola deseo registrar y verificar mi cuenta bancaria personal o corporativa para recibir los desembolsos de los hitos aprobados. | 3 |
+| 34 | US22 | Adendas y modificación de hitos de pago en custodia | Como usuario autorizado deseo registrar adendas para modificar fechas o montos de hitos en contratos que lo requieran por acuerdos mutuos. | 3 |
+| 35 | US04 | Registro y carga de evidencias fotográficas por hito | Como productor agrícola deseo subir fotografías y coordenadas GPS del estado actual del cultivo para cumplir con los entregables del hito. | 3 |
+| 36 | US23 | Registro de insumos agrícolas y trazabilidad técnica | Como productor agrícola deseo registrar los insumos utilizados en cada hito para mantener la trazabilidad técnica y demostrar el cumplimiento de los requisitos fitosanitarios. | 3 |
+| 37 | US10 | Solicitud de prórroga por imprevisto técnico o ambiental | Como productor agrícola deseo solicitar una extensión de plazo justificada ante factores climáticos adversos para evitar penalizaciones en el hito. | 3 |
+| 38 | US14 | Revisión y observación técnica de evidencias de hito | Como comerciante deseo emitir observaciones técnicas si la evidencia fotográfica no es clara, solicitando un reenvío al productor. | 3 |
+| 39 | US26 | Notificaciones de actualización de avance de cultivo | Como comerciante deseo recibir notificaciones automáticas (push y correo) cuando el productor registre nuevos avances o evidencias en un hito para validar el progreso a tiempo. | 3 |
+| 40 | US11 | Programación de visita presencial a la parcela | Como comerciante deseo programar una visita de inspección a la parcela en producción para verificar las condiciones de la cosecha antes del desembolso final. | 3 |
+| 41 | US19 | Reporte de incidencias y soporte técnico | Como productor agrícola deseo reportar incidencias y solicitar soporte sobre el uso de la plataforma para recibir asistencia ante problemas operativos. | 3 |
 
 
 
 ### Referencia y Enlace Público
 
 * **Herramienta de gestión:** Trello
-* **URL Pública del Product Backlog:** <a href="https://trello.com/b/A0csigUo/terranova" style="text-decoration: none;">https://trello.com/b/A0csigUo/terranova</a> 
+* **URL Pública del Product Backlog:** <a href="https://trello.com/b/A0csigUo/terranova">Trello – Backlog</a>
 
 ### Captura de Pantalla 
-<div align="center">
-  <img src="assets/chapter-03/product_backlog_pag.jpg" alt="Product Backlog" width="500">
-</div>
+<p align="center">
+  <a href="assets/chapter-03/product_backlog_pag.jpg">
+    <img src="assets/chapter-03/product_backlog_pag.jpg" alt="Product Backlog de TerraNova en Trello: historias pendientes y columnas de seguimiento" width="709" />
+  </a>
+</p>
+
+* **Figura 3.3.1.** Vista histórica del Product Backlog en Trello. Seleccionar la imagen permite consultar el archivo original; el enlace al tablero se encuentra en la referencia anterior.
 
 
 
 # Capítulo IV: Product Design
 
+El diseño de Allpatek organiza la información, las interfaces y la arquitectura que respaldan la contratación por temporada. Los prototipos permiten explorar los recorridos de agricultores y comerciantes, mientras los modelos técnicos describen las responsabilidades y los datos del sistema.
+
 ## 4.1. Style Guidelines
 
-Esta sección establece los lineamientos visuales y de comunicación que garantizan la coherencia de ALLPATEK en todos sus puntos de contacto. Con el fin de construir una plataforma intuitiva y confiable para el sector agrícola, se define un sistema de diseño centralizado que abarca desde la identidad de marca, tipografía y paleta de colores dual, hasta las pautas específicas para las interfaces web.
+La identidad visual de Allpatek combina colores, tipografía y criterios de interacción para mantener una experiencia reconocible en la landing page y la aplicación. Las decisiones de estilo consideran la comunicación del servicio y la lectura de información operativa en el panel de trabajo.
 
 ### 4.1.1. General Style Guidelines
+
+La marca, la paleta de colores, la tipografía y el tono de comunicación definen cómo Allpatek se presenta ante sus usuarios. Estos criterios orientan una identidad coherente tanto al explicar el servicio como al mostrar acuerdos, cultivos y pagos.
 
 #### Branding e Identidad Visual
 * **Concepto:** Conectar la tecnología financiera moderna con la solidez de la tierra. La marca refleja seguridad en la custodia de pagos (*escrow*), profesionalismo en acuerdos y trazabilidad agrícola directa.
@@ -1343,7 +1522,7 @@ Optimizada para reducir la fatiga visual (*Dark Mode*), mantener una jerarquía 
 
 ### 4.1.2. Web Style Guidelines
 
-Esta sección detalla los estándares visuales y de interacción aplicados al diseño de la plataforma web. Para garantizar una experiencia fluida y consistente en cualquier resolución, la interfaz de la landing page y el dashboard fueron diseñados en Figma aplicando principios de maquetación *responsive* estructurados mediante sistemas de rejilla adaptativa (*grid layouts*) y contenedores flexibles (*auto-layout*).
+El diseño web adapta la identidad de Allpatek a la landing page y al panel de trabajo. Las rejillas adaptativas y los contenedores flexibles de Figma permiten organizar el contenido para escritorio y dispositivos móviles sin perder la jerarquía de la información.
 
 Esta arquitectura visual asegura la compatibilidad directa con los *breakpoints* estándar del mercado (pantallas de escritorio, laptops y tabletas), permitiendo que los elementos se reorganicen de forma intuitiva sin perder jerarquía ni legibilidad.
 
@@ -1355,11 +1534,11 @@ Esta arquitectura visual asegura la compatibilidad directa con los *breakpoints*
 
 ## 4.2. Information Architecture
 
-En esta sección se detallan las decisiones y el sustento que estructuran la organización del contenido en la landing page y en las aplicaciones web y móviles de ALLPATEK. La arquitectura de información propuesta busca minimizar la carga cognitiva y facilitar la navegabilidad, asegurando que los usuarios exploren la plataforma con intuición y encuentren rápidamente los módulos de contratación, seguimiento de parcelas y Bóveda Escrow. Para lograr una experiencia fluida y accesible
+La organización del contenido busca que agricultores y comerciantes encuentren la información necesaria para conocer el servicio, contratar una parcela y seguir su temporada. Las decisiones de agrupación, etiquetado, búsqueda y navegación consideran tanto la landing page pública como la aplicación web.
 
 ### 4.2.1. Organization Systems
 
-En esta sección se determinan las estructuras y criterios para agrupar y presentar la información en la plataforma **ALLPATEK**, facilitando que tanto los agricultores como los compradores reconozcan el flujo visual y operen con claridad.
+La información se agrupa según las tareas de agricultores y comerciantes. La jerarquía visual y las categorías ayudan a distinguir la oferta de parcelas, los acuerdos, las evidencias y el estado de los pagos.
 
 #### 1. Formas de Organización Visual del Contenido
 
@@ -1379,7 +1558,7 @@ En esta sección se determinan las estructuras y criterios para agrupar y presen
   
 ### 4.2.2. Labeling Systems
 
-En esta sección se definen las convenciones de etiquetado de la plataforma **ALLPATEK**. Para evitar la confusión de los usuarios, se emplean términos breves, claros y de uso común, reduciendo la cantidad de palabras por etiqueta y manteniendo una asociación directa entre la palabra elegida y la acción o contenido representado.
+Las etiquetas expresan las opciones y acciones de Allpatek con palabras breves y reconocibles. La combinación de nombres, estados, iconos y colores busca que el usuario comprenda qué puede hacer y en qué situación se encuentra su acuerdo.
 
 #### 1. Etiquetas de Navegación Principal
 Consisten en nombres breves para las secciones globales del menú, orientando al usuario de forma inmediata sobre el módulo en el que se encuentra:
@@ -1418,7 +1597,7 @@ Para reforzar la comprensión rápida sin saturar de texto la pantalla, cada eti
 
 ### 4.2.3. SEO Tags and Meta Tags
 
-Para optimizar la visibilidad en motores de búsqueda (SEO) y asegurar una presentación clara y uniforme al compartir enlaces externos, se estructuran los metadatos principales de la plataforma ALLPATEK. Esta configuración diferencia las secciones públicas de la Landing Page frente a los módulos privados de la Web Application, aplicando directivas específicas para resguardar la privacidad de la información.
+Los metadatos describen las páginas públicas de Allpatek para facilitar su identificación en buscadores y al compartir enlaces. La configuración diferencia la landing page de las áreas privadas de la aplicación para considerar la visibilidad y la privacidad de cada contenido.
 
 | Tipo de Experiencia | Sección / Módulo | Title | Meta Description | Meta Keywords | Meta Author / Robots |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -1437,11 +1616,11 @@ Para optimizar la visibilidad en motores de búsqueda (SEO) y asegurar una prese
 
 ### 4.2.4. Searching Systems
 
-Para evitar la desorientación del usuario frente al volumen de información agronómica y contractual, la plataforma **ALLPATEK** implementa sistemas de búsqueda contextuales con filtros avanzados e interfaces de resultados estructuradas tanto en la aplicación web como en la móvil.
+La búsqueda se organiza alrededor de parcelas, contratos y alertas climáticas. Los filtros propuestos permiten acotar la información que agricultores y comerciantes necesitan consultar durante una temporada.
 
 #### 1. Opciones de Búsqueda y Filtros por Módulo
 
-##### A. Búsqueda en Gestión de Parcelas (*Explorador  y Agricultor*)
+##### A. Búsqueda en Gestión de Parcelas (*Explorador y Agricultor*)
 Permite la localización rápida de terrenos agrícolas mediante una barra de búsqueda global y controles de filtrado combinados:
 * **Entrada de Búsqueda:** Entrada de texto libre para buscar por nombre de parcela, región, valle o tipo de cultivo (ej. *El Vergel*, *Quinoa Órgánica*, *Junín*).
 * **Filtros Disponibles:**
@@ -1471,7 +1650,7 @@ Optimiza el análisis de riesgos ambientales en zonas de producción activas:
 ### 4.2.5. Navigation Systems
 
 
-Para garantizar una experiencia intuitiva y evitar que los usuarios pierdan el contexto de su ubicación dentro del producto digital, la plataforma **ALLPATEK** implementa un sistema de navegación consistente, jerárquico y adaptado al rol del usuario. Se definen mecánicas diferenciadas tanto para la navegación pública en el *Landing Page* como para la experiencia privada en la *Web Application*.
+La navegación acompaña las tareas de cada usuario y mantiene visible su ubicación dentro de Allpatek. La landing page facilita el descubrimiento del servicio y la aplicación organiza el acceso a parcelas, contratos, evidencias y pagos según el rol.
 
 #### 1. Sistemas de Navegación en el Sitio Web Estático (Landing Page)
 
@@ -1480,7 +1659,7 @@ La navegación pública está orientada a la conversión y al descubrimiento pro
 * **Navegación Global (Barra Superior / Header):** Menú horizontal fijo (*Sticky Header*) presente en todo el recorrido. Incluye enlaces directos a las secciones clave (*Servicios*, *¿Cómo funciona?*, *Testimonios*, *Planes*, *Contacto*) y un botón de llamado a la acción destacado (*Empieza Ahora* / *Iniciar Sesión*).
 * **Navegación Jerárquica y Desplazamiento Suave (*Smooth Scroll*):** Al hacer clic en las opciones del menú superior, la pantalla realiza un desplazamiento fluido directamente hacia la sección correspondiente de la misma página sin recargas innecesarias.
 * **Llamados a la Acción Contextuales (CTA Internos):** Botones estratégicos ubicados en las secciones *Hero* y de *Servicios* (*Cotizar Parcela*, *Solicitar Demo*) que redirigen al usuario directamente al formulario de propuesta técnica o al flujo de registro.
-* **Navegación de Pie de Página (*Footer*):** Ubicada al final de la página con enlaces secundarios, políticas de privacidad, datos de contacto, horarios de atención y redes sociales.
+* **Navegación de Pie de Página (*Footer*):** Ubicada al final de la página con enlaces secundarios, Términos y Condiciones, Política de Privacidad, datos de contacto, horarios de atención y redes sociales.
 
 #### 2. Sistemas de Navegación en la Aplicación Web (Web Application)
 
@@ -1496,7 +1675,7 @@ Dentro del entorno autenticado, la navegación se estructura para facilitar el f
 ## 4.3. Landing Page UI Design
 
 
-En esta sección se presenta la propuesta de diseño de interfaz de usuario (UI) para la *Landing Page* de **ALLPATEK**. La interfaz ha sido desarrollada traduciendo de manera directa las decisiones previamente establecidas en la Arquitectura de Información (IA) y en los sistemas de navegación, organización y etiquetado. El objetivo principal del diseño es proyectar confianza, transparencia y eficiencia operativa, facilitando que los potenciales clientes y agricultores comprendan de forma inmediata la propuesta de valor del modelo *Agro-as-a-Service* y la seguridad del sistema de custodia financiera *Escrow*.
+La landing page presenta el modelo de contratación agrícola y explica cómo se relacionan los acuerdos, las evidencias y la custodia de fondos. Su diseño organiza la propuesta de valor, los servicios y los canales de contacto para que el visitante comprenda el funcionamiento de Allpatek.
 
 Para lograr una experiencia visual limpia y profesional, se aplicaron principios de jerarquía visual clara, tipografía legible y una paleta de colores inspirada en el sector agrícola con acentos dinámicos para los llamados a la acción (CTA). Cada sección de la página sigue una secuencia lógica orientada a la conversión y al descubrimiento progresivo, transformando conceptos técnicos complejos como la verificación de hitos en campo y la liberación gradual de fondos en componentes visuales comprensibles y estructurados.
 
@@ -1507,6 +1686,8 @@ Para lograr una experiencia visual limpia y profesional, se aplicaron principios
 
 
 ### 4.3.1. Landing Page Wireframe
+
+El wireframe organiza el contenido de la landing page antes de aplicar su diseño visual definitivo. La distribución de navegación, servicios, hitos, planes y contacto propone un recorrido desde el conocimiento del servicio hasta la solicitud de información.
 
 #### Descripción Detallada de las Secciones del Wireframe
 
@@ -1585,7 +1766,11 @@ Para lograr una experiencia visual limpia y profesional, se aplicaron principios
 
 
 ##### 9. Pie de Página (Footer)
-* **Descripción:** Ubicado en el cierre de la página. Estructurado en cuatro columnas de navegación secundaria (*Navegación general*, *Servicios*, *Contacto & Horarios* de atención) junto con el logotipo de la marca y los derechos reservados de autor.
+* **Descripción:** Ubicado en el cierre de la página. Cuatro columnas de navegación secundaria (*Navegación general*, *Servicios*, *Contacto y horarios*), el logotipo y los derechos de autor. Desde ahí se descargan los Términos y Condiciones y la Política de Privacidad, en español o inglés según el idioma de la página.
+
+Los Términos explican el modelo de temporada: quién es agricultor y quién comerciante, cómo se firma el acuerdo, que el dinero se suelta por hitos y que Allpatek no es un banco. También marcan que las evidencias deben ser reales y que las alertas del clima son solo referenciales.
+
+La Política de Privacidad dice qué datos se piden (cuenta, parcela, fotos con fecha y lugar, formulario de contacto), que no se venden, que se usan para el contrato y el soporte, y que la persona puede pedir acceso, corrección o baja escribiendo a contacto@allpatek.com, según la Ley 29733.
 
 <p align="center">
   <img src="./assets/chapter-04/wireframe_footer.png" alt="Descripción de la imagen" width="800">
@@ -1595,7 +1780,7 @@ Para lograr una experiencia visual limpia y profesional, se aplicaron principios
 ### 4.3.2. Landing Page Mock-up
 
 
-En esta sección se presentan y explican los diseños de alta fidelidad (*mock-ups*) desarrollados para la *Landing Page* de **ALLPATEK**, abarcan tanto la versión para navegadores de escritorio (*Desktop Web Browser*) como para dispositivos móviles (*Mobile Web Browser*). La propuesta gráfica materializa la arquitectura de información y la estructura de los *wireframes* previamente definidos, aplicando rigurosamente los principios de diseño visual, accesibilidad e inclusión, e integrando la identidad del *Design System* oficial de la plataforma.
+Los diseños de alta fidelidad muestran la apariencia propuesta para la landing page en escritorio y dispositivos móviles. La estructura del wireframe se completa con la identidad visual de Allpatek y criterios de legibilidad, contraste y accesibilidad.
 
 
 <p align="center">
@@ -1614,7 +1799,7 @@ En esta sección se presentan y explican los diseños de alta fidelidad (*mock-u
 
 #### 2. Principios de Diseño, Accesibilidad y Diseño Inclusivo (WCAG)
 
-* **Relación de Contraste:** Todos los elementos de texto y componentes interactivos cumplen con el estándar WCAG AAA, asegurando un contraste mínimo de $4.5:1$ para texto regular y $3:1$ para títulos y elementos gráficos sobre fondos claros u oscuros.
+* **Relación de Contraste:** El diseño toma como referencia los umbrales de contraste de texto de [WCAG AA](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html): un mínimo de $4.5:1$ para texto regular y $3:1$ para texto grande.
 * **Adaptabilidad Responsive:**
   * **Desktop:** Layout de 12 columnas con márgenes laterales amplios que aprovechan la pantalla panorámica sin dispersar la lectura.
   * **Mobile:** Layout de 4 columnas con apilamiento vertical fluido. Los menús horizontales se contraen en un cajón desplegable (*Drawer*) de fácil alcance táctil.
@@ -1689,13 +1874,13 @@ En esta sección se presentan y explican los diseños de alta fidelidad (*mock-u
 
 ## 4.4. Web Applications UX/UI Design
 
-Esta sección presenta la propuesta de diseño visual y de interacción desarrollada para la aplicación web de **ALLPATEK**. Se detallan los principios de diseño de interfaz (UI) y la experiencia de usuario (UX) integrados en los módulos privados de la plataforma. La propuesta abarca la diagramación de flujos de trabajo, pantallas clave, dashboard de monitoreo climático, gestión de parcelas y ejecución de contratos bajo el sistema de custodia *Escrow*, garantizando una navegación intuitiva, coherencia visual y una operativa eficiente para compradores  y productores agrícolas.
+La aplicación web reúne las tareas que agricultores y comerciantes realizan durante una temporada. El diseño considera la gestión de parcelas, los acuerdos, las evidencias, el monitoreo climático y la custodia, con una organización visual que facilite comprender el estado de cada operación.
 
 
 ### 4.4.1. Web Applications Wireframes
 
 
-Esta sección presenta los esquemas de baja y media fidelidad (wireframes) diseñados para las aplicaciones móviles del sistema, estructurados como base estructural y funcional previa al desarrollo de alta fidelidad.
+Los wireframes definen la distribución de las pantallas y sus controles antes del diseño de alta fidelidad. Los esquemas móviles priorizan las tareas de acceso, consulta de parcelas y monitoreo climático.
 
  <p align="center">
   <img src="./assets/chapter-04/wireframe_completo.png" alt="Descripción de la imagen" width="700">
@@ -1753,14 +1938,14 @@ Esta sección presenta los esquemas de baja y media fidelidad (wireframes) dise�
 
 ### 4.4.2. Web Applications Wireflow Diagrams
 
-**Alcance de las figuras:** estos wireflows describen la experiencia de diseño. La demo selecciona un rol y carga un perfil de prueba; no registra credenciales ni valida JWT. El flujo de firma dibujada y la activación financiera son objetivos del diseño. Los recorridos implementados se detallan al final de 4.4.4.
+Los wireflows relacionan las pantallas con las decisiones que toma el usuario al registrarse, publicar una parcela o formalizar un acuerdo. Representan la experiencia de diseño: la demo descrita selecciona un rol y carga un perfil de prueba, sin registrar credenciales ni validar JWT. La firma dibujada y la activación financiera corresponden al diseño objetivo.
 
 
 En esta sección se presentan los diagramas de **Wireflow**, los cuales combinan la estructura de los *wireframes* con la secuencia de un *user flow* para representar la interacción y el cambio de estado de la pantalla en cada paso de la navegación. 
 
 Para garantizar consistencia en la arquitectura de información, se definieron previamente los *Task Flows* correspondientes a las rutas críticas de nuestros User Personas (**Agricultor** y **Comerciante**), modelando explícitamente cada cambio de estado visual (efecto de selección, apertura de modales o actualización de badges) como un paso independiente con su respectivo wireframe.
 
- **Enlace Wireflow:** <a href="https://www.figma.com/board/KAFi24QzlDrbm4DzuM1DgV/Untitled?node-id=0-1&t=xxM3mTqylB25csWf-1" style="text-decoration: none;">Enlace del diagrama Wireflow</a>
+ **Enlace Wireflow:** <a href="https://www.figma.com/board/KAFi24QzlDrbm4DzuM1DgV/Untitled?node-id=0-1&t=xxM3mTqylB25csWf-1">Wireflows (Figma)</a>
 
 
 #### Wireflow 1: Registro de Usuario, Selección de Rol y Consulta de Perfil
@@ -1812,6 +1997,8 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 
 
 ### 4.4.3. Web Applications Mock-ups
+
+Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parcelas, perfil, contratos, bóveda y alertas climáticas. La propuesta permite revisar cómo se muestra la información que agricultores y comerciantes necesitan para gestionar una temporada.
 
 ##### 1. Sección de Registro de Usuario (Modal de Selección de Rol y Formulario)
 * **Descripción:** Disposición en contenedor modal centrado sobre rejilla de 6 columnas en modo oscuro que gestiona el alta de usuarios:
@@ -1873,7 +2060,7 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 
 ##### 7. Sección de Bóveda de Pagos (Custodia Financiera Escrow)
 * **Descripción:** Panel de control para la gestión de custodia y liberación progresiva de fondos vinculados a contratos activos:
-  * **Métricas Financieras Generales:** Tarjetas superiores con KPIs de monto total custodias, fondos liberados y saldos pendientes de aprobación.
+  * **Métricas Financieras Generales:** Tarjetas superiores con KPIs del monto total en custodia, fondos liberados y saldos pendientes de aprobación.
   * **Línea de Tiempo de Hitos:** Flujo secuencial de 4 etapas (*Suelo*, *Siembra*, *Desarrollo*, *Cosecha*) con conectores y badges de estado (*Completado*, *En Revisión*, *Bloqueado*).
 
 <p align="center">
@@ -1892,20 +2079,20 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 
 ### 4.4.4. Web Applications User Flow Diagrams
 
-Las imágenes de Figma y los pasos siguientes describen la experiencia objetivo. El bloque «Flujos implementados en la demo» indica qué pantallas, datos y decisiones están en el código revisado.
+Los flujos describen las decisiones necesarias para publicar una parcela, formalizar un acuerdo y consultar el riesgo climático. Las figuras representan la experiencia objetivo; los recorridos de demostración detallan las pantallas, los datos y las decisiones disponibles en la versión revisada.
 
 
 En esta sección se presenta la propuesta formal de User Flows mapeados a partir de los diagramas de Wireflow previamente validados. Cada flujo integra los Mock-ups finales de alta fidelidad para representar la experiencia visual definitiva, definiendo con claridad tanto la ruta principal o esperada (Happy Path) como las decisiones y rutas de excepción (Unhappy Paths).
 
 * * **Link:** <a href="https://www.figma.com/board/qh5vL4xQoPmKWNJbFj7TGj/Untitled?node-id=0-1&t=gEVZUOH5xRFhc4Dp-1
-" style="text-decoration: none;">Link de los User Flow</a>
+">User Flows (Figma)</a>
 
 #### **User Flow 1: Registro de Parcela Agrícola y Publicación en Plataforma**
 * **User Persona:** Alejandro Mendoza (Agricultor)
 * **User Goal:** Publicar una nueva parcela en el catálogo para ponerla a disposición de comerciantes, garantizando la carga correcta de datos técnicos, coordenadas GPS y fotos del terreno.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow01.png" width="800" />
+  <img src="assets/chapter-04/UserFlow01.png" alt="Flujo de registro y publicación de una parcela agrícola" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -1929,7 +2116,7 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 * **User Goal:** Revisar y firmar digitalmente un contrato de arrendamiento agrícola para proceder al bloqueo e inicio de la custodia de fondos en la Bóveda de Pagos.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow02.png" width="800" />
+  <img src="assets/chapter-04/UserFlow02.png" alt="Flujo de formalización y firma del contrato de temporada" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -1952,7 +2139,7 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 * **User Goal:** Evaluar las métricas ambientales de sus parcelas y revisar detalles de alertas críticas para tomar decisiones preventivas sobre sus cultivos.
 
 <p align="center">
-  <img src="assets/chapter-04/UserFlow03.png" width="800" />
+  <img src="assets/chapter-04/UserFlow03.png" alt="Flujo de consulta del monitoreo climático y las alertas" width="800" />
 </p>
 
 ##### **Explicación del Flujo y Condiciones:**
@@ -1972,31 +2159,43 @@ En esta sección se presenta la propuesta formal de User Flows mapeados a partir
 #### Flujos implementados en la demo
 
 | Actor | Ruta | Qué ocurre |
-|---|---|---|
-| Ambos | /login, /register, /profile | La selección del rol carga un perfil ficticio. La sesión se conserva en el navegador; no hay verificación de contraseña. |
+| :--- | :---: | :--- |
+| Ambos | /login, /register, /profile | El registro crea la cuenta, inicia sesión y solicita crear el perfil. El login recibe un JWT y un identificador de perfil opcional. |
 | Agricultor | /parcels/new, /parcels/:id/edit | Ingresa datos, cultivos y coordenadas, que puede completar por departamento o GPS. Puede adjuntar fotos; hay una imagen por defecto. La pantalla vuelve al catálogo si la API confirma el guardado. |
 | Comerciante y agricultor | /parcels/:id, /agreements, /agreements/merchant | El comerciante abre el acuerdo desde el detalle de parcela. El agricultor revisa la solicitud en /agreements/merchant y confirma en /agreements. Se almacenan dos indicadores de aceptación. |
 | Agricultor y comerciante | /evidence/new, /evidence/review, /escrow | El agricultor adjunta una imagen. El comerciante verifica la evidencia y luego marca la liberación simulada en la bóveda. |
-| Comerciante | /escrow/deposit | Registra tarjeta enmascarada y un monto de demostración. No se carga una tarjeta ni se mueve dinero. |
-| Agricultor | /alerts | Consulta pronóstico para sus parcelas con coordenadas utilizables. La SPA usa Open-Meteo directamente, sin sensores propios ni un historial de alertas. |
+| Comerciante | /escrow/deposit | Trabaja con una billetera de demostración. La API intercambia la tarjeta enmascarada y expresa el saldo en céntimos. |
+| Agricultor | /alerts | Angular solicita `GET /api/v1/alerts` con el token. Spring resuelve el perfil por correo, busca sus parcelas y consulta el pronóstico. |
 
-En el flujo de evidencias, la UI usa review → verified → accepted. El acceso a evidencias se apoya en la aceptación del comerciante; la bóveda lista acuerdos con ambas aceptaciones y exige una tarjeta de demo y saldo disponible para marcar la liberación. El PUT reducido de liberación no incluye notas ni archivo, y el frontend transforma un error HTTP en un resultado exitoso. Esto puede provocar una falsa confirmación o perder información si se conecta al backend actual. La transición debería guardar solo el nuevo estado, preservar la evidencia y mostrar éxito únicamente tras una respuesta válida.
+La SPA utiliza las operaciones de firma, verificación y liberación del servidor. El agricultor registra evidencia y el comerciante pasa de `review` a `verified` y luego a `accepted`. La respuesta de liberación confirma el cambio en la evidencia. El crédito depende de que Escrow encuentre el acuerdo, el perfil comerciante y su billetera. El resultado monetario es simulado.
 
-![Figura 4.4.4-A. Acuerdo, evidencia y liberación simulada](assets/chapter-04/architecture/18-flow-agreement-evidence.png)
+![Figura 4.4.4-A. Creación del acuerdo y firma del agricultor](assets/chapter-04/architecture/18-flow-agreement-evidence.png)
 
-*Figura 4.4.4-A. Acuerdo, evidencia y liberación simulada.* <a href="assets/chapter-04/architecture/18-flow-agreement-evidence.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/18-flow-agreement-evidence.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.4.4-A. Creación del acuerdo y firma del agricultor.* <a href="assets/chapter-04/architecture/18-flow-agreement-evidence.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/18-flow-agreement-evidence.svg">Diagrama SVG</a>.
 
 ![Figura 4.4.4-B. Publicación de parcela y consulta del clima](assets/chapter-04/architecture/19-flow-parcels-climate.png)
 
-*Figura 4.4.4-B. Publicación de parcela y consulta del clima.* <a href="assets/chapter-04/architecture/19-flow-parcels-climate.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/19-flow-parcels-climate.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.4.4-B. Publicación de parcela y consulta del clima.* <a href="assets/chapter-04/architecture/19-flow-parcels-climate.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/19-flow-parcels-climate.svg">Diagrama SVG</a>.
+
+![Figura 4.4.4-C. Revisión del hito y crédito demostrativo](assets/chapter-04/architecture/flow-evidence-release.png)
+
+*Figura 4.4.4-C. Revisión del hito y crédito demostrativo.* [Ampliar en SVG](assets/chapter-04/architecture/flow-evidence-release.svg) · [Fuente PlantUML](assets/chapter-04/architecture/flow-evidence-release.puml).
+
+![Figura 4.4.4-D. Registro, autenticación y perfil](assets/chapter-04/architecture/flow-authentication.png)
+
+*Figura 4.4.4-D. Registro, autenticación y perfil.* [Ampliar en SVG](assets/chapter-04/architecture/flow-authentication.svg) · [Fuente PlantUML](assets/chapter-04/architecture/flow-authentication.puml).
+
+![Figura 4.4.4-E. Aprovisionamiento de billetera al crear el perfil](assets/chapter-04/architecture/flow-wallet-provision.png)
+
+*Figura 4.4.4-E. Aprovisionamiento de billetera al crear el perfil.* [Ampliar en SVG](assets/chapter-04/architecture/flow-wallet-provision.svg) · [Fuente PlantUML](assets/chapter-04/architecture/flow-wallet-provision.puml).
 
 ## 4.5. Web Applications Prototyping
 
-En esta sección se presentan los prototipos interactivos de alta fidelidad desarrollados para navegadores **Desktop** y **Mobile Web**, los cuales simulan la experiencia real de navegación acorde a los trayectos definidos en los *User Flow Diagrams*. 
+Los prototipos de Figma permiten recorrer la propuesta de Allpatek en escritorio y navegador móvil antes de su implementación. Las interacciones de clic, enfoque y paso del cursor muestran cómo el usuario avanzaría entre las tareas de contratación, seguimiento y custodia.
 
 #### Criterios para las Decisiones de Interacción y Arquitectura de Información
 
-La estrategia de interacción de **ALLPATEK** se diseñó bajo un enfoque enfocado en el usuario y orientado a tareas, asegurando una transición fluida desde el primer contacto hasta las operaciones avanzadas del sistema:
+La estrategia de interacción de **ALLPATEK** se diseñó con un enfoque centrado en el usuario y orientado a tareas, asegurando una transición fluida desde el primer contacto hasta las operaciones avanzadas del sistema:
 
 * **Relación con la Arquitectura de Información:** 
   * **Sistema de Navegación Persistente:** Se implementó una barra lateral (*Sidebar*) en Desktop y un menú colapsable (*Drawer/Hamburger*) en Mobile Web. Esta estructura garantiza que el usuario mantenga claridad de su ubicación espacial (*Breadcrumbs mentales*) y pueda alternar sin fricción entre módulos clave como *Gestión de Parcelas*, *Bóveda de Pagos Escrow* y *Alertas Climáticas*.
@@ -2020,8 +2219,8 @@ A continuación, se presentan los enlaces y capturas de los videos explicativos 
   <img src="./assets/chapter-04/prototipo_desktop.png" alt="Descripción de la imagen" width="700">
 </p>
 
-* **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=85-504&t=DTHiWfYH71axACfB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=123%3A494&show-proto-sidebar=1" style="text-decoration: none;">Enlace del prototipo web</a>
-* **Enlace al Video:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQDF54TKL6PlS58DK7p4wuJAAQiikz0rs6edE33i_ATjpPk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7pTDmu" style="text-decoration: none;">Ver Demostración</a>
+* **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=85-504&t=DTHiWfYH71axACfB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=123%3A494&show-proto-sidebar=1">Prototipo Desktop (Figma)</a>
+* **Enlace al Video:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQDF54TKL6PlS58DK7p4wuJAAQiikz0rs6edE33i_ATjpPk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7pTDmu">Demo Desktop (Stream)</a>
 
 ##### 2. Prototipo Mobile Web Browser – Adaptabilidad y Monitoreo en Campo
 * **Descripción del Video:** Demostración de la respuesta adaptativa en navegadores móviles, enfocada en la facilidad de uso para agricultores en campo: consulta de alertas climáticas en tiempo real, navegación táctil y carga directa de fotografías.
@@ -2031,185 +2230,342 @@ A continuación, se presentan los enlaces y capturas de los videos explicativos 
   <img src="./assets/chapter-04/prototipo_movil.png" alt="Descripción de la imagen" width="700">
 </p>
 
-* **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=257-10099&t=g4J1J50GPL689wBS-1&scaling=scale-down&content-scaling=fixed&page-id=236%3A5996" style="text-decoration: none;">Enlace del prototipo móvil</a>
-* **Enlace al Video:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQAF9cog3awORKq4HYfc7F9uAa-vd6s6V_oT3BiDwhjeADQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y3j1dP" style="text-decoration: none;">Ver Demostración</a>
+* **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=257-10099&t=g4J1J50GPL689wBS-1&scaling=scale-down&content-scaling=fixed&page-id=236%3A5996">Prototipo Mobile (Figma)</a>
+* **Enlace al Video:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQAF9cog3awORKq4HYfc7F9uAa-vd6s6V_oT3BiDwhjeADQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y3j1dP">Demo Mobile (Stream)</a>
 
 
 ## 4.6. Domain-Driven Software Architecture
 
-Allpatek busca que el comerciante contrate una parcela y el trabajo de un agricultor durante una temporada. El diseño usa **Domain-Driven Design (DDD)** para separar áreas con responsabilidades y reglas propias. En la implementación hay dos recorridos: la **SPA Angular de demostración** consume una API simulada; la **API Java/Spring Boot** del backend compartido funciona con MySQL y se verificó de forma independiente.
+La arquitectura organiza las responsabilidades que intervienen cuando un comerciante contrata una parcela y el trabajo agrícola de una temporada. Cada contexto reúne sus reglas de negocio, como el cambio de estado de una parcela, la aceptación de un acuerdo o la revisión de una evidencia.
 
-| Área | Código Angular | Código Spring | Alcance observado |
-|---|---|---|---|
-| Gestión de parcelas | parcel-management | parcelmanagement | Alta, edición, listado y borrado de parcelas. La disponibilidad se registra como estado; no se reserva automáticamente al aceptar un acuerdo. |
-| Acuerdos | agreements-management | agreementsmanagement | Angular registra la aceptación del comerciante y luego la del agricultor. Spring guarda ambos indicadores, sin exigir una secuencia ni verificar al firmante. |
-| Bóveda de pagos | escrow-payments | escrowpayments | La UI muestra importes y liberaciones simuladas. Spring expone wallets con monto inicial y tarjeta enmascarada, sin depósitos ni transferencias. |
-| Evidencias | tracking-evidence | trackingevidence | Evidencia por parcela e hito; la UI diferencia revisión, verificación y aceptación. Spring guarda el estado que recibe. |
-| Clima | alerts-management | alertsmanagement | Angular consulta Open-Meteo directamente. Spring también ofrece una consulta independiente a partir de las parcelas guardadas. |
-| Perfiles y funciones comunes | shared | shared, iam | Angular selecciona perfiles de demo. Spring expone perfiles en shared; iam aún no implementa autenticación. |
+| Contexto | Módulo Angular | Paquete Spring | Responsabilidad |
+| :--- | :--- | :--- | :--- |
+| Parcelas | `parcel-management` | `parcels` | Publicar la parcela, editarla y actualizar su estado. |
+| Acuerdos | `agreements-management` | `agreements` | Guardar las dos aceptaciones y comunicar la primera transición a acuerdo firmado por ambas partes. |
+| Bóveda | `escrow-payments` | `escrow` | Crear la billetera elegible y acreditar un saldo demostrativo al recibir la liberación de evidencia. |
+| Seguimiento | `tracking-evidence` | `tracking` | Asociar el archivo al hito y al acuerdo. Verificar o liberar la evidencia con comandos específicos. |
+| Clima | `alerts-management` | `alerts` | Resolver el propietario autenticado y consultar el pronóstico de sus parcelas. |
+| Perfiles | `shared` | `profiles` | Crear y consultar la identidad de negocio y los datos de empresa. |
+| Identidad y acceso | `shared` | `iam` | Registrar cuentas, resolver roles y autenticar con BCrypt y JWT. |
+| Soporte transversal | Varios módulos | `shared` | Compartir resultados, errores, eventos, tipos base JPA y adaptadores HTTP. |
 
-**Versiones comparadas.** Webapp del equipo: develop f635d7f y main 33bf377. Landing: develop ccc9d71 y main 35fc7c0; la incorporación de ambos videos se refleja en develop. Backend: allpatek-platform.zip (Java 27, Spring Boot 4.1.2, Spring Data JPA y MySQL 8.4 en la prueba). La versión publicada y una ejecución Angular–Spring de punta a punta requieren evidencia aparte.
+**Base de la revisión.** Backend `develop` (`82e8832`), frontend `origin/develop` (`996d647`) y landing `origin/develop` (`359cf77`), según las referencias locales. Ambas configuraciones de Angular usan la API de la plataforma bajo `/api/v1`. El backend es una sola aplicación Spring Boot 4.1.2, con Java 27 y MySQL. La [matriz de auditoría](assets/chapter-04/architecture/diagram-coherence-audit.md) vincula las figuras con las clases, operaciones y brechas del Sprint 4.
 
 ### 4.6.1. Design-Level Event Storming
 
-El diagrama usa los nombres del código Java: paquetes parcels, agreements, tracking, escrow, alerts y shared; comandos y consultas de esas clases; agregados Parcel, Agreement, MilestoneEvidence, Wallet y Profile; y el registro ClimateReading. El único evento de dominio publicado en Spring es AgreementFullySignedEvent, traducido a AgreementFullySignedIntegrationEvent. La política resultante ejecuta MarkParcelInProductionCommand y deja la parcela en ParcelStatus.in_production. tracking y escrow persisten estados (review, verified, accepted en evidencia; saldo inicial en Wallet); **no publican eventos**. ClimateReading se calcula en GET /api/v1/alerts con Open-Meteo y no se guarda. Farmer y Merchant son el rol de la demo Angular; el paquete iam no autentica. El Big Picture del capítulo II sigue siendo el ciclo de temporada propuesto, no este recorte de implementación.
+El diseño descompone la temporada agrícola en decisiones y reglas. Los comandos solicitan operaciones, los agregados comprueban sus condiciones, los eventos registran lo ocurrido y las consultas entregan información al usuario. Las políticas describen las acciones previstas como respuesta a esos eventos.
 
-| Actor y comando | Qué ocurre en Spring | Lectura |
-|---|---|---|
-| Farmer · CreateParcelCommand / UpdateParcelCommand / DeleteParcelCommand | Persiste Parcel (available, in_production o maintenance) | GetAllParcelsQuery |
-| Merchant o Farmer · SaveAgreementCommand | Persiste Agreement con merchantSigned y farmerSigned. Si ambas firmas están completas, onFullySigned() registra AgreementFullySignedEvent | GetAllAgreementsQuery |
-| Política · AgreementFullySignedIntegrationEvent | MarkParcelInProductionCommand → Parcel.markInProduction() | Catálogo de parcelas |
-| Farmer o Merchant · SaveEvidenceCommand | Persiste MilestoneEvidence con EvidenceStatus | GetAllEvidenceQuery |
-| Merchant · SaveWalletCommand | Persiste Wallet con PaymentCard y MoneyCents | GetAllWalletsQuery |
-| Farmer · GetClimateAlertsQuery | Arma ClimateReading con ParcelsContextFacade y Open-Meteo | No hay tabla de alertas |
-| Farmer o Merchant · UpdateProfileCommand | Actualiza Profile | GetAllProfilesQuery, GetProfileByIdQuery |
+![Figura 4.6.1. El ciclo de temporada del Big Picture y las decisiones que se detallan en este capítulo](assets/chapter-04/architecture/01c-season-lifecycle.png)
 
-![Figura 4.6.1. Design-Level EventStorming de allpatek-platform](assets/chapter-04/architecture/01-eventstorming.png)
+*Figura 4.6.1. El ciclo de temporada del Big Picture y las decisiones que se detallan en este capítulo.* [Ampliar en SVG](assets/chapter-04/architecture/01c-season-lifecycle.svg) · [Fuente PlantUML](assets/chapter-04/architecture/01c-season-lifecycle.puml).
 
-*Figura 4.6.1. Design-Level EventStorming de allpatek-platform.* <a href="assets/chapter-04/architecture/01-eventstorming.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/01-eventstorming.svg" style="text-decoration: none;">SVG</a>.
+**Comportamiento en Spring.** Profiles publica la creación de perfil y Escrow evalúa si corresponde abrir una billetera. La primera vez que un acuerdo queda con ambas firmas, Acuerdos comunica el hecho a Parcelas para que pase a producción. Seguimiento publica eventos al verificar y liberar evidencia. Escrow escucha la liberación, consulta a Acuerdos por el comerciante e intenta acreditar S/ 250 en su billetera de demostración. La verificación tiene evento de integración propio y no se encontró un consumidor en esta revisión.
 
-**Reglas aún por implementar.** El diseño objetivo requiere evitar reservas o temporadas activas superpuestas, validar las condiciones aceptadas por ambas partes y confirmar el abono antes de activar un contrato real. Aprobar un hito y confirmar su desembolso son decisiones distintas. El servidor todavía debe imponer las transiciones, verificar al actor, evitar duplicados y conservar las evidencias durante las actualizaciones. La entrega de un PDF o un aviso no debe confirmar un pago ni determinar su estado.
+![Figura 4.6.1-A. Comandos, eventos y consultas presentes en Spring](assets/chapter-04/architecture/01-eventstorming.png)
 
-Este diagrama se cotejó con el código. Una sesión colaborativa de validación se debe respaldar aparte con fecha, participantes, tablero y decisiones.
+*Figura 4.6.1-A. Comandos, eventos y consultas presentes en Spring.* [Ampliar en SVG](assets/chapter-04/architecture/01-eventstorming.svg) · [Fuente PlantUML](assets/chapter-04/architecture/01-eventstorming.puml).
+
+**Evidencia del proceso.** El tablero general está enlazado en la sección 2.4. Para acreditar una sesión específica de Design-Level EventStorming queda pendiente incorporar su fecha, participantes, enlace al tablero, captura y decisiones tomadas.
+
+#### Contratación de la temporada
+
+En el diseño del negocio, el comerciante solicita una temporada y ambas partes aceptan las mismas condiciones. La disponibilidad de la parcela se comprueba antes de reservar. El contrato se activa cuando coinciden las dos aceptaciones y el depósito confirmado para ese acuerdo. A partir de la activación se propone generar el PDF y coordinar su distribución mediante n8n. Si falla el envío, se puede reintentar sin repetir el cobro. La pantalla actual muestra las dos aceptaciones. El depósito y el estado de activación pertenecen al diseño propuesto.
+
+![Figura 4.6.1-B. Modelo propuesto para reserva, aceptación y activación](assets/chapter-04/architecture/01a-season-agreement.png)
+
+*Figura 4.6.1-B. Modelo propuesto para reserva, aceptación y activación.* [Ampliar en SVG](assets/chapter-04/architecture/01a-season-agreement.svg) · [Fuente PlantUML](assets/chapter-04/architecture/01a-season-agreement.puml).
+
+#### Seguimiento de hitos y desembolso
+
+En el diseño objetivo el comerciante puede devolver la evidencia para corrección y el proveedor confirma el pago al agricultor. En el código actual, `verify` y `release` verifican el estado anterior. La liberación da lugar al crédito simulado del comerciante. Quedan por acordar el plazo de revisión, el criterio de calidad, las pérdidas por clima y la correspondencia entre las cinco liberaciones previstas en el Big Picture y los cuatro hitos admitidos por el código.
+
+![Figura 4.6.1-C. Modelo propuesto para evidencia, revisión y desembolso](assets/chapter-04/architecture/01b-milestone-payout.png)
+
+*Figura 4.6.1-C. Modelo propuesto para evidencia, revisión y desembolso.* [Ampliar en SVG](assets/chapter-04/architecture/01b-milestone-payout.svg) · [Fuente PlantUML](assets/chapter-04/architecture/01b-milestone-payout.puml).
 
 ### 4.6.2. Software Architecture Context Diagram
 
-Los actores principales son el agricultor y el comerciante. La landing explica la propuesta y abre la aplicación. Angular proporciona las pantallas de la demo y usa una API simulada. Los navegadores llaman a n8n desde ciertos formularios; Open-Meteo proporciona el pronóstico y OpenStreetMap, el mapa del formulario de parcela. Una pasarela de pagos, la firma verificable y el almacenamiento documental quedan como integraciones propuestas.
+Allpatek conecta a los agricultores que ofrecen parcelas y registran su trabajo con los comerciantes que contratan la temporada y revisan sus avances. El diagrama ubica al producto y a los sistemas externos de pronóstico, mapas, videos y notificaciones. Las transferencias bancarias forman parte del diseño de negocio y permanecen simuladas en la aplicación.
 
-![Figura 4.6.2. Contexto de Allpatek y sistemas externos](assets/chapter-04/architecture/02-context.png)
+![Figura 4.6.2. Allpatek, sus usuarios y los sistemas con los que interactúa](assets/chapter-04/architecture/02-context.png)
 
-*Figura 4.6.2. Contexto de Allpatek y sistemas externos.* <a href="assets/chapter-04/architecture/02-context.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/02-context.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.6.2. Allpatek, sus usuarios y los sistemas con los que interactúa.* [Ampliar en SVG](assets/chapter-04/architecture/02-context.svg) · [Fuente PlantUML](assets/chapter-04/architecture/02-context.puml).
 
 ### 4.6.3. Software Architecture Container Diagrams
 
-| Contenedor | Tecnología | Conexión observada |
-|---|---|---|
-| Landing | HTML, CSS y JavaScript | Abre la SPA, enlaza recursos y envía solicitudes de contacto a un webhook configurado. |
-| Aplicación web | SPA Angular 22.2, CSS, Signals, HttpClient y ngx-translate | Usa JSON Server local o Azure Mock API según el entorno. Consulta Open-Meteo y muestra un mapa de OpenStreetMap desde el navegador. |
-| API simulada | JSON Server / Azure Mock API | Colecciones parcels, agreements, wallets, evidence, profiles y users usadas por la demo. |
-| API de servicios | Java 27, Spring Boot 4.1.2, JPA, OpenAPI | REST /api/v1; verificada localmente con MySQL. También puede consultar Open-Meteo en /api/v1/alerts. |
-| Base de datos | MySQL | Guarda perfiles, parcelas, acuerdos, wallets y evidencias de la API Java. |
-| Automatización externa | n8n | Recibe solicitudes desde el navegador. El ZIP no incluye los workflows ni un generador de PDF en Spring. |
+La landing page dirige al usuario a la aplicación Angular, que consulta los recursos de negocio mediante la API. Spring Security valida las solicitudes protegidas, mientras el backend consulta los pronósticos de Open-Meteo y accede a MySQL mediante JPA. El navegador también puede enviar avisos a n8n.
 
-![Figura 4.6.3. Contenedores de la demo y de los servicios Java](assets/chapter-04/architecture/03-containers.png)
+| Contenedor | Tecnología | Responsabilidad y conexión |
+| :--- | :--- | :--- |
+| Landing page | HTML, CSS y JavaScript | Presenta el servicio, abre la SPA, incorpora dos videos de YouTube y envía el contacto a n8n. |
+| Allpatek Webapp | Angular 22, TypeScript y HttpClient | Adjunta el token a las llamadas protegidas, consulta alertas en el backend e incorpora el mapa de OpenStreetMap. |
+| Platform REST API | Java 27 y Spring Boot 4.1.2 | Una unidad de despliegue para los siete contextos y Shared. Ofrece REST, seguridad JWT, persistencia JPA y un adaptador a Open-Meteo. |
+| Base de datos | MySQL | Guarda cuentas, roles, asignaciones de rol, perfiles, parcelas, acuerdos, billeteras y evidencias. |
 
-*Figura 4.6.3. Contenedores de la demo y de los servicios Java.* <a href="assets/chapter-04/architecture/03-containers.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/03-containers.svg" style="text-decoration: none;">SVG</a>.
+![Figura 4.6.3. Contenedores desplegables y comunicación de la webapp](assets/chapter-04/architecture/03-containers.png)
 
-La SPA se descarga y ejecuta en el navegador. Su enrutador cambia de vista y sus servicios de datos cargan o actualizan los registros. La configuración revisada todavía separa la API simulada de la API Java: cambiar una URL no resuelve por sí solo los contratos, el acceso ni los datos iniciales.
+*Figura 4.6.3. Contenedores desplegables y comunicación de la webapp.* [Ampliar en SVG](assets/chapter-04/architecture/03-containers.svg) · [Fuente PlantUML](assets/chapter-04/architecture/03-containers.puml).
 
 ### 4.6.4. Software Architecture Components Diagrams
 
-**API Java.** Los controladores REST convierten los recursos HTTP en comandos o consultas. Los paquetes coinciden con el código: parcels, agreements, escrow, tracking, alerts y shared. Tras AgreementFullySignedEvent, AgreementFullySignedIntegrationEvent dispara MarkParcelInProductionCommand. Clima consulta parcelas mediante ParcelsContextFacade y delega el pronóstico al adaptador Open-Meteo. No hay una conexión que ejecute un desembolso al cambiar una evidencia.
+**API Java.** Los controladores reciben las solicitudes y delegan su ejecución en los servicios de aplicación. IAM consulta Profiles al autenticar, Alerts utiliza las fachadas de Profiles y Parcels, y Escrow consulta Agreements para identificar al comerciante. Estas llamadas son síncronas; la creación del perfil, la firma completa y la liberación de evidencias se comunican a sus consumidores mediante eventos Spring dentro del mismo proceso.
 
-![Figura 4.6.4-A. Componentes de la API Spring](assets/chapter-04/architecture/04-api-components.png)
+![Figura 4.6.4-A. Componentes y colaboraciones de la API Spring](assets/chapter-04/architecture/04-api-components.png)
 
-*Figura 4.6.4-A. Componentes de la API Spring.* <a href="assets/chapter-04/architecture/04-api-components.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/04-api-components.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.6.4-A. Componentes y colaboraciones de la API Spring.* [Ampliar en SVG](assets/chapter-04/architecture/04-api-components.svg) · [Fuente PlantUML](assets/chapter-04/architecture/04-api-components.puml).
 
-**Aplicación web.** Las rutas (/parcels, /agreements, /evidence, /escrow, /alerts, /profile) coinciden con los módulos parcel-management, agreements-management, tracking-evidence, escrow-payments, alerts-management y shared. /users existe solo en el mock de Angular. La selección de rol y los guardas operan en el cliente.
+**Aplicación web.** Angular registra la cuenta en `/users`, inicia sesión en `/tokens` y consulta `/profiles/me`. El interceptor agrega el token Bearer a las solicitudes protegidas. Ante una respuesta 401 protegida, limpia la sesión y retorna al login. La pantalla de clima usa `AlertsApi` para consultar `/alerts`. `ClimateBoard` calcula los avisos visibles a partir de las mediciones recibidas.
 
-![Figura 4.6.4-B. Componentes de la SPA Angular del equipo](assets/chapter-04/architecture/05-web-components.png)
+![Figura 4.6.4-B. Módulos y dependencias de la SPA Angular](assets/chapter-04/architecture/05-web-components.png)
 
-*Figura 4.6.4-B. Componentes de la SPA Angular del equipo.* <a href="assets/chapter-04/architecture/05-web-components.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/05-web-components.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.6.4-B. Módulos y dependencias de la SPA Angular.* [Ampliar en SVG](assets/chapter-04/architecture/05-web-components.svg) · [Fuente PlantUML](assets/chapter-04/architecture/05-web-components.puml).
 
 **Landing.** El header, las secciones informativas, los planes y el contacto son componentes de una página estática. JavaScript gestiona navegación móvil, idioma y formulario. La rama de desarrollo incorpora los videos del producto y del equipo.
 
 ![Figura 4.6.4-C. Componentes de la landing](assets/chapter-04/architecture/06-landing-components.png)
 
-*Figura 4.6.4-C. Componentes de la landing.* <a href="assets/chapter-04/architecture/06-landing-components.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/06-landing-components.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.6.4-C. Componentes de la landing.* <a href="assets/chapter-04/architecture/06-landing-components.puml">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/06-landing-components.svg">Diagrama SVG</a>.
 
-**Automatización.** El navegador solicita notificaciones para contacto, acuerdo, evidencia y liberación simulada. En la SPA, la llamada de acuerdo se intenta después de guardar la segunda aceptación; la de evidencia se inicia antes del guardado, y la de liberación depende del resultado que informa la UI. El código revisado no confirma la generación de PDF ni la entrega del correo. Spring no dispara estos webhooks en el ZIP.
+**Automatización.** La landing comprueba la respuesta al enviar el contacto. La SPA intenta el aviso de acuerdo tras guardar la firma y el de evidencia antes de completar su guardado. La bóveda intenta avisar después de que la solicitud de liberación responde correctamente. Estos puntos demuestran la salida de la petición. El procesamiento del webhook, la generación del PDF y la entrega al destinatario requieren evidencia del workflow.
 
-![Figura 4.6.4-D. Invocaciones de webhooks desde el navegador](assets/chapter-04/architecture/07-n8n-components.png)
+![Figura 4.6.4-D. Puntos de llamada a n8n desde las aplicaciones](assets/chapter-04/architecture/07-n8n-components.png)
 
-*Figura 4.6.4-D. Invocaciones de webhooks desde el navegador.* <a href="assets/chapter-04/architecture/07-n8n-components.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/07-n8n-components.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.6.4-D. Puntos de llamada a n8n desde las aplicaciones.* [Ampliar en SVG](assets/chapter-04/architecture/07-n8n-components.svg) · [Fuente PlantUML](assets/chapter-04/architecture/07-n8n-components.puml).
+
+#### Parcelas en la API
+
+`ParcelsController` exige `ROLE_FARMER` al crear. Usa el perfil actual como propietario cuando existe y, en su defecto, el ID recibido. La fachada permite consultar ubicaciones por propietario. Un acuerdo completamente firmado solicita `MarkParcelInProductionCommand`. Un fallo de esa operación queda en el registro del servicio.
+
+![Figura 4.6.4-E1. Componentes de parcelas](assets/chapter-04/architecture/c4-parcels.png)
+
+*Figura 4.6.4-E1. Componentes de parcelas.* [Ampliar en SVG](assets/chapter-04/architecture/c4-parcels.svg) · [Fuente PlantUML](assets/chapter-04/architecture/c4-parcels.puml).
+
+#### Acuerdos en la API
+
+La creación de un acuerdo requiere `ROLE_MERCHANT`. Para registrar la firma del agricultor se ofrece `POST /api/v1/agreements/{id}/farmer-signature` con `ROLE_FARMER`. Escrow consulta `AgreementsContextFacade` por el destinatario de su crédito. Las operaciones genéricas de guardado también reciben banderas de aceptación.
+
+![Figura 4.6.4-E2. Componentes de acuerdos](assets/chapter-04/architecture/c4-agreements.png)
+
+*Figura 4.6.4-E2. Componentes de acuerdos.* [Ampliar en SVG](assets/chapter-04/architecture/c4-agreements.svg) · [Fuente PlantUML](assets/chapter-04/architecture/c4-agreements.puml).
+
+#### Seguimiento en la API
+
+Seguimiento guarda la evidencia con `agreementId`. Los comandos de verificación y liberación comprueban el estado anterior, guardan el siguiente y publican eventos. El guardado genérico acepta el estado del recurso, por lo que esas reglas no cubren todas las escrituras.
+
+![Figura 4.6.4-E3. Componentes de seguimiento](assets/chapter-04/architecture/c4-tracking.png)
+
+*Figura 4.6.4-E3. Componentes de seguimiento.* [Ampliar en SVG](assets/chapter-04/architecture/c4-tracking.svg) · [Fuente PlantUML](assets/chapter-04/architecture/c4-tracking.puml).
+
+#### Bóveda en la API
+
+Escrow aprovisiona S/ 500 de demostración cuando el perfil nuevo contiene empresa o RUC y todavía carece de billetera. Al recibir `EvidenceReleasedIntegrationEvent` intenta acreditar S/ 250 al comerciante del acuerdo. Un destinatario o una billetera ausente queda registrado. La liberación y la acreditación se deben comprobar por separado.
+
+![Figura 4.6.4-E4. Componentes de bóveda](assets/chapter-04/architecture/c4-escrow.png)
+
+*Figura 4.6.4-E4. Componentes de bóveda.* [Ampliar en SVG](assets/chapter-04/architecture/c4-escrow.svg) · [Fuente PlantUML](assets/chapter-04/architecture/c4-escrow.puml).
+
+#### Clima en la API
+
+`AlertsController` toma el username autenticado. `ExternalProfileService` resuelve el perfil por correo y `ExternalParcelService` busca sus parcelas. Sin perfil se devuelve un error, y con un perfil sin ubicaciones elegibles se devuelve una lista vacía. Open-Meteo interviene cuando hay coordenadas.
+
+![Figura 4.6.4-E5. Componentes de clima](assets/chapter-04/architecture/c4-alerts.png)
+
+*Figura 4.6.4-E5. Componentes de clima.* [Ampliar en SVG](assets/chapter-04/architecture/c4-alerts.svg) · [Fuente PlantUML](assets/chapter-04/architecture/c4-alerts.puml).
+
+#### Perfiles en la API
+
+Profiles reúne el agregado y sus reglas de identidad. Expone creación, consulta, edición y `/profiles/me`. `CurrentAccountService` lee el contexto de seguridad. La creación de un perfil nuevo publica `ProfileCreatedEvent`, que se traduce a `ProfileCreatedIntegrationEvent`.
+
+![Figura 4.6.4-E6. Componentes de perfiles](assets/chapter-04/architecture/c4-shared-profiles.png)
+
+*Figura 4.6.4-E6. Componentes de perfiles.* [Ampliar en SVG](assets/chapter-04/architecture/c4-shared-profiles.svg) · [Fuente PlantUML](assets/chapter-04/architecture/c4-shared-profiles.puml).
+
+#### Identidad y acceso en la API
+
+IAM administra los usuarios y roles. BCrypt verifica credenciales y JWT identifica las peticiones posteriores. Crear una cuenta y crear un perfil son dos operaciones REST independientes.
+
+![Figura 4.6.4-E7. Componentes de IAM](assets/chapter-04/architecture/c4-iam.png)
+
+*Figura 4.6.4-E7. Componentes de IAM.* [Ampliar en SVG](assets/chapter-04/architecture/c4-iam.svg) · [Fuente PlantUML](assets/chapter-04/architecture/c4-iam.puml).
+
+#### Soporte transversal
+
+Shared aporta los tipos de resultado, el publicador de eventos, el manejo de errores HTTP y las bases de persistencia. Profiles conserva su propio modelo y repositorio.
+
+![Figura 4.6.4-F. Dependencias transversales de Shared](assets/chapter-04/architecture/c4-shared.png)
+
+*Figura 4.6.4-F. Dependencias transversales de Shared.* [Ampliar en SVG](assets/chapter-04/architecture/c4-shared.svg) · [Fuente PlantUML](assets/chapter-04/architecture/c4-shared.puml).
 
 ## 4.7. Software Object-Oriented Design
 
-Las figuras de clases corresponden a la API Java. Los agregados agrupan los datos del negocio; los value objects expresan conceptos como una firma, una tarjeta enmascarada o el cronograma de campaña. Las entidades JPA y los assemblers mantienen el almacenamiento separado del modelo de dominio. Angular se documenta en la figura 4.6.4-B.
+El diseño parte de las entidades y las reglas que representan el trabajo agrícola, como la parcela, el acuerdo y la evidencia. La capa de aplicación coordina las operaciones, las interfaces reciben las solicitudes y la infraestructura conecta el modelo con HTTP y la base de datos. En Angular, las pantallas delegan en los stores y los servicios adaptan los datos de la API.
+
+Las figuras cubren los contextos del backend y los módulos correspondientes de Angular. IAM y Profiles comparten servicios del módulo `shared` únicamente en la webapp. La visibilidad se indica con `+` público, `-` privado y `#` protegido. Las dependencias y multiplicidades describen los miembros relevantes del recorrido. La landing es una página con funciones JavaScript y se detalla en 4.6.4-C.
 
 ### 4.7.1. Class Diagrams
 
+Los diagramas de clases muestran las entidades, sus relaciones y las operaciones que intervienen en la gestión de parcelas, acuerdos, custodia, evidencias, perfiles y alertas. La descripción distingue el modelo del backend de sus componentes correspondientes en Angular.
+
 #### Gestión de parcelas
 
-Parcel reúne ubicación, área, costo, cronograma, cultivos e imágenes. En el ZIP, ParcelLocation y CampaignCost encapsulan texto; todavía no constituyen un servicio de geolocalización ni un monto monetario transaccional.
+**Backend.** `Parcel` conserva el cronograma de campaña y el estado de la parcela. Una edición entra por `ParcelsController`, pasa a `ParcelCommandService` y se persiste a través del puerto `ParcelRepository`. La transición `markInProduction()` asigna `in_production` y la solicita el manejador de parcelas cuando recibe la notificación de acuerdo firmado.
 
-![Figura 4.7.1-A. Clases de gestión de parcelas](assets/chapter-04/architecture/09-classes-plots.png)
+![Figura 4.7.1-A1. Parcelas en Spring](assets/chapter-04/architecture/09-classes-plots.png)
 
-*Figura 4.7.1-A. Clases de gestión de parcelas.* <a href="assets/chapter-04/architecture/09-classes-plots.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/09-classes-plots.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.7.1-A1. Parcelas en Spring.* [Ampliar en SVG](assets/chapter-04/architecture/09-classes-plots.svg) · [Fuente PlantUML](assets/chapter-04/architecture/09-classes-plots.puml).
+
+**Webapp.** La entidad `Parcel` representa el lote que consulta el agricultor o el comerciante. `ParcelBoard` observa la colección del `ParcelStore` y delega en él el borrado. `ParcelApi` y `ParcelsApiEndpoint` transportan las operaciones HTTP, mientras que `ParcelAssembler` convierte la respuesta en objetos del dominio. El estado de una parcela se expresa con una unión de literales en TypeScript.
+
+![Figura 4.7.1-A2. Parcelas en Angular](assets/chapter-04/architecture/web-classes-parcels.png)
+
+*Figura 4.7.1-A2. Parcelas en Angular.* [Ampliar en SVG](assets/chapter-04/architecture/web-classes-parcels.svg) · [Fuente PlantUML](assets/chapter-04/architecture/web-classes-parcels.puml).
 
 #### Acuerdos de temporada
 
-Agreement relaciona una Parcel con un comerciante mediante identificadores y encapsula las firmas en ContractSignatures. Si ambas están completas, onFullySigned() publica AgreementFullySignedEvent. La API no conserva una reserva, una versión de cláusulas, un PDF ni una confirmación de pago.
+**Backend.** `Agreement` concentra las dos aceptaciones en `ContractSignatures`. Al guardar, `AgreementRepositoryImpl` compara el estado previo con el nuevo. Cuando el acuerdo pasa a estar firmado por ambas partes, invoca `onFullySigned()`, que registra `AgreementFullySignedEvent`; el publicador lo despacha y la capa de aplicación lo traduce en un evento de integración para Parcelas. Este cambio de estado puede ocurrir sin confirmar un abono.
 
-![Figura 4.7.1-B. Clases de acuerdos](assets/chapter-04/architecture/10-classes-contracts.png)
+![Figura 4.7.1-B1. Acuerdos en Spring](assets/chapter-04/architecture/10-classes-contracts.png)
 
-*Figura 4.7.1-B. Clases de acuerdos.* <a href="assets/chapter-04/architecture/10-classes-contracts.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/10-classes-contracts.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.7.1-B1. Acuerdos en Spring.* [Ampliar en SVG](assets/chapter-04/architecture/10-classes-contracts.svg) · [Fuente PlantUML](assets/chapter-04/architecture/10-classes-contracts.puml).
+
+**Webapp.** `Agreement` guarda la parcela y los indicadores de firma del comerciante y del agricultor. `ContractSign` solicita el registro de la firma al `AgreementStore`. Para registrar la del agricultor, el store comprueba que exista la del comerciante. `AgreementApi` guarda el acuerdo y `ParcelRefApi` recupera los datos de parcela que necesita esta pantalla.
+
+![Figura 4.7.1-B2. Acuerdos en Angular](assets/chapter-04/architecture/web-classes-agreements.png)
+
+*Figura 4.7.1-B2. Acuerdos en Angular.* [Ampliar en SVG](assets/chapter-04/architecture/web-classes-agreements.svg) · [Fuente PlantUML](assets/chapter-04/architecture/web-classes-agreements.puml).
 
 #### Bóveda de demostración
 
-Wallet asocia un perfil con PaymentCard y MoneyCents. PaymentCard guarda holder, number, cvv, last4, expiry y brand; WalletResource expone número y CVV, y last4 se deriva del número. No hay un libro de movimientos ni un proveedor de pagos conectado.
+**Backend.** `Wallet.provision` crea la billetera con tarjeta enmascarada y saldo inicial. `Wallet.credit` devuelve una billetera con el monto incrementado. `WalletCommandServiceImpl` persiste el resultado. El ensamblador de persistencia escribe valores nulos en las columnas `card_number` y `cvv`.
 
-![Figura 4.7.1-C. Clases de wallets de demostración](assets/chapter-04/architecture/11-classes-payments.png)
+![Figura 4.7.1-C1. Bóveda en Spring](assets/chapter-04/architecture/11-classes-payments.png)
 
-*Figura 4.7.1-C. Clases de wallets de demostración.* <a href="assets/chapter-04/architecture/11-classes-payments.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/11-classes-payments.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.7.1-C1. Bóveda en Spring.* [Ampliar en SVG](assets/chapter-04/architecture/11-classes-payments.svg) · [Fuente PlantUML](assets/chapter-04/architecture/11-classes-payments.puml).
 
-#### Evidencias y clima
+**Webapp.** `EscrowStore.release` localiza la evidencia verificada. `EscrowLookupApi.updateEvidence` hace un POST a `/evidence/{id}/release` y comunica el resultado a `EscrowBoard`. Las lecturas de billetera provienen de `/wallets`.
 
-MilestoneEvidence relaciona una parcela con un número de hito del 1 al 4, un estado, notas y archivo. El estado pertenece al modelo, pero el servidor aún no exige pasar de review a verified y luego a accepted. ClimateReading se calcula al consultar un pronóstico y no se persiste.
+![Figura 4.7.1-C2. Bóveda en Angular](assets/chapter-04/architecture/web-classes-escrow.png)
 
-![Figura 4.7.1-D. Clases de evidencias y consulta climática](assets/chapter-04/architecture/12-classes-monitoring.png)
+*Figura 4.7.1-C2. Bóveda en Angular.* [Ampliar en SVG](assets/chapter-04/architecture/web-classes-escrow.svg) · [Fuente PlantUML](assets/chapter-04/architecture/web-classes-escrow.puml).
 
-*Figura 4.7.1-D. Clases de evidencias y consulta climática.* <a href="assets/chapter-04/architecture/12-classes-monitoring.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/12-classes-monitoring.svg" style="text-decoration: none;">SVG</a>.
+#### Evidencias por hito
+
+**Backend.** `MilestoneEvidence` vincula parcela, acuerdo e hito del 1 al 4. `withStatus` conserva los datos y registra el evento de verificación o liberación. `EvidenceRepositoryImpl` guarda el nuevo estado y publica los eventos del agregado. Un guardado genérico sigue un camino distinto.
+
+![Figura 4.7.1-D1. Seguimiento en Spring](assets/chapter-04/architecture/12-classes-monitoring.png)
+
+*Figura 4.7.1-D1. Seguimiento en Spring.* [Ampliar en SVG](assets/chapter-04/architecture/12-classes-monitoring.svg) · [Fuente PlantUML](assets/chapter-04/architecture/12-classes-monitoring.puml).
+
+**Webapp.** `MilestoneEvidence` reúne la identificación de la parcela, el número de hito, el archivo y el estado de revisión. `EvidenceForm` presenta la evidencia y `EvidenceReview` confirma el hito mediante `EvidenceStore`. `EvidenceApi` se encarga del registro o actualización. `EvidenceLookupApi` consulta las parcelas y los acuerdos que el formulario necesita como referencia.
+
+![Figura 4.7.1-D2. Seguimiento en Angular](assets/chapter-04/architecture/web-classes-tracking.png)
+
+*Figura 4.7.1-D2. Seguimiento en Angular.* [Ampliar en SVG](assets/chapter-04/architecture/web-classes-tracking.svg) · [Fuente PlantUML](assets/chapter-04/architecture/web-classes-tracking.puml).
 
 #### Perfiles compartidos
 
-Profile encapsula EmailAddress y CompanyDetails. La API permite consultar y actualizar perfiles; el alta interna del repositorio no tiene un endpoint público de registro. No hay gestión de credenciales en iam.
+**Backend.** `profiles` contiene `Profile`, los objetos de valor y las reglas de identidad. `ProfileRepositoryImpl` detecta el alta, guarda la entidad y publica el evento del agregado. La cuenta de acceso pertenece a IAM y el correo permite buscar su perfil.
 
-![Figura 4.7.1-E. Clases de perfiles compartidos](assets/chapter-04/architecture/08-classes-users.png)
+![Figura 4.7.1-E1. Perfiles en Spring](assets/chapter-04/architecture/08-classes-users.png)
 
-*Figura 4.7.1-E. Clases de perfiles compartidos.* <a href="assets/chapter-04/architecture/08-classes-users.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/08-classes-users.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.7.1-E1. Perfiles en Spring.* [Ampliar en SVG](assets/chapter-04/architecture/08-classes-users.svg) · [Fuente PlantUML](assets/chapter-04/architecture/08-classes-users.puml).
+
+**Webapp.** `Login` usa `UserApi.signIn` y guarda la sesión autenticada. `ProfileStore` usa `ProfileApi` para cargar el perfil propio y el directorio. El registro encadena alta, login y creación de perfil. Una operación ya completada puede subsistir si falla la siguiente.
+
+![Figura 4.7.1-E2. Perfiles en Angular](assets/chapter-04/architecture/web-classes-profiles.png)
+
+*Figura 4.7.1-E2. Perfiles en Angular.* [Ampliar en SVG](assets/chapter-04/architecture/web-classes-profiles.svg) · [Fuente PlantUML](assets/chapter-04/architecture/web-classes-profiles.puml).
+
+#### Alertas climáticas
+
+**Backend.** `ClimateReading` usa las mediciones del pronóstico para calcular las alertas de una parcela. `AlertsController` delega la lectura en `ClimateQueryServiceImpl`, que obtiene las ubicaciones a través de `ParcelsContextFacade` y pide los pronósticos mediante `WeatherForecastService`. El adaptador de Open-Meteo los consulta por HTTP y el controlador devuelve los resultados al cliente. Este flujo se resuelve en la consulta, sin una tabla de clima.
+
+![Figura 4.7.1-F1. Clima en Spring](assets/chapter-04/architecture/12b-classes-alerts.png)
+
+*Figura 4.7.1-F1. Clima en Spring.* [Ampliar en SVG](assets/chapter-04/architecture/12b-classes-alerts.svg) · [Fuente PlantUML](assets/chapter-04/architecture/12b-classes-alerts.puml).
+
+**Webapp.** `ClimateStore` carga las lecturas mediante `AlertsApi.getReadings` cuando hay token. `ClimateBoard` permite seleccionar la parcela. La clase `WeatherApi` sigue en el repositorio, pero el store de esta pantalla consume la API Spring.
+
+![Figura 4.7.1-F2. Clima en Angular](assets/chapter-04/architecture/web-classes-alerts.png)
+
+*Figura 4.7.1-F2. Clima en Angular.* [Ampliar en SVG](assets/chapter-04/architecture/web-classes-alerts.svg) · [Fuente PlantUML](assets/chapter-04/architecture/web-classes-alerts.puml).
+
+#### Identidad y autenticación
+
+`User` agrupa los roles. El servicio de registro resuelve los roles, aplica BCrypt y persiste la cuenta. `TokensController` pide el token y busca el perfil opcional por username. El filtro de las peticiones siguientes carga las autoridades desde la cuenta.
+
+![Figura 4.7.1-G. Clases de cuentas, roles y autenticación](assets/chapter-04/architecture/classes-iam.png)
+
+*Figura 4.7.1-G. Clases de cuentas, roles y autenticación.* [Ampliar en SVG](assets/chapter-04/architecture/classes-iam.svg) · [Fuente PlantUML](assets/chapter-04/architecture/classes-iam.puml).
+
+![Figura 4.7.1-H. Adaptadores de seguridad de IAM](assets/chapter-04/architecture/classes-iam-security.png)
+
+*Figura 4.7.1-H. Validación del token y recuperación de autoridades.* [Ampliar en SVG](assets/chapter-04/architecture/classes-iam-security.svg) · [Fuente PlantUML](assets/chapter-04/architecture/classes-iam-security.puml).
+
+![Figura 4.7.1-I. Recursos REST y fachada de IAM](assets/chapter-04/architecture/classes-iam-contracts.png)
+
+*Figura 4.7.1-I. Los recursos que entran y salen de cada controlador IAM.* [Ampliar en SVG](assets/chapter-04/architecture/classes-iam-contracts.svg) · [Fuente PlantUML](assets/chapter-04/architecture/classes-iam-contracts.puml).
 
 ## 4.8. Database Design
 
-La API Java usa **MySQL**, con entidades de persistencia para parcels, agreements, wallets, evidence y profiles. Se contrastaron las anotaciones JPA con los metadatos del esquema de una instancia de prueba MySQL 8.4. El mock conserva colecciones JSON y no usa este esquema.
+La persistencia de Allpatek se describe a partir del mapeo JPA de la revisión `82e8832`, que reúne ocho tablas. IAM incorpora `users`, `roles` y `user_roles`; Profiles vincula la cuenta por coincidencia de correo y Seguimiento conserva la referencia opcional `evidences.agreement_id`. Las lecturas climáticas se calculan cuando se consultan.
 
 ### 4.8.1. Database Diagrams
 
-**Lectura.** PK identifica la fila; UQ indica un valor único; el asterisco indica NOT NULL. Las flechas discontinuas representan referencias por identificador. El esquema local inspeccionado **no declara claves foráneas** entre estas tablas. Se muestran de forma abreviada las tablas que solo aparecen como referencia.
+Los diagramas distinguen las claves primarias (`PK`), las restricciones de unicidad (`UQ`) y las relaciones entre datos. La pata de cuervo representa muchos registros, el círculo permite cero y la barra indica uno. Las líneas continuas muestran la asociación JPA de IAM mediante `user_roles`; las discontinuas representan búsquedas por correo o identificadores escalares sin claves foráneas declaradas entre contextos. El modelo se obtuvo del código y de su estrategia de nombres.
 
-![Figura 4.8.1-A. Tabla parcels y referencia a su propietario](assets/chapter-04/architecture/14-database-plots.png)
+![Figura 4.8.1. Relaciones entre las ocho tablas del modelo MySQL](assets/chapter-04/architecture/20-database-overview.png)
 
-*Figura 4.8.1-A. Tabla parcels y referencia a su propietario.* <a href="assets/chapter-04/architecture/14-database-plots.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/14-database-plots.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.8.1. Relaciones entre las ocho tablas del modelo MySQL.* [Ampliar en SVG](assets/chapter-04/architecture/20-database-overview.svg) · [Fuente PlantUML](assets/chapter-04/architecture/20-database-overview.puml).
 
-![Figura 4.8.1-B. Tabla agreements y referencias a parcela y comerciante](assets/chapter-04/architecture/15-database-contracts.png)
+Una parcela guarda el identificador del propietario. Un perfil puede estar asociado a varias parcelas. Las listas de cultivos e imágenes se serializan como texto JSON.
 
-*Figura 4.8.1-B. Tabla agreements y referencias a parcela y comerciante.* <a href="assets/chapter-04/architecture/15-database-contracts.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/15-database-contracts.svg" style="text-decoration: none;">SVG</a>.
+![Figura 4.8.1-A. Tabla parcels y su propietario](assets/chapter-04/architecture/14-database-plots.png)
 
-![Figura 4.8.1-C. Tabla wallets y referencia al perfil](assets/chapter-04/architecture/16-database-payments.png)
+*Figura 4.8.1-A. Tabla parcels y su propietario.* [Ampliar en SVG](assets/chapter-04/architecture/14-database-plots.svg) · [Fuente PlantUML](assets/chapter-04/architecture/14-database-plots.puml).
 
-*Figura 4.8.1-C. Tabla wallets y referencia al perfil.* <a href="assets/chapter-04/architecture/16-database-payments.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/16-database-payments.svg" style="text-decoration: none;">SVG</a>.
+Cada acuerdo guarda una referencia de parcela obligatoria y una referencia de comerciante opcional. Las aceptaciones se conservan en el mismo registro.
 
-![Figura 4.8.1-D. Tabla evidence y referencia a parcela](assets/chapter-04/architecture/17-database-monitoring.png)
+![Figura 4.8.1-B. Tabla agreements, parcela y comerciante](assets/chapter-04/architecture/15-database-contracts.png)
 
-*Figura 4.8.1-D. Tabla evidence y referencia a parcela.* <a href="assets/chapter-04/architecture/17-database-monitoring.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/17-database-monitoring.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.8.1-B. Tabla agreements, parcela y comerciante.* [Ampliar en SVG](assets/chapter-04/architecture/15-database-contracts.svg) · [Fuente PlantUML](assets/chapter-04/architecture/15-database-contracts.puml).
+
+El identificador del perfil es obligatorio y carece de restricción de unicidad. Por eso el esquema admite varias billeteras para el mismo perfil.
+
+![Figura 4.8.1-C. Tabla wallets y perfil](assets/chapter-04/architecture/16-database-payments.png)
+
+*Figura 4.8.1-C. Tabla wallets y perfil.* [Ampliar en SVG](assets/chapter-04/architecture/16-database-payments.svg) · [Fuente PlantUML](assets/chapter-04/architecture/16-database-payments.puml).
+
+Cada evidencia conserva la parcela, la referencia opcional al acuerdo, el número de hito, el estado y los datos del adjunto. Los eventos de verificación y liberación se originan en las transiciones del agregado.
+
+![Figura 4.8.1-D. Tabla evidences y referencias a parcela y acuerdo](assets/chapter-04/architecture/17-database-monitoring.png)
+
+*Figura 4.8.1-D. Tabla evidences y referencias a parcela y acuerdo.* [Ampliar en SVG](assets/chapter-04/architecture/17-database-monitoring.svg) · [Fuente PlantUML](assets/chapter-04/architecture/17-database-monitoring.puml).
+
+El sistema asigna el identificador del perfil. El correo es obligatorio y único. Las tablas que guardan ese identificador como referencia se muestran en la vista general.
 
 ![Figura 4.8.1-E. Tabla profiles y datos de contacto](assets/chapter-04/architecture/13-database-users.png)
 
-*Figura 4.8.1-E. Tabla profiles y datos de contacto.* <a href="assets/chapter-04/architecture/13-database-users.puml" style="text-decoration: none;">Fuente PlantUML</a> · <a href="assets/chapter-04/architecture/13-database-users.svg" style="text-decoration: none;">SVG</a>.
+*Figura 4.8.1-E. Tabla profiles y datos de contacto.* [Ampliar en SVG](assets/chapter-04/architecture/13-database-users.svg) · [Fuente PlantUML](assets/chapter-04/architecture/13-database-users.puml).
 
-evidence es el nombre físico en MySQL (@Table(name = "evidence")); /api/v1/evidence es la ruta HTTP. Las listas de cultivos e imágenes se serializan como texto JSON. Los archivos de evidencia se guardan como texto de imagen y nombre de archivo. wallets persiste card_number y cvv además de last4. No existen tablas de cuentas de acceso, reservas, hitos independientes, transacciones, reseñas ni alertas meteorológicas. Para el diseño objetivo quedan pendientes las restricciones entre registros, la protección de datos y la conservación de archivos al cambiar un estado.
+La estrategia de Hibernate convierte `evidence` en `evidences`. La ruta REST conserva el singular `/api/v1/evidence`. En `wallets`, los campos heredados de tarjeta completa siguen en el mapeo y el ensamblador guarda nulos en ambos. Esta revisión describe el esquema derivado de JPA. El DDL desplegado requiere inspección independiente.
+
+![Figura 4.8.1-F. Cuentas, roles, tabla de unión y vínculo lógico con Profiles](assets/chapter-04/architecture/database-iam.png)
+
+*Figura 4.8.1-F. Cuentas, roles, tabla de unión y vínculo lógico con Profiles.* [Ampliar en SVG](assets/chapter-04/architecture/database-iam.svg) · [Fuente PlantUML](assets/chapter-04/architecture/database-iam.puml).
 
 # Capítulo V: Product Implementation, Validation & Deployment
+
+El desarrollo de Allpatek se organiza en cuatro sprints que avanzan desde la landing page hasta la integración de la aplicación con los servicios del backend. Las evidencias reúnen la configuración del proyecto, los cambios de código, los despliegues y las observaciones obtenidas durante la validación con usuarios.
 
 ## 5.1. Software Configuration Management
 
 
-La gestión de la configuración del software en el proyecto garantiza el control de cambios, asegurando la integridad, trazabilidad y consistencia del código fuente. Asimismo, facilita la coordinación del trabajo en equipo entre las capas de frontend y backend mediante el uso de buenas prácticas de ingeniería de software y el control de versiones alineado a los principios de Domain-Driven Design (DDD). Este enfoque permite estructurar el desarrollo separando responsabilidades según el Lenguaje Ubicuo, los Contextos Delimitados y los modelos de dominio.
+El control de versiones y la configuración de los entornos permiten coordinar los cambios de Allpatek y conservar su trazabilidad. La organización de los repositorios, las convenciones del código y los procedimientos de publicación respaldan el trabajo conjunto del frontend y el backend.
 
 ### 5.1.1. Software Development Environment Configuration
 
-Para respaldar el ciclo de vida de la aplicación, el equipo seleccionó herramientas y entornos que optimizan la comunicación, diseño, desarrollo, despliegue y documentación. Estas soluciones garantizan un flujo de trabajo ágil y escalable sobre una arquitectura desacoplada basada en Angular y Java (Spring Boot) bajo la arquitectura DDD.
-Las herramientas se organizan según las principales actividades del ciclo de vida del software:
+El equipo utiliza herramientas de coordinación, diseño, desarrollo, despliegue y documentación para trabajar sobre los distintos productos de Allpatek. Los entornos de Angular y Java con Spring Boot respaldan la implementación de la aplicación y sus servicios.
 
 ### Project Management y Requirements Management
 
@@ -2218,8 +2574,9 @@ Las herramientas se organizan según las principales actividades del ciclo de vi
 
 ### Product UX/UI Design
 
-* **Figma:** Es la herramienta principal para el diseño de la interfaz de usuario (UI) y la experiencia de usuario (UX). Se emplea para construir wireframes, prototipos interactivos y el sistema de diseño (*Design System*) alineado a los flujos y casos de uso definidos por el dominio en Angular.
-* **Miro:** Se utiliza como pizarra virtual colaborativa para facilitar dinámicas de *Event Storming*, mapeo de contextos delimitados (*Context Mapping*), modelado de flujos de navegación y diagramación conceptual del dominio previa a la implementación.
+- **Figma:** Es la herramienta principal para el diseño de la interfaz de usuario (UI) y la experiencia de usuario (UX). Se emplea para construir wireframes, prototipos interactivos y el sistema de diseño (*Design System*) alineado a los flujos y casos de uso definidos por el dominio en Angular.
+- **Miro:** Se utiliza como pizarra virtual colaborativa para facilitar dinámicas de *Event Storming*, mapeo de contextos delimitados (*Context Mapping*), modelado de flujos de navegación y diagramación conceptual del dominio previa a la implementación.
+- **Adobe (Creative Cloud):** Se emplea para el diseño de la identidad visual de marca, creación de logotipos, iconografía personalizada y edición de recursos gráficos y multimedia utilizados tanto en la plataforma como en el material audiovisual del proyecto.
 
 ### Software Development
 
@@ -2232,14 +2589,16 @@ Las herramientas se organizan según las principales actividades del ciclo de vi
 
 ### Software Deployment
 
-* **GitHub Pages / Vercel / Netlify:** Servicios utilizados para el despliegue y alojamiento de la Landing Page y la aplicación frontend construida en Angular, garantizando un acceso rápido y disponibilidad pública.
-* **Railway / Render:** Plataformas PaaS en la nube utilizadas para el despliegue del entorno backend en Java y la base de datos relacional, permitiendo la exposición de las APIs REST a través de endpoints seguros en producción.
 
+- **GitHub Pages:** Servicio utilizado para el despliegue y alojamiento estático de la Landing Page de Allpatek, garantizando disponibilidad pública y acceso rápido para los visitantes interesados.
+- **Netlify:** Plataforma utilizada para el despliegue continuo y alojamiento de la aplicación web frontend desarrollada en Angular (`allpatek-webapp`), optimizando la entrega de activos y el enrutamiento SPA.
+- **Microsoft Azure:** Servicio en la nube utilizado para el alojamiento y exposición pública del entorno Mock API (`allpatek-platform-mock`), permitiendo validar la integración frontend-backend en etapas tempranas.
+- **Servidor Propio :** Servidor propio administrado con Proxmox y una máquina virtual Linux donde corren el backend en Spring Boot y la base de datos MySQL. Se apoya en Nginx como proxy para publicar los servicios y en  GitHub Actions para automatizar las actualizaciones.
+  
 ### Software Documentation
 
 * **Markdown:** Es el lenguaje de marcado ligero utilizado como estándar para la redacción colaborativa y estructurada de toda la documentación técnica del proyecto, incluyendo la especificación del Lenguaje Ubicuo (*Ubiquitous Language*), informes técnicos, guías del sistema y entregables académicos en el repositorio.
 * **Swagger / Open API:** Herramienta integrada en el backend en Java para la documentación y prueba interactiva de las APIs RESTful expuestas por cada *Bounded Context*. Permite visualizar los endpoints, esquemas de DTOs y probar los servicios directamente desde una interfaz web.
-* **Postman:** Utilizado para la realización de pruebas de integración y validación manual de los servicios REST antes de ser consumidos por la aplicación en Angular.
 
 
 
@@ -2248,13 +2607,13 @@ Las herramientas se organizan según las principales actividades del ciclo de vi
 
 
 
-Para llevar un control claro de los cambios y trabajar en equipo de forma ordenada, utilizamos **Git** para el control de versiones y **GitHub** como plataforma centralizada donde alojamos el código. 
+Git permite registrar los cambios de cada producto y GitHub reúne los repositorios del equipo. La organización de ramas, versiones y mensajes de commit facilita identificar qué se modificó e integrar el trabajo de los integrantes.
 
 Organizamos el proyecto en repositorios independientes según cada producto digital:
 
-* **Landing Page (HTML, CSS y JS):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website" style="text-decoration: none;">Enlace del repositorio</a>
-* **Web Services (Java / Spring Boot):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform" style="text-decoration: none;">Enlace del repositorio</a>
-* **Frontend Web Application (Angular):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp" style="text-decoration: none;">Enlace del repositorio</a>
+* **Landing Page (HTML, CSS y JS):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website">TerraNova/allpatek-website</a>
+* **Web Services (Java / Spring Boot):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">TerraNova/allpatek-platform</a>
+* **Frontend Web Application (Angular):** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp">TerraNova/allpatek-webapp</a>
 
 
 #### Estrategia de Trabajo: GitFlow
@@ -2315,7 +2674,7 @@ Escribimos los mensajes de commit de forma clara y uniforme para que cualquier m
 
 ### 5.1.3. Source Code Style Guide & Conventions
 
-Para garantizar la mantenibilidad, legibilidad y consistencia del código a lo largo del proyecto, el equipo adopta estándares de desarrollo y guías de estilo reconocidas por la industria para cada uno de los lenguajes utilizados. Toda la nomenclatura en el código fuente (nombres de variables, clases, métodos, funciones, interfaces, componentes, archivos y comentarios) se escribe exclusivamente en **inglés**.
+Las convenciones del código establecen una forma común de nombrar y organizar los componentes de Allpatek. Las variables, clases, métodos, funciones, interfaces, componentes, archivos y comentarios se escriben en **inglés**, con criterios específicos para cada lenguaje y tecnología.
 
 
 
@@ -2380,7 +2739,7 @@ Se adoptan la **Google Java Style Guide** y los estándares recomendados en **Sp
 
 ### 5.1.4. Software Deployment Configuration
 
-En esta sección el equipo especifica la configuración del despliegue de la solución, incluyendo los procedimientos necesarios para que, a partir de los repositorios de código fuente, se pueda realizar la publicación exitosa de los productos digitales que componen el sistema: Landing Page, Frontend Web Application y Web Services (Backend) junto con su Base de Datos.
+La configuración de despliegue describe cómo se publican la landing page, la aplicación Angular y los servicios del backend con su base de datos. Los procedimientos relacionan el código de los repositorios con los recursos y parámetros necesarios en cada entorno.
 
 La solución se encuentra estructurada bajo una arquitectura desacoplada, donde cada componente es desplegado de manera independiente utilizando plataformas especializadas en la nube, lo que permite mejorar la escalabilidad, disponibilidad y mantenimiento del sistema.
 
@@ -2418,7 +2777,7 @@ La Landing Page es una solución web estática desarrollada con HTML, CSS y Java
 2. **Conectar el repositorio con GitHub**
     ```bash
     git branch -M main
-    git remote add origin <a href="https://github.com/TuOrganizacion/landing-page.git" style="text-decoration: none;">https://github.com/TuOrganizacion/landing-page.git</a>
+    git remote add origin <a href="https://github.com/TuOrganizacion/landing-page.git">https://github.com/TuOrganizacion/landing-page.git</a>
     git push -u origin main
     ```
 3. **Configurar GitHub Pages**
@@ -2428,7 +2787,7 @@ La Landing Page es una solución web estática desarrollada con HTML, CSS y Java
         * **Source:** Deploy from a branch
         * **Branch:** main
         * **Folder:** / (root)
-    * **Resultado público:** <a href="https://TuOrganizacion.github.io/landing-page/" style="text-decoration: none;">https://TuOrganizacion.github.io/landing-page/</a>
+    * **Resultado público:** <a href="https://TuOrganizacion.github.io/landing-page/">Sitio de ejemplo</a>
 
 
 
@@ -2445,7 +2804,7 @@ El frontend está desarrollado con Angular y se despliega en Netlify mediante in
     git push origin main
     ```
 2. **Configurar en Netlify**
-    * Acceder a: <a href="https://www.netlify.com/" style="text-decoration: none;">https://www.netlify.com/</a>
+    * Acceder a: <a href="https://www.netlify.com/">Netlify</a>
     * Seleccionar **Add new site** → **Import an existing project**.
     * Conectar con la cuenta de GitHub.
     * Seleccionar el repositorio correspondiente al frontend en Angular.
@@ -2477,7 +2836,7 @@ Configurar DATABASE_URL con el host de MySQL, DATABASE_PORT, DATABASE_NAME, DATA
 
 1. Preparar Java 27 y el Maven Wrapper. Compilar con ./mvnw clean package con las dependencias y una instancia MySQL de prueba configurada para el test de arranque; ejecutar el JAR con java -jar <archivo.jar>.
 2. Para un entorno publicado, configurar SPRING_PROFILES_ACTIVE=prod y PORT, aplicar el esquema en MySQL y cargar datos de prueba.
-3. Antes de conectar Angular, permitir su origen HTTPS en CORS y ajustar el servidor de Swagger, configurado en el ZIP como <a href="http://localhost:8090" style="text-decoration: none;">http://localhost:8090</a>.
+3. Antes de conectar Angular, permitir su origen HTTPS en CORS y ajustar el servidor de Swagger, configurado en el ZIP como <a href="http://localhost:8090">API local</a>.
 4. Comprobar /health, OpenAPI y una operación persistente. /health informa que la aplicación responde; la prueba de parcelas comprueba además la base.
 
 #### 6. Integración y evidencia
@@ -2491,12 +2850,22 @@ La landing enlaza la SPA. Los entornos Angular revisados apuntan al mock: JSON S
 - Conservar las URLs públicas, la versión desplegada y la evidencia de ejecución en 5.2.3.7 cuando estén verificadas.
 
 ## 5.2. Landing Page, Services & Applications Implementation
+
+La implementación de Allpatek avanza desde la presentación pública del servicio hasta la gestión de parcelas, acuerdos, evidencias, pagos de demostración y clima. Los sprints reúnen la planificación, las tareas y las evidencias de desarrollo, ejecución y despliegue de cada iteración.
+
+| Sprint | Producto documentado | Backlog y tablero | Evidencia de ejecución | Colaboración |
+| :---: | :--- | :--- | :--- | :--- |
+| 1 | Landing Page | [Sprint Backlog 1](#5213-sprint-backlog-1) | [Sprint Review](#5215-execution-evidence-for-sprint-review) | [GitHub Insights](#5218-team-collaboration-insights-during-sprint) |
+| 2 | Aplicación web y Fake API | [Sprint Backlog 2](#5223-sprint-backlog-2) | [Sprint Review](#5225-execution-evidence-for-sprint-review) | [GitHub Insights](#5228-team-collaboration-insights-during-sprint) |
+| 3 | Web Services | [Sprint Backlog 3](#5233-sprint-backlog-3) | [Sprint Review](#5235-execution-evidence-for-sprint-review) | [GitHub Insights](#5238-team-collaboration-insights-during-sprint) |
+
 ### 5.2.1. Sprint 1
 
-El Sprint 1 se enfocó en el desarrollo e implementación de la Landing Page de Allpatek, la cual constituye el primer punto de contacto con los usuarios potenciales. Su objetivo fue comunicar de manera clara la propuesta de valor del sistema centrada en el modelo Agro-as-a-Service y la agricultura por contrato. Durante este sprint, se integraron las secciones principales (presentación, funcionalidades, beneficios y llamadas a la acción) siguiendo los wireframes del Capítulo IV y priorizando estándares de usabilidad, diseño responsivo y consistencia visual.
+El Sprint 1 se centró en la landing page de Allpatek como primer punto de contacto con agricultores y comerciantes. El trabajo abarcó la presentación de la propuesta de valor, los servicios, los beneficios y los canales de contacto, con adaptación a dispositivos móviles.
 
 #### 5.2.1.1. Sprint Planning 1
 
+La planificación del Sprint 1 definió el trabajo necesario para presentar Allpatek mediante una landing page pública. Los acuerdos del equipo delimitaron las funciones informativas, su distribución y la organización de la entrega.
 
 <table>
   <tr>
@@ -2539,15 +2908,15 @@ El Sprint 1 se enfocó en el desarrollo e implementación de la Landing Page de 
   </tr>
   <tr>
     <td colspan="5">Sprint 1 Goal</td>
-    <td colspan="8"><strong>Our focus is on</strong> presenting ALLPATEK’s guaranteed agricultural production model, fee-by-milestone structure, and service offerings through a responsive static landing page with lead capture capabilities. <strong>We believe it delivers</strong> initial market reach, brand credibility, and clear commercial orientation <strong>to</strong> prospective agricultural producers and grain merchants. <strong>This will be confirmed when</strong> visitors can navigate through all service overview sections, compare commercial plans, and submit a technical proposal request in under 3 steps with zero UI validation errors.</td>
+    <td colspan="8"><strong>Nuestro enfoque está en dar a conocer la propuesta de producción agrícola garantizada de Allpatek y sus planes comerciales. Creemos que esto aporta credibilidad y claridad comercial a agricultores y comerciantes urbanos. Esto se confirmará cuando el 100 % de los visitantes puedan comparar los planes y solicitar una propuesta en menos de 3 pasos.</strong></td>
   </tr>
   <tr>
     <td colspan="5">Sprint 1 Velocity</td>
-    <td colspan="8">30 story points</td>
+    <td colspan="8">34 Story Points</td>
   </tr>
   <tr>
     <td colspan="5">Sum of Story Points</td>
-    <td colspan="8">30 story points</td>
+    <td colspan="8">34 Story Points</td>
   </tr>
 </table>
 
@@ -2557,91 +2926,15 @@ El Sprint 1 se enfocó en el desarrollo e implementación de la Landing Page de 
 
 #### 5.2.1.2. Aspect Leaders and Collaborators
 
+La distribución del trabajo identifica con **L** a quien lidera cada aspecto y con **C** a los integrantes que colaboran en su desarrollo.
 
-<table>
-    <thead>
-      <tr style="background-color: #f2f2f2;">
-        <th style="border: 1px solid #dddddd; padding: 10px;">Team Member</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">GitHub Username</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">Header / Navbar</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">Hero</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">Services</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">How It Works</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">Testimonials</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">Team</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">Contact Form</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">Footer</th>
-        <th style="border: 1px solid #dddddd; padding: 10px;">Plans</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;">Atauje Barreto, Alexander Sebastián</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">Alexander1Alexander2</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-      </tr>
-      <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;">Egocheaga Suyo, Miguel Angel</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">MiguelAngel0107</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-      </tr>
-      <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;">Orellana Rodríguez, Mel Andree</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">melandree8</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-      </tr>
-      <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;">Raymundo Villarroel, Abigail Nadhim</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">AbigailRV</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-      </tr>
-      <tr>
-        <td style="border: 1px solid #dddddd; padding: 8px;">Vera Solsol, Nayely Macarena</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">Macaxprogram29</td>
-       <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">C</td>
-        <td style="border: 1px solid #dddddd; padding: 8px;">L</td>
-      </tr>
-    </tbody>
-  </table>
+| Team Member | GitHub Username | Header / Navbar | Hero | Services | How It Works | Testimonials | Team | Contact Form | Footer | Plans |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | C | C | L | L | C | C | C | C | C |
+| Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | L | L | C | C | C | C | C | C | C |
+| Orellana Rodríguez, Mel Andree | melandree8 | C | C | C | C | C | L | C | C | C |
+| Raymundo Villarroel, Abigail Nadhim | AbigailRV | C | C | C | C | C | C | L | L | C |
+| Vera Solsol, Nayely Macarena | Macaxprogram29 | C | C | C | C | L | C | C | C | L |
 
 
 
@@ -2649,46 +2942,72 @@ El Sprint 1 se enfocó en el desarrollo e implementación de la Landing Page de 
 #### 5.2.1.3. Sprint Backlog 1
 
 
-El **Sprint 1** tuvo como objetivo principal la maquetación, diseño responsivo, lógica de interacción y despliegue público de la **Landing Page estática e informativa de ALLPATEK**, la cual sirve como punto de contacto inicial para comunicar la propuesta de valor del modelo *Agro-as-a-Service* e incentivar la captación de productores agrícolas y compradores.
+El backlog del Sprint 1 reúne las tareas de diseño, maquetación, interacción y despliegue de la landing page. Las historias se orientan a comunicar el modelo Agro-as-a-Service y facilitar el contacto de agricultores y comerciantes interesados.
 
-Para la gestión y control del flujo de trabajo, las tareas se organizaron y monitorearon interactivamente mediante la herramienta de gestión de proyectos **GitHub Projects**.
+Para la gestión y control del flujo de trabajo, las tareas se organizaron y monitorearon mediante **Trello**, en el tablero TerraNova utilizado para el Product Backlog y el Sprint 1.
+
+Historias del Sprint 1 con sus puntos, tomados del Product Backlog (suman 34):
+
+| Story Id | Story Title | Story Points |
+| :---: | :--- | :---: |
+| **US24** | Consultar la propuesta de valor de ALLPATEK | 2 |
+| **US31** | Recorrer las áreas informativas del sitio | 2 |
+| **US38** | Consultar el sitio desde un dispositivo móvil | 3 |
+| **US32** | Conocer los servicios de producción garantizada | 3 |
+| **US40** | Evaluar la protección de fondos antes de comprometer capital | 3 |
+| **US33** | Entender el esquema de pagos por hitos | 2 |
+| **US41** | Entender cómo se garantiza el cobro al productor | 3 |
+| **US34** | Revisar experiencias de comerciantes y productores | 2 |
+| **US35** | Comparar planes de producción según escala | 3 |
+| **US39** | Iniciar una cotización de parcela | 2 |
+| **US36** | Conocer al equipo detrás de la plataforma | 1 |
+| **US25** | Solicitar una propuesta técnica desde el sitio | 3 |
+| **US42** | Envío automático de dossier informativo al solicitar más información | 3 |
+| **US37** | Consultar canales, horarios y datos de atención | 2 |
+| **Total** | | **34** |
 
 #### Tablero de Control del Sprint 1 (Sprint Board)
 
 <p align="center">
-  <img src="assets/chapter-05/trello-sprint-01.png" alt="Sprint 1 Board - ALLPATEK" width="850" />
+  <a href="assets/chapter-05/trello-sprint-01.png">
+    <img src="assets/chapter-05/trello-sprint-01.png" alt="Tablero TerraNova del Sprint 1 en Trello, con las columnas To Do, In Progress, In Review y Done" width="900" />
+  </a>
 </p>
 
-* **Figura 5.2.1.3.1.** *Captura del tablero del Sprint 1 en la herramienta de control mostrando el estado de desarrollo.*
+* **Figura 5.2.1.3.1.** Captura histórica del tablero del Sprint 1 en Trello. Se conservan las columnas y tarjetas originales; seleccionar la imagen permite ampliar su contenido.
 
-* **URL Pública del Board del Sprint 1:** <a href="https://trello.com/invite/b/6aa216c035a4a46c6bd2f3f0/ATTI885bbe2f06b7915f27146102eb51b6dfDBBD1DE6/terranova" style="text-decoration: none;">Enlace de Trello Sprint 1</a>
+* **URL del Board del Sprint 1:** <a href="https://trello.com/b/A0csigUo/terranova">Trello – Sprint 1</a>
 
 
 ### Tabla de Control de Estado del Sprint Backlog 1
 
-A continuación se detalla la descomposición de las Historias de Usuario de la Landing Page asignadas al Sprint 1 en sus respectivas tareas técnicas (*Engineering Tasks / Work-items*), distribuidas según las componentes de la interfaz, lógica de validación e integración con n8n para la captura de solicitudes:
+A continuación se detalla la descomposición de las Historias de Usuario de la Landing Page asignadas al Sprint 1 en sus respectivas tareas técnicas (*Engineering Tasks / Work-items*), distribuidas según los componentes de la interfaz, lógica de validación e integración con n8n para la captura de solicitudes:
 
 | Sprint | User Story ID | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Sprint 1** | **US24** | **T001** | Inicialización del repositorio y estructura base | Configurar el repositorio oficial, convención de commits y estructura de carpetas HTML/CSS/JS inicial. | 3 | Mel Andree | Done |
-| **Sprint 1** | **US31** | **T002** | Maquetación HTML del Header y Navbar | Construir la estructura semántica en HTML5 del logo, menú de navegación principal y contenedor superior. | 4 | Miguel Angel | Done |
-| **Sprint 1** | **US38** | **T003** | Estilos CSS y responsive design para Header/Navbar | Aplicar paleta de colores, tipografía y adaptabilidad móvil para el menú desplegable y navegación. | 4 | Miguel Angel | Done |
-| **Sprint 1** | **US24** | **T004** | Maquetación HTML de la sección Hero | Construir la estructura semántica del Hero Section con propuesta de valor y botones CTA. | 4 | Miguel Angel | Done |
-| **Sprint 1** | **US24** | **T005** | Estilos CSS y métricas clave para la sección Hero | Diseñar el estilo visual de la sección principal, fondo responsivo e insignias de métricas clave. | 4 | Miguel Angel | Done |
-| **Sprint 1** | **US32** | **T006** | Maquetación HTML de la sección Servicios | Crear la estructura de cuadrícula para las tarjetas explicativas del modelo de custodia financiera Escrow. | 4 | Alexander Sebastián | Done |
-| **Sprint 1** | **US40** | **T007** | Estilos CSS para el grid de Servicios | Aplicar sombras, bordes y estilos de contraste visual para las tarjetas de servicios de la plataforma. | 4 | Alexander Sebastián | Done |
-| **Sprint 1** | **US33** | **T008** | Maquetación HTML de la sección Hitos / Cómo Funciona | Construir la secuencia del flujo de trabajo por hitos y desembolsos progresivos. | 4 | Alexander Sebastián | Done |
-| **Sprint 1** | **US41** | **T009** | Estilos CSS para la línea de tiempo de Hitos | Diseñar la línea de tiempo visual y los conectores gráficos entre los pasos del proceso Escrow. | 3 | Alexander Sebastián | Done |
-| **Sprint 1** | **US34** | **T010** | Maquetación HTML y estilos de Testimonios | Diseñar las tarjetas de reseñas y valoraciones de compradores y productores agrícolas. | 4 | Nayely Macarena | Done |
-| **Sprint 1** | **US35** | **T011** | Maquetación HTML de la sección Planes | Estructurar las tarjetas comparativas de planes de producción y suscripción agrícola. | 3 | Nayely Macarena | Done |
-| **Sprint 1** | **US35** | **T012** | Estilos CSS y destacado del plan recomendado | Resaltar el plan principal mediante etiquetas, bordes especiales e indicadores de precio. | 3 | Nayely Macarena | Done |
-| **Sprint 1** | **US36** | **T013** | Maquetación HTML y estilos de la sección Equipo | Estructurar la cuadrícula de perfiles del equipo técnico con sus tarjetas y enlaces. | 3 | Mel Andree | Done |
-| **Sprint 1** | **US25** | **T014** | Maquetación HTML del Formulario de Contacto | Construir los campos de captura para datos de contacto, empresa y requisito de propuesta técnica. | 3 | Abigail Nadhim | Done |
-| **Sprint 1** | **US39** | **T015** | Estilos CSS y lógica JS para validación de formulario | Diseñar estados hover/focus y programar la validación visual en cliente para campos obligatorios. | 4 | Abigail Nadhim | Done |
-| **Sprint 1** | **US42** | **T016** | Consumo del Webhook de n8n desde el Formulario | Implementar la petición asíncrona JS (fetch) para enviar los datos ingresados en el formulario al Webhook de n8n al hacer clic en "Quiero conocer más información". | 5 | Mel Andree | Done |
-| **Sprint 1** | **US42** | **T017** | Configuración del flujo en n8n para envío de correo y dossier | Configurar el workflow en n8n para recibir el webhook de la Landing Page y despachar automáticamente el correo electrónico con la propuesta técnica en PDF. | 6 | Mel Andree | Done |
-| **Sprint 1** | **US37** | **T018** | Maquetación HTML y estilos CSS del Footer | Construir el pie de página en columnas con datos institucionales, enlaces secundarios y copyright. | 3 | Abigail Nadhim | Done |
-| **Sprint 1** | **US38** | **T019** | Optimización responsive y media queries globales | Ajustar estilos globales CSS para adaptar todas las secciones de la Landing Page a pantallas móviles y tabletas. | 4 | Mel Andree | Done |
+| :---: | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
+| Sprint 1 | US24 | T001 | Inicialización del repositorio y estructura base | Configurar el repositorio oficial, convención de commits y la estructura inicial HTML/CSS/JS con carpeta de assets. | 2 | Mel Andree | Done |
+| Sprint 1 | US24 | T002 | Maquetación HTML de la sección Hero | Construir la estructura semántica del Hero con propuesta de valor, CTA y bloque de métricas. | 2 | Miguel Angel | Done |
+| Sprint 1 | US24 | T003 | Estilos CSS y métricas clave del Hero | Aplicar fondo, tipografía, contraste y el grid de insignias (custodia, fraude, hectáreas, ahorro) en desktop y móvil. | 3 | Miguel Angel | Done |
+| Sprint 1 | US31 | T004 | Maquetación HTML del Header y Navbar | Construir logo, menú de anclas (servicios, hitos, testimonios, planes, equipo, contacto) y CTA de acceso. | 2 | Miguel Angel | Done |
+| Sprint 1 | US31 | T005 | Navegación por anclas y estado activo del menú | Implementar desplazamiento suave entre secciones y resaltar el enlace activo según el scroll. | 2 | Miguel Angel | Done |
+| Sprint 1 | US38 | T006 | Menú hamburguesa y estilos del Header | Estilizar paleta, tipografía y menú desplegable en pantallas pequeñas, con cierre al elegir una sección. | 3 | Miguel Angel | Done |
+| Sprint 1 | US38 | T007 | Media queries globales de la Landing Page | Ajustar tipografía, grillas y espaciado de todas las secciones para móvil y tablet, verificando que CTAs y formulario sigan usables. | 4 | Miguel Angel | Done |
+| Sprint 1 | US32 | T008 | Maquetación HTML e iconografía de Servicios | Estructurar las tarjetas de parcela, trazabilidad, custodia Escrow y clima, con iconos SVG y textos por segmento. | 3 | Alexander Sebastián | Done |
+| Sprint 1 | US40 | T009 | Estilos, hover y apilamiento responsive de Servicios | Aplicar contraste, sombras y microinteracciones; apilar las tarjetas en móvil para dejar clara la custodia de fondos. | 4 | Alexander Sebastián | Done |
+| Sprint 1 | US33 | T010 | Maquetación y contenido de Hitos / Cómo funciona | Construir la secuencia de cinco etapas (firma y bloqueo, siembra, desarrollo, cosecha, entrega) con su texto de desembolso. | 3 | Alexander Sebastián | Done |
+| Sprint 1 | US41 | T011 | Línea de tiempo CSS e indicadores móviles | Diseñar conectores, insignias numeradas y el cambio de orientación de la línea de tiempo en móvil. | 4 | Alexander Sebastián | Done |
+| Sprint 1 | US34 | T012 | Maquetación y estilos de Testimonios | Estructurar tarjetas de comerciante y productor con cita, rol y valoración, más el estilo visual de cada reseña. | 4 | Nayely Macarena | Done |
+| Sprint 1 | US35 | T013 | Maquetación HTML de la sección Planes | Estructurar las tarjetas comparativas Básico, Pro y Empresarial con alcance y tarifa. | 3 | Nayely Macarena | Done |
+| Sprint 1 | US35 | T014 | Estilos y destacado del plan recomendado | Resaltar el plan Pro (badge, borde e indicador de precio) y alinear las tres tarjetas en desktop y móvil. | 3 | Nayely Macarena | Done |
+| Sprint 1 | US39 | T015 | CTAs de cotización hacia el formulario | Enlazar los botones del Hero y de cada plan a la sección de contacto para iniciar la solicitud en un paso. | 2 | Nayely Macarena | Done |
+| Sprint 1 | US36 | T016 | Maquetación y estilos de la sección Equipo | Estructurar perfiles con foto, nombre, rol y enlaces, y aplicar el estilo de tarjetas. | 3 | Mel Andree | Done |
+| Sprint 1 | US25 | T017 | Maquetación HTML del formulario de contacto | Construir los campos obligatorios de nombres, apellidos, correo y teléfono, más el contenedor de confirmación. | 3 | Abigail Nadhim | Done |
+| Sprint 1 | US25 | T018 | Estilos y estados visuales del formulario | Diseñar inputs, hover/focus, errores y mensaje de éxito o datos inválidos. | 3 | Abigail Nadhim | Done |
+| Sprint 1 | US25 | T019 | Validación JS de campos obligatorios | Validar en cliente correo, teléfono y vacíos, e impedir el envío si los datos no cumplen el formato. | 3 | Abigail Nadhim | Done |
+| Sprint 1 | US42 | T020 | Consumo del webhook n8n desde el formulario | Enviar por fetch los datos válidos al webhook al pulsar el CTA de solicitud de información. | 4 | Mel Andree | Done |
+| Sprint 1 | US42 | T021 | Flujo n8n de correo y dossier PDF | Configurar el workflow que recibe el webhook y despacha el correo con la propuesta técnica en PDF. | 5 | Mel Andree | Done |
+| Sprint 1 | US37 | T022 | Maquetación y estilos del Footer | Construir columnas de contacto, enlaces rápidos y copyright, con fondo de contraste y apilamiento en móvil. | 4 | Abigail Nadhim | Done |
+| Sprint 1 | US38 | T023 | Despliegue de la Landing en GitHub Pages | Publicar el sitio estático desde la rama principal, verificar HTTPS y comprobar la navegación en desktop y móvil. | 1 | Mel Andree | Done |
 
 
 
@@ -2696,8 +3015,10 @@ A continuación se detalla la descomposición de las Historias de Usuario de la 
 
 #### 5.2.1.4. Development Evidence for Sprint Review
 
+Los commits del Sprint 1 registran la construcción de la landing page y permiten relacionar cada cambio con su repositorio, rama, autoría y fecha de integración.
+
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
-| --- | --- | --- | --- | --- | --- |
+| :---: | :---: | :---: | :--- | :--- | :---: |
 | allpatek-website | main | 3a8eb3fc0a4d5d77f5f11fc5858b905740023dea | feat:implementing the basic structure in html | Set up foundational HTML document with semantic boilerplate elements. | 07/09/2026 |
 | allpatek-website | main | d787382ba7a0d210d9468ed9158274697bbe9545 | feat: basic structure for implementing css | Create initial styles.css file and reset basic layout properties. | 07/09/2026 |
 | allpatek-website | main | 36bc9f66d672055aeb50d9696bccb8a4a899396b | feat: initial script in Javascript | Initialize main.js script file for handling web page interactions. | 07/09/2026 |
@@ -2737,7 +3058,7 @@ A continuación se detalla la descomposición de las Historias de Usuario de la 
 #### 5.2.1.5. Execution Evidence for Sprint Review
 
 
-Durante el desarrollo del **Sprint 1**, el equipo logró implementar y desplegar exitosamente la versión inicial de la **Landing Page de ALLPATEK**, la cual funciona como el primer punto de contacto e interacción con los clientes potenciales (Comercializadores y Agricultores). En esta iteración se completaron e integraron todas las secciones estratégicas planificadas en el Sprint Backlog, asegurando la consistencia del Design System, la adaptabilidad a dispositivos móviles (*Responsive Design*) y el cumplimiento de los estándares de accesibilidad visual y contraste.
+Las capturas y el video muestran la landing page implementada durante el Sprint 1. El recorrido presenta sus secciones informativas, la navegación y la adaptación visual utilizadas para comunicar el servicio a agricultores y comerciantes.
 
 A continuación se presenta la evidencia gráfica con las capturas de las principales secciones implementadas en el entorno público de ejecución:
 
@@ -2770,9 +3091,9 @@ A continuación se presenta la evidencia gráfica con las capturas de las princi
 
 #### Video Demostrativo de Visualización y Navegación
 
-Para profundizar en la revisión de la ejecución de este Sprint, el equipo preparó una presentación en video donde se ilustra y explica en detalle el recorrido interactivo, las transacciones visuales (*smooth scroll*), las animaciones de componentes y la navegación fluida lograda en la Landing Page:
+Para profundizar en la revisión de la ejecución de este Sprint, el equipo preparó una presentación en video donde se ilustra y explica en detalle el recorrido interactivo, las transiciones visuales (*smooth scroll*), las animaciones de componentes y la navegación fluida lograda en la Landing Page:
 
-* **Enlace al Video de Evidencia:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQApudu7-aW0R6zofbarn9-pAd96aUTXm_GwyTKAwac5l90?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7oUJHv" style="text-decoration: none;">Ver Demostración de Navegación del Sprint 1</a>
+* **Enlace al Video de Evidencia:** <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQApudu7-aW0R6zofbarn9-pAd96aUTXm_GwyTKAwac5l90?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7oUJHv">Sprint 1 (Stream)</a>
 * **Duración:** ~03:30 min.
 * **Contenido:** Recorrido por la Landing Page, validación de diseño *responsive* en vista de escritorio y móvil, interacción con botones CTA y prueba de captura del formulario de contacto.
 
@@ -2780,7 +3101,7 @@ Para profundizar en la revisión de la ejecución de este Sprint, el equipo prep
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
 
 
-Durante el **Sprint 1**, el trabajo del equipo se centró de manera exclusiva en el diseño, maquetación, adaptabilidad responsiva y despliegue del sitio web estático para la **Landing Page** de la plataforma **ALLPATEK** (desarrollada con HTML5, CSS3 y JavaScript).
+El Sprint 1 se dedicó a la landing page estática, desarrollada con HTML5, CSS3 y JavaScript. El alcance de servicios de esta iteración se presenta en relación con ese sitio informativo.
 
 Al tratarse de una solución estática e informativa en esta primera iteración, **no se contempló el desarrollo de un backend ni la creación de servicios web RESTful (APIs / endpoints)**. Por lo tanto, no aplica la inclusión de endpoints, contratos de API ni capturas de interacción en Swagger UI para esta entrega.
 
@@ -2789,7 +3110,7 @@ La implementación de los servicios web backend (*RESTful Web Services* en Java 
 
 #### 5.2.1.7. Software Deployment Evidence for Sprint Review
 
-En el Sprint 1 la **Landing Page** de ALLPATEK se publicó en **GitHub Pages**, desde la rama main y la carpeta raíz. GitHub asigna el dominio y el certificado HTTPS.
+La landing page del Sprint 1 se publicó en GitHub Pages desde la rama `main` y la carpeta raíz del repositorio. El servicio proporciona el dominio público y el certificado HTTPS para acceder al sitio.
 
 
 #### 1. Resumen del Proceso de Despliegue en GitHub Pages
@@ -2809,13 +3130,13 @@ Captura del panel de GitHub Pages con el sitio ya publicado:
 #### 3. Enlace Público del Producto Desplegado
 
 | Producto Digital | Entorno / Hosting | Fuente de Despliegue | Estado de Publicación | Dirección URL de Acceso Público |
-| :--- | :--- | :---: | :---: | :--- |
-| **Landing Page** | GitHub Pages | Rama main (/root) | **Active / Live** | <a href="https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-report/" style="text-decoration: none;">https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-report/</a> |
+| :--- | :--- | :--- | :---: | :---: |
+| **Landing Page** | GitHub Pages | Rama main (/root) | **Active / Live** | <a href="https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-report/">Sitio del informe</a> |
 
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
 
-En el Sprint 1 el equipo TerraNova armó la Landing Page estática de ALLPATEK. Cada bloque de la página (header, hero, servicios, cómo funciona, testimonios, equipo, contacto, footer y planes) se hizo en su propia rama feature/* para poder avanzar en paralelo.
+El equipo distribuyó la landing page por bloques de interfaz: navegación, presentación, servicios, proceso, testimonios, equipo, contacto, pie de página y planes. Las ramas `feature/*` permitieron desarrollar esas partes en paralelo y reunirlas en la entrega del Sprint 1.
 
 Los commits siguen Conventional Commits, en inglés. Las ramas se iban integrando a main cuando cada sección quedaba lista.
 
@@ -2824,19 +3145,23 @@ Los commits siguen Conventional Commits, en inglés. Las ramas se iban integrand
 #### 1. Evidencia Analítica de Colaboración en GitHub (Analytics & Contributors)
 
 
-Capturas de Insights / Contributors y Commits del repositorio. Ahí se ve quién committeó, con qué frecuencia y cuánto código sumó cada uno:
+Las capturas de contribuciones y commits registran los aportes de cada integrante al repositorio de la landing page durante el Sprint 1:
 
 <p align="center">
-  <img src="assets/chapter-05/insight-spint-01.png" alt="Analíticos de Colaboración e Insights de GitHub - Sprint 1" width="850" />
+  <a href="assets/chapter-05/insights-04-tb2.png">
+    <img src="assets/chapter-05/insight-spint-01.png" alt="GitHub Contributors de la Landing Page ALLPATEK con las contribuciones de los cinco integrantes" width="900" />
+  </a>
 </p>
 
-* **Figura 5.2.1.8.1.** *Contribuciones por usuario en GitHub Insights durante el Sprint 1.*
+* **Figura 5.2.1.8.1.** Contribuciones por usuario de la Landing Page en el intervalo visible de la captura. La imagen se puede ampliar y el historial se consulta en [GitHub Contributors](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website/graphs/contributors).
 
 <p align="center">
-  <img src="assets/chapter-05/historial_commit.png" alt="Historial y Grafo de Ramas en GitHub" width="850" />
+  <a href="assets/chapter-05/historial_commit.png">
+    <img src="assets/chapter-05/historial_commit.png" alt="Listado de commits e integraciones de las ramas de la Landing Page en GitHub" width="900" />
+  </a>
 </p>
 
-* **Figura 5.2.1.8.2.** *Grafo de ramas y commits en GitHub: una feature por componente, luego merge a la rama de integración.*
+* **Figura 5.2.1.8.2.** Historial de commits e integraciones de la Landing Page. La captura presenta una lista de commits; seleccionar la imagen permite leer los mensajes originales.
 
 
 #### 2. Resumen de Contribuciones por Integrante
@@ -2844,18 +3169,22 @@ Capturas de Insights / Contributors y Commits del repositorio. Ahí se ve quién
 En la siguiente tabla se resumen las actividades y entregables específicos asumidos por cada miembro del equipo durante el desarrollo del producto en este Sprint:
 
 | Integrante del Equipo | Usuario en GitHub | Rol / Producto Asignado | Tareas y Secciones Implementadas |
-| :--- | :--- | :--- | :--- |
-| **Atauje Barreto, Alexander Sebastián** | Alexander1Alexander2 | Developer / Aspect Leader | Maquetación y desarrollo del Header/Navbar, Hero Section y Testimonios. Configuración inicial de la estructura HTML/CSS. |
+| :--- | :---: | :---: | :--- |
+| **Atauje Barreto, Alexander Sebastián** | Alexander1Alexander2 | Developer / Aspect Leader | Desarrollo de Services y How It Works: estructura HTML, tarjetas de servicios, estilos responsivos y línea de tiempo de hitos (T008-T011). |
 | **Egocheaga Suyo, Miguel Angel** | MiguelAngel0107 | Developer / Aspect Leader | Desarrollo de la arquitectura del Capítulo IV y de las secciones Header/Navbar y Hero de la Landing Page, incluyendo estilos responsivos y comportamiento de navegación móvil. |
-| **Orellana Rodríguez, Mel Andree** | melandree8 | Repository Admin / Aspect Leader | Configuración del repositorio, implementación de la sección de Equipo (Team), Planes de Producción y gestión de despliegue en GitHub Pages. |
+| **Orellana Rodríguez, Mel Andree** | melandree8 | Repository Admin / Aspect Leader | Configuración del repositorio, sección Team, integración del webhook y flujo n8n, y despliegue en GitHub Pages (T001, T016, T020-T021 y T023). |
 | **Raymundo Villarroel, Abigail Nadhim** | AbigailRV | Developer / Aspect Leader | Maquetación y desarrollo del Formulario de Contacto/Cotización técnica y la sección del Footer. |
-| **Vera Solsol, Nayely Macarena** | Macaxprogram29 | Developer / Aspect Leader | Desarrollo de la sección de Testimonios y soporte en la adaptabilidad responsive de la barra de navegación. |
+| **Vera Solsol, Nayely Macarena** | Macaxprogram29 | Developer / Aspect Leader | Desarrollo de Testimonios, Planes de Producción y enlaces de cotización hacia el formulario (T012-T015). |
 
 
 
 ### 5.2.2. Sprint 2
+
+El Sprint 2 trasladó la propuesta de Allpatek a una primera aplicación web con gestión de parcelas, acuerdos, evidencias, custodia y clima. El frontend trabajó con una API simulada y con Open-Meteo para consultar los datos meteorológicos.
+
 #### 5.2.2.1. Sprint Planning 2
 
+La planificación del Sprint 2 organizó las tareas de la primera aplicación web y su conexión con la API simulada. La distribución del trabajo consideró las funciones que agricultores y comerciantes utilizan durante una temporada.
 
 <table>
   <tr>
@@ -2898,325 +3227,200 @@ En la siguiente tabla se resumen las actividades y entregables específicos asum
   </tr>
   <tr>
     <td colspan="5">Sprint 2 Goal</td>
-    <td colspan="8">Our focus is on automating contract delivery workflows via n8n and providing real-time crop progress notifications to agricultural investors.<br><br>We believe it delivers transparency, legal assurance, and continuous visibility of agricultural investments to investors and farmers.<br><br>This will be confirmed when 100% of signed agreements automatically generate and deliver PDF contracts to user inboxes within 1 minute, and investors receive real-time status updates in the SPA for every crop milestone updated by farmers.</td>
+    <td colspan="8">Implementar la primera versión de la aplicación web ALLPATEK para agricultores y comerciantes, cubriendo sesión y perfiles, parcelas, acuerdos, custodia de demostración, evidencias por hito y alertas climáticas. El criterio de revisión es recorrer las funcionalidades del Sprint Backlog 2 contra la Fake API y presentar las evidencias de ejecución y despliegue de las secciones 5.2.2.5 y 5.2.2.7.</td>
   </tr>
   <tr>
     <td colspan="5">Sprint 2 Velocity</td>
-    <td colspan="8">32 Story Points</td>
+    <td colspan="8">31 Story Points</td>
   </tr>
   <tr>
     <td colspan="5">Sum of Story Points</td>
-    <td colspan="8">28 Story Points</td>
+    <td colspan="8">31 Story Points</td>
   </tr>
 </table>
 
 
 #### 5.2.2.2. Aspect Leaders and Collaborators
 
+La distribución del trabajo identifica con **L** a quien lidera cada aspecto y con **C** a los integrantes que colaboran en su desarrollo.
 
-
-
-<table>
-  <thead>
-    <tr style="background-color: #f2f2f2;">
-      <th style="border: 1px solid #dddddd; padding: 10px;">Team Member</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">GitHub Username</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">agreements-management</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">alerts-management</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">escrow-payments</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">parcel-management</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">tracking-evidence</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">shared</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Atauje Barreto, Alexander Sebastián</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Alexander1Alexander2</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Egocheaga Suyo, Miguel Angel</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">MiguelAngel0107</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Orellana Rodríguez, Mel Andree</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">melandree8</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Raymundo Villarroel, Abigail Nadhim</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">AbigailRV</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Vera Solsol, Nayely Macarena</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Macaxprogram29</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-    </tr>
-  </tbody>
-</table>
+| Team Member | GitHub Username | agreements-management | alerts-management | escrow-payments | parcel-management | tracking-evidence | shared |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | C | L | C | C | C | C |
+| Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | C | C | L | C | C | C |
+| Orellana Rodríguez, Mel Andree | melandree8 | L | C | C | C | C | L |
+| Raymundo Villarroel, Abigail Nadhim | AbigailRV | C | C | C | L | C | C |
+| Vera Solsol, Nayely Macarena | Macaxprogram29 | C | C | C | C | L | C |
 
 
 
 
 #### 5.2.2.3. Sprint Backlog 2
 
+El backlog del Sprint 2 reúne las tareas de acceso y perfiles, parcelas, contratos, evidencias, pagos de demostración y alertas climáticas. La iteración integra el frontend con la Fake API y utiliza Open-Meteo para obtener el pronóstico.
 
-<table>
-  <thead>
-    <tr style="background-color: #f2f2f2;">
-      <th style="border: 1px solid #dddddd; padding: 10px;">Sprint</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">User Story ID</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">Task ID</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">Task Title</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">Description</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">Estimation (Hours)</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">Assigned To</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US08</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T001</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Interfaz de vista previa de cláusulas del contrato digital</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Maquetar la pantalla Contract Signature desplegando las cláusulas de arrendamiento, plan de pagos e hitos Escrow.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">6</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Orellana Rodríguez, Mel Andree</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US08</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T002</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Componente de firma digital y aceptación de términos</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Implementar el panel lateral de carga de imagen de firma, checkbox de aceptación y botón de envío de contrato.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">5</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Orellana Rodríguez, Mel Andree</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US16</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T003</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Vista de datos personales del perfil de usuario</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Construir la sección Personal Data en User Profile con campos para nombre completo, DNI, teléfono, dirección y correo.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">5</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Orellana Rodríguez, Mel Andree</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US16</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T004</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Vista de información comercial de la empresa</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Desarrollar la sección Commercial Details mostrando razón social de la empresa, RUC y rubro comercial.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">4</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Orellana Rodríguez, Mel Andree</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US04</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T005</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Línea de tiempo para selección de hitos de cultivo</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Diseñar el componente Milestone Timeline con estados habilitados y bloqueados para las 4 etapas del proyecto agrícola.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">6</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Vera Solsol, Nayely Macarena</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US04</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T006</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Formulario de carga de archivos de evidencia fotográfica</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Implementar la zona interactiva de arrastre de archivos (JPG, PNG, PDF) y campo de observaciones para el hito.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">5</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Vera Solsol, Nayely Macarena</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US04</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T007</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Tabla de registro e historial de evidencias enviadas</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Construir la tabla Traceability and Evidence con contadores de evidencias totales, tipo de evidencia y estado de auditoría.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">5</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Vera Solsol, Nayely Macarena</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US05</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T008</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Panel de métricas climáticas en tiempo real</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Diseñar las tarjetas métricas de Climate Alerts mostrando temperatura actual, humedad relativa, precipitación y velocidad del viento.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">6</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Atauje Barreto, Alexander Sebastián</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US05</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T009</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Componente de alertas de riesgo agronómico activo</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Implementar la tarjeta de estado Active Risk Alerts con indicador de nivel de severidad y descripción del evento.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">5</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Atauje Barreto, Alexander Sebastián</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US03</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T010</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Dashboard de saldos en la bóveda de custodia Escrow</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Maquetar la vista Payment Vault desplegando las tarjetas de monto total retenido y avance de porcentaje liberado.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">6</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Egocheaga Suyo, Miguel Angel</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US03</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T011</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Sección de contratos activos y seguimiento de desembolsos por hito</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Construir el panel Active Contract con datos de las partes, parcela vinculada y avance de desbloqueo de fondos de las 4 etapas.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">6</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Egocheaga Suyo, Miguel Angel</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US09</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T012</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Formulario interactivo para vinculación de tarjeta bancaria</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Construir la pantalla Add card con el diseño gráfico de tarjeta de débito/crédito y campos de número, titular, expiración y CVV.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">5</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Egocheaga Suyo, Miguel Angel</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US06</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T013</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Tarjeta interactiva de resumen de parcela agrícola</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Diseñar la tarjeta informativa del lote en My Parcels mostrando imagen, extensión en hectáreas, coordenadas GPS, tipo de suelo y costo.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">6</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Raymundo Villarroel, Abigail Nadhim</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US06</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T014</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Formulario de registro de especificaciones de nueva parcela</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Implementar la pantalla Register New Parcel con campos para nombre, hectáreas, tipo de suelo, costo por campaña y cultivos ideales.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">6</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Raymundo Villarroel, Abigail Nadhim</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;"><strong>Sprint 2</strong></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">US08</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">T015</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Estructura de navegación lateral y selector de idioma en SPA</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Maquetar el menú lateral principal con accesos a módulos, tarjeta de perfil de usuario logueado y selector de idioma EN/ES.</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">5</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Orellana Rodríguez, Mel Andree</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Done</td>
-    </tr>
-  </tbody>
-</table>
+**Historias cubiertas por las tareas del Sprint**
+
+| Story ID | Story Title | Story Points | Tareas del informe |
+| :---: | :--- | :---: | :--- |
+| US01 | Registro de perfil y verificación de identidad | 5 | T001, T002, T003, T004 |
+| US16 | Registro de perfil corporativo y validación fiscal | 3 | T005, T006, T007 |
+| US08 | Aceptación de propuesta y firma de contrato digital Escrow | 3 | T008, T009, T010, T011 |
+| US06 | Publicación y geolocalización de lote agrícola | 3 | T012, T013, T014, T015 |
+| US04 | Registro y carga de evidencias fotográficas por hito | 3 | T016, T017, T018, T019 |
+| US14 | Revisión y observación técnica de evidencias de hito | 3 | T020, T021, T022 |
+| US03 | Aprobación de hito y orden de liberación de fondos | 5 | T023, T024, T025, T026 |
+| US09 | Depósito de fondos iniciales en custodia | 5 | T027, T028, T029 |
+| US05 | Consulta de lecturas y alertas climáticas por parcela | 1 | T030, T031, T032, T033 |
+| **Total** | **9 historias** | **31 SP** | **33 tareas** |
+
+Las estimaciones de las historias corresponden al Product Backlog; US05 conserva un punto en los sprints que incluyen alertas climáticas. Las horas de las tareas se presentan por separado.
+
+**Tablero de Control del Sprint 2 (Sprint Board)**
+
+<p align="center">
+  <a href="assets/chapter-05/trello-sprint-02.png">
+    <img src="assets/chapter-05/trello-sprint-02.png" alt="Tablero Allpatek-Sprint-02 en Trello con las columnas Task, To-Do, In-Progress y Done" width="900" />
+  </a>
+</p>
+
+* **Figura 5.2.2.3.1.** Captura original del tablero Allpatek-Sprint-02, proporcionada para esta revisión. Seleccionar la imagen permite ampliarla.
+
+* **URL pública del Board del Sprint 2:** <a href="https://trello.com/b/wg5hoQwD/allpatek-sprint-02">Trello – Sprint 2</a>
+
+**Estado observado y diferencia de conteo**
+
+| Fuente | Total | Done | En proceso |
+| :--- | :---: | :---: | :---: |
+| Trello, Figura 5.2.2.3.1 | 32 tarjetas | 31 | 1 (T020) |
+| Tabla del informe | 33 tareas | 32 | 1 (T020) |
+
+Task y To-Do muestran cero tarjetas. La diferencia de una tarea entre ambas fuentes se conserva explícitamente: esta vista no permite identificar su correspondencia ni verificar individualmente las 31 tarjetas Done. Las 33 tareas y sus estimaciones permanecen documentadas en la tabla.
+
+**Distribución de tareas y esfuerzo estimado**
+
+| Integrante | Tareas | Estimación total (horas) |
+| :--- | :--- | :---: |
+| Alexander Sebastián | 4 | 18 |
+| Miguel Angel | 7 | 31 |
+| Mel Andree | 11 | 48 |
+| Abigail Nadhim | 4 | 19 |
+| Nayely Macarena | 7 | 29 |
+| **Total** | **33** | **145** |
+
+Estos valores se calculan a partir de las tareas detalladas a continuación. Las horas corresponden a estimaciones de trabajo; no representan horas efectivamente consumidas ni equivalen a Story Points.
+
+### Tabla de Control de Estado del Sprint Backlog 2
+
+Los identificadores de tareas son locales a este Sprint. Estados: **To-Do** (pendiente), **In-Process** (en ejecución), **To-Review** (en revisión) y **Done** (finalizada). La columna In-Progress de Trello se registra como In-Process en esta tabla. T020 se actualiza según la captura; los demás estados se conservan del informe previo.
+
+| Sprint | User Story ID | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
+| Sprint 2 | US01 | T001 | Modelo de sesión y perfiles en Shared | Definir entidades de usuario, rol (agricultor/comerciante) y perfil en el kernel shared. | 4 | Mel Andree | Done |
+| Sprint 2 | US01 | T002 | Cliente HTTP de autenticación hacia Fake API | Conectar login/registro con los recursos users y profiles de json-server (/api/v1). | 4 | Mel Andree | Done |
+| Sprint 2 | US01 | T003 | Pantallas de login y registro por rol | Construir las vistas Sign in / Register con selector de rol y validación de campos. | 5 | Mel Andree | Done |
+| Sprint 2 | US01 | T004 | Shell, rutas protegidas e i18n EN/ES | Maquetar sidebar, tarjeta de sesión, selector de idioma y redirección según rol. | 5 | Mel Andree | Done |
+| Sprint 2 | US16 | T005 | Sección de datos personales del perfil | Mostrar nombre, DNI, teléfono, dirección y correo en User Profile. | 4 | Mel Andree | Done |
+| Sprint 2 | US16 | T006 | Sección de datos comerciales de la empresa | Mostrar razón social, RUC y rubro para el perfil comerciante. | 4 | Mel Andree | Done |
+| Sprint 2 | US16 | T007 | Persistencia del perfil en Fake API | Guardar cambios de perfil con PUT al recurso profiles y refrescar la sesión. | 4 | Mel Andree | Done |
+| Sprint 2 | US08 | T008 | Modelo de dominio de agreements-management | Definir acuerdo, código de contrato, montos e hitos Escrow en la capa de dominio. | 4 | Mel Andree | Done |
+| Sprint 2 | US08 | T009 | Infraestructura y store de contratos | Consumir GET/POST/PUT /agreements en Fake API y coordinar listado, borrador y firma. | 5 | Mel Andree | Done |
+| Sprint 2 | US08 | T010 | Vista previa de cláusulas del contrato | Maquetar Contract Signature con partes, cláusulas y plan de desembolsos por hito. | 5 | Mel Andree | Done |
+| Sprint 2 | US08 | T011 | Panel de firma y aceptación de términos | Implementar carga de firma, confirmación de términos y envío de aceptación. | 4 | Mel Andree | Done |
+| Sprint 2 | US06 | T012 | Modelo de dominio de parcel-management | Definir parcela, área, suelo, costo de campaña y medios en la capa de dominio. | 4 | Abigail Nadhim | Done |
+| Sprint 2 | US06 | T013 | Cliente HTTP y store del catálogo de parcelas | Consumir GET/POST/PUT/DELETE /parcels de Fake API y coordinar el catálogo. | 5 | Abigail Nadhim | Done |
+| Sprint 2 | US06 | T014 | Tablero y tarjeta de resumen de parcela | Diseñar My Parcels con imagen, hectáreas, GPS, suelo y costo. | 5 | Abigail Nadhim | Done |
+| Sprint 2 | US06 | T015 | Formulario de alta/edición con GPS y fotos | Implementar Register New Parcel (datos, coordenadas/mapa y carga de fotografías). | 5 | Abigail Nadhim | Done |
+| Sprint 2 | US04 | T016 | Modelo de dominio de tracking-evidence | Definir evidencia de hito, archivo adjunto y estados review / verified / accepted. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US04 | T017 | Cliente HTTP y store de evidencias | Consumir POST/GET /evidence de Fake API y orquestar la carga del agricultor. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US04 | T018 | Línea de tiempo de hitos y dropzone de fotos | Construir Milestone Timeline y la zona de arrastre JPG/PNG con observaciones. | 5 | Nayely Macarena | Done |
+| Sprint 2 | US04 | T019 | Historial de evidencias enviadas | Mostrar tabla/tablero con contadores, tipo de evidencia y estado de auditoría. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US14 | T020 | Vista de revisión técnica para el comerciante | Implementar Evidence Review con la foto, notas y hito asociado. | 4 | Nayely Macarena | In-Process |
+| Sprint 2 | US14 | T021 | Transición de estados de evidencia | Permitir verified / accepted (y devolución a corrección) vía PUT /evidence/{id}. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US14 | T022 | Bloqueo de revisión en hito ya cerrado | Impedir cambiar una evidencia si el hito ya liberó fondos. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US03 | T023 | Modelo de dominio de escrow-payments | Definir wallet, monto en custodia y tarjeta enmascarada en la capa de dominio. | 4 | Miguel Angel | Done |
+| Sprint 2 | US03 | T024 | Cliente HTTP y store de la bóveda | Consumir GET/POST/PUT /wallets de Fake API y calcular retenido vs liberado. | 5 | Miguel Angel | Done |
+| Sprint 2 | US03 | T025 | Dashboard de saldos Escrow | Maquetar Payment Vault con total retenido y porcentaje liberado. | 5 | Miguel Angel | Done |
+| Sprint 2 | US03 | T026 | Seguimiento de desembolsos por hito | Mostrar contrato activo, parcela y avance de las 4 etapas. | 4 | Miguel Angel | Done |
+| Sprint 2 | US09 | T027 | Recurso de depósito en Fake API | Modelar el alta de wallet con titular, last4, expiración y marca. | 4 | Miguel Angel | Done |
+| Sprint 2 | US09 | T028 | Formulario de vinculación de tarjeta | Construir Add card (número, titular, expiración y CVV de demostración). | 5 | Miguel Angel | Done |
+| Sprint 2 | US09 | T029 | Confirmación de fondos en custodia | Registrar el depósito simulado y dejar el contrato en estado En Custodia. | 4 | Miguel Angel | Done |
+| Sprint 2 | US05 | T030 | Modelo de lecturas y alertas climáticas | Definir métricas (temperatura, humedad, precipitación, viento) y nivel de severidad. | 4 | Alexander Sebastián | Done |
+| Sprint 2 | US05 | T031 | Cliente Open-Meteo y Fake API de alertas | Integrar el forecast por coordenadas de parcela y el recurso /alerts. | 5 | Alexander Sebastián | Done |
+| Sprint 2 | US05 | T032 | Panel de métricas climáticas | Diseñar las tarjetas de Climate Alerts con los KPIs en tiempo real. | 5 | Alexander Sebastián | Done |
+| Sprint 2 | US05 | T033 | Feed de alertas de riesgo agronómico | Mostrar Active Risk Alerts con severidad y descripción del evento. | 4 | Alexander Sebastián | Done |
 
 
 
 
 #### 5.2.2.4. Development Evidence for Sprint Review
 
+Los commits del Sprint 2 permiten seguir los cambios de la aplicación web y sus servicios de apoyo. Cada registro identifica el repositorio, la rama, el mensaje y la fecha de autor en hora de Lima (UTC-05:00).
+
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
-| --- | --- | --- | --- | --- | --- |
-| allpatek-webapp | develop | ae65b82 | chore: configure workspace environments and app shell | Set Angular workspace environments and the shared app shell used by every bounded context. | 2026-10-04 |
-| allpatek-webapp | develop | 714ab81 | feat: add shared kernel with session and profiles | Add session and profile support in the shared kernel so feature modules can resolve the signed-in user. | 2026-10-04 |
-| allpatek-webapp | develop | 1a81779 | chore: add bounded context folders | Create empty DDD folders for each bounded context so teammates can implement their feature on a dedicated branch. | 2026-10-04 |
-| allpatek-webapp | feature/agreements-management | c781e7e | feat: add agreements domain model | Introduce agreement entities, contract codes, and money helpers used to draft and activate contracts. | 2026-10-04 |
-| allpatek-webapp | feature/agreements-management | 5498a2b | feat: add agreements infrastructure | Add HTTP clients that persist agreements and look up parcels by id without importing other contexts. | 2026-10-04 |
-| allpatek-webapp | feature/agreements-management | 7aa4816 | feat: add agreements application store | Coordinate agreement list, draft, and activation state from the application layer. | 2026-10-04 |
-| allpatek-webapp | feature/agreements-management | 79b8efd | feat: add agreements presentation views | Build contract list, merchant detail, and sign screens for farmer and merchant roles. | 2026-10-04 |
-| allpatek-webapp | feature/agreements-management | 6776288 | feat: wire agreements routes | Register agreement child routes in the workspace so the contracts module can be lazy-loaded. | 2026-10-04 |
-| allpatek-webapp | develop | ded9397 | Merge branch 'feature/agreements-management' into develop | Integrate the agreements bounded context into the shared develop branch. | 2026-10-04 |
-| allpatek-webapp | feature/alerts-management | 3a866a9 | feat: add climate reading model used by parcel weather alerts | Define the climate reading model that maps forecast data to parcel weather alerts. | 2026-10-04 |
-| allpatek-webapp | feature/alerts-management | 2891a83 | feat: integrate Open-Meteo forecast client inside alerts infrastructure | Connect alerts infrastructure to the Open-Meteo forecast client for parcel weather readings. | 2026-10-04 |
-| allpatek-webapp | feature/alerts-management | ed5e79b | feat: load farmer climate readings through the alerts application store | Load farmer-owned climate readings in the alerts application store using parcel location. | 2026-10-04 |
-| allpatek-webapp | feature/alerts-management | bbe51b3 | feat: present climate board with weather metrics and field warnings | Render the climate board with weather metrics and field warnings for the farmer. | 2026-10-04 |
-| allpatek-webapp | feature/alerts-management | 92b872a | feat: register farmer-only alerts routes in the workspace shell | Mount alerts routes as a farmer-only workspace section. | 2026-10-04 |
-| allpatek-webapp | develop | 6f38288 | Merge branch 'feature/alerts-management' into develop | Integrate the alerts bounded context into the shared develop branch. | 2026-10-04 |
-| allpatek-webapp | feature/escrow-payments | 4aadfaa | feat: introduce escrow payment entities | Add wallet and escrow domain types used to hold funds until evidence is accepted. | 2026-10-04 |
-| allpatek-webapp | feature/escrow-payments | 9b6c36c | feat: connect wallets to the platform API | Persist wallet balances and transfers through the platform API. | 2026-10-04 |
-| allpatek-webapp | feature/escrow-payments | 096345e | feat: implement escrow vault store | Coordinate deposit, hold, and release of escrow funds in the application store. | 2026-10-04 |
-| allpatek-webapp | feature/escrow-payments | 661a8d2 | feat: build vault and deposit screens | Build the vault board and deposit form used by farmer and merchant roles. | 2026-10-04 |
-| allpatek-webapp | feature/escrow-payments | 1a0369d | feat: register escrow payment routes | Register vault and deposit routes in the workspace shell. | 2026-10-04 |
-| allpatek-webapp | develop | ab71598 | Merge branch 'feature/escrow-payments' into develop | Integrate the escrow payments bounded context into the shared develop branch. | 2026-10-04 |
-| allpatek-webapp | feature/parcel-management | 5540ed7 | feat: define parcel entity and campaign cost helpers | Model parcels and campaign cost helpers for the farmer catalog. | 2026-10-04 |
-| allpatek-webapp | feature/parcel-management | 9aca698 | feat: expose parcel persistence through the platform API | Persist parcels through the platform API from the infrastructure layer. | 2026-10-04 |
-| allpatek-webapp | feature/parcel-management | 92a0f4d | feat: coordinate parcel catalog state in the application store | Coordinate list, create, update, and delete of parcels in the application store. | 2026-10-04 |
-| allpatek-webapp | feature/parcel-management | 90c6737 | feat: render parcel board, form and detail workspace screens | Render parcel board, form, and detail screens in the workspace. | 2026-10-04 |
-| allpatek-webapp | feature/parcel-management | 1561a6d | feat: mount parcel routes as the workspace landing path | Make parcels the default workspace landing route after login. | 2026-10-04 |
-| allpatek-webapp | develop | 4818453 | Merge branch 'feature/parcel-management' into develop | Integrate the parcel management bounded context into the shared develop branch. | 2026-10-04 |
-| allpatek-webapp | feature/tracking-evidence | 50a5d32 | feat: model milestone evidence submitted for activated contracts | Define milestone evidence submitted against an activated contract. | 2026-10-04 |
-| allpatek-webapp | feature/tracking-evidence | 3a561a6 | feat: persist milestone evidence through the platform evidence API | Persist milestone evidence through the platform evidence API. | 2026-10-04 |
-| allpatek-webapp | feature/tracking-evidence | aaea17c | feat: orchestrate evidence status transitions in the application store | Orchestrate evidence status transitions from submitted to accepted or rejected. | 2026-10-04 |
-| allpatek-webapp | feature/tracking-evidence | 6adba0a | feat: ship farmer upload and merchant review evidence screens | Ship farmer upload and merchant review screens for milestone evidence. | 2026-10-04 |
-| allpatek-webapp | feature/tracking-evidence | 504f9ad | feat: attach evidence routes for farmer upload and merchant review | Register evidence routes for farmer upload and merchant review. | 2026-10-04 |
-| allpatek-webapp | develop | 26ff76e | Merge branch 'feature/tracking-evidence' into develop | Integrate the tracking evidence bounded context into the shared develop branch. | 2026-10-04 |
+| :---: | :---: | :---: | :--- | :--- | :---: |
+| allpatek-webapp | develop | [b7e0f33](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/b7e0f33ee390) | chore: configure workspace environments and app shell | Set Angular workspace environments and the shared app shell used by every bounded context. | 2026-10-02 |
+| allpatek-webapp | develop | [9b10d1e](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/9b10d1e53a52) | feat: add shared kernel with session and profiles | Add session and profile support in the shared kernel so feature modules can resolve the signed-in user. | 2026-10-02 |
+| allpatek-webapp | develop | [8bf634b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/8bf634b486f3) | chore: add bounded context folders | Create empty DDD folders for each bounded context so teammates can implement their feature on a dedicated branch. | 2026-10-02 |
+| allpatek-webapp | feature/agreements-management | [995c9fd](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/995c9fdc9cd1) | feat: add agreements domain model | Introduce agreement entities, contract codes, and money helpers used to draft and activate contracts. | 2026-10-03 |
+| allpatek-webapp | feature/agreements-management | [70d8aa9](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/70d8aa977318) | feat: add agreements infrastructure | Add HTTP clients that persist agreements and look up parcels by id without importing other contexts. | 2026-10-03 |
+| allpatek-webapp | feature/agreements-management | [f4eb370](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/f4eb370b09e1) | feat: add agreements application store | Coordinate agreement list, draft, and activation state from the application layer. | 2026-10-03 |
+| allpatek-webapp | feature/agreements-management | [47d3d7b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/47d3d7b1dd0c) | feat: add agreements presentation views | Build contract list, merchant detail, and sign screens for farmer and merchant roles. | 2026-10-03 |
+| allpatek-webapp | feature/agreements-management | [2b7dc4c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/2b7dc4c50524) | feat: wire agreements routes | Register agreement child routes in the workspace so the contracts module can be lazy-loaded. | 2026-10-03 |
+| allpatek-webapp | develop | [917ba1b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/917ba1b31214) | Merge  branch 'feature/agreements-management' into develop | Integrate the agreements bounded context into the shared develop branch. | 2026-10-03 |
+| allpatek-webapp | feature/alerts-management | [f811083](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/f8110834ca59) | feat: add climate reading model used by parcel weather alerts | Define the climate reading model that maps forecast data to parcel weather alerts. | 2026-10-03 |
+| allpatek-webapp | feature/alerts-management | [dc100e4](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/dc100e45388b) | feat: integrate Open-Meteo forecast client inside alerts infrastructure | Connect alerts infrastructure to the Open-Meteo forecast client for parcel weather readings. | 2026-10-03 |
+| allpatek-webapp | feature/alerts-management | [6c9ff83](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/6c9ff83c48e5) | feat: load farmer climate readings through the alerts application store | Load farmer-owned climate readings in the alerts application store using parcel location. | 2026-10-03 |
+| allpatek-webapp | feature/alerts-management | [7e4cc8d](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/7e4cc8d3ff6c) | feat: present climate board with weather metrics and field warnings | Render the climate board with weather metrics and field warnings for the farmer. | 2026-10-03 |
+| allpatek-webapp | feature/alerts-management | [c7f7c00](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/c7f7c00704ee) | feat: register farmer-only alerts routes in the workspace shell | Mount alerts routes as a farmer-only workspace section. | 2026-10-03 |
+| allpatek-webapp | develop | [ffbf30c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/ffbf30c173c5) | Merge branch 'feature/alerts-management' into develop | Integrate the alerts bounded context into the shared develop branch. | 2026-10-03 |
+| allpatek-webapp | feature/escrow-payments | [c75cea8](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/c75cea87b7d8) | feat: introduce escrow payment entities | Add wallet and escrow domain types used to hold funds until evidence is accepted. | 2026-10-03 |
+| allpatek-webapp | feature/escrow-payments | [d0470ed](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/d0470ed6e9d7) | feat: connect wallets to the platform API | Persist wallet balances and transfers through the platform API. | 2026-10-03 |
+| allpatek-webapp | feature/escrow-payments | [61501fd](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/61501fd5d272) | feat: implement escrow vault store | Coordinate deposit, hold, and release of escrow funds in the application store. | 2026-10-03 |
+| allpatek-webapp | feature/escrow-payments | [df15527](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/df1552765970) | feat: build vault and deposit screens | Build the vault board and deposit form used by farmer and merchant roles. | 2026-10-03 |
+| allpatek-webapp | feature/escrow-payments | [0abae2d](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/0abae2dfa7de) | feat: register escrow payment routes | Register vault and deposit routes in the workspace shell. | 2026-10-03 |
+| allpatek-webapp | develop | [577d3b9](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/577d3b9ff378) | Merge branch 'feature/escrow-payments' into develop | Integrate the escrow payments bounded context into the shared develop branch. | 2026-10-04 |
+| allpatek-webapp | feature/parcel-management | [089c544](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/089c544c9fe0) | feat: define parcel entity and campaign cost helpers | Model parcels and campaign cost helpers for the farmer catalog. | 2026-10-04 |
+| allpatek-webapp | feature/parcel-management | [4c9acfd](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/4c9acfd8972c) | feat: expose parcel persistence through the platform API | Persist parcels through the platform API from the infrastructure layer. | 2026-10-04 |
+| allpatek-webapp | feature/parcel-management | [63d4000](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/63d40007231a) | feat: coordinate parcel catalog state in the application store | Coordinate list, create, update, and delete of parcels in the application store. | 2026-10-04 |
+| allpatek-webapp | feature/parcel-management | [d64b835](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/d64b835f0e49) | feat: render parcel board, form and detail workspace screens | Render parcel board, form, and detail screens in the workspace. | 2026-10-04 |
+| allpatek-webapp | feature/parcel-management | [1da2d29](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/1da2d298165d) | feat: mount parcel routes as the workspace landing path | Make parcels the default workspace landing route after login. | 2026-10-04 |
+| allpatek-webapp | develop | [375a16f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/375a16fcdee3) | Merge branch 'feature/parcel-management' into develop | Integrate the parcel management bounded context into the shared develop branch. | 2026-10-04 |
+| allpatek-webapp | feature/tracking-evidence | [a6c8547](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/a6c8547b79f5) | feat: model milestone evidence submitted for activated contracts | Define milestone evidence submitted against an activated contract. | 2026-10-04 |
+| allpatek-webapp | feature/tracking-evidence | [79878f1](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/79878f15d2fb) | feat: persist milestone evidence through the platform evidence API | Persist milestone evidence through the platform evidence API. | 2026-10-04 |
+| allpatek-webapp | feature/tracking-evidence | [282dcb9](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/282dcb9bea60) | feat: orchestrate evidence status transitions in the application store | Orchestrate evidence status transitions from submitted to accepted or rejected. | 2026-10-04 |
+| allpatek-webapp | feature/tracking-evidence | [4e2283e](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/4e2283e109a4) | feat: ship farmer upload and merchant review evidence screens | Ship farmer upload and merchant review screens for milestone evidence. | 2026-10-04 |
+| allpatek-webapp | feature/tracking-evidence | [224b062](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/224b062d5eeb) | feat: attach evidence routes for farmer upload and merchant review | Register evidence routes for farmer upload and merchant review. | 2026-10-04 |
+| allpatek-webapp | develop | [8917d4e](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/8917d4e1b66a) | Merge branch 'feature/tracking-evidence' into develop | Integrate the tracking evidence bounded context into the shared develop branch. | 2026-10-04 |
 
 
 #### 5.2.2.5. Execution Evidence for Sprint Review
 
-
+Las vistas del Sprint 2 muestran cómo agricultores y comerciantes acceden a la aplicación, consultan parcelas y recorren los módulos de contratos, evidencias y custodia de demostración. Las capturas corresponden a la interfaz publicada con la Fake API.
 
 #### Vista 1: Pantalla de Inicio de Sesión (*Login*)
-Esta interfaz ofrece un acceso unificado a la plataforma mediante la autenticación de credenciales. La pantalla incluye un selector dinámico de rol (Agricultor o Comerciante) que permite redirigir al usuario hacia su espacio de trabajo personalizado. Al validar los campos de correo electrónico y contraseña, el sistema procesa el inicio de sesión y da paso a las funciones correspondientes.
+La captura presenta los campos de correo electrónico y contraseña, los enlaces de recuperación y registro, y el selector de idioma EN/ES. La selección del rol Agricultor o Comerciante se muestra en el formulario de registro de la Vista 2. Esta evidencia corresponde a la interfaz publicada para el Sprint 2 con la Fake API.
 
 <p align="center">
-  <img src="assets/chapter-05/vista01.png" alt="Pantalla de Login" width="850" />
+  <a href="assets/chapter-05/vista01.png">
+    <img src="assets/chapter-05/vista01.png" alt="Inicio de sesión de ALLPATEK: campos de correo y contraseña, enlace de registro y selector EN/ES" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.5.1.** Pantalla de acceso de la aplicación web publicada en Netlify. Seleccionar la imagen permite ampliarla.
 
 
 #### Vista 2: Registro de Cuenta de Usuario
-Se trata de un formulario de alta adaptativo diseñado para incorporar nuevos usuarios al sistema. La interfaz ajusta dinámicamente sus campos en función del perfil seleccionado, solicitando información personal en el caso del agricultor o datos fiscales y corporativos cuando se trata de un comerciante. Tras aceptar los términos y completar el registro, la cuenta queda activa en la base de datos para ingresar de inmediato.
+El formulario de registro muestra la selección del rol Agricultor o Comerciante, el nombre completo, el correo electrónico, la contraseña y su confirmación. La captura documenta la pantalla inicial de alta; las tareas de perfiles personales y comerciales se detallan en el Sprint Backlog 2.
 
 <p align="center">
-  <img src="assets/chapter-05/vista02.png" alt="Pantalla de Login" width="850" />
+  <a href="assets/chapter-05/vista02.png">
+    <img src="assets/chapter-05/vista02.png" alt="Registro de ALLPATEK: selección de agricultor o comerciante, nombre, correo y contraseña" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.5.2.** Formulario de creación de cuenta con selección de rol. Seleccionar la imagen permite ampliarla.
 
 
 
@@ -3224,8 +3428,12 @@ Se trata de un formulario de alta adaptativo diseñado para incorporar nuevos us
 Corresponde al panel principal del agricultor donde se centraliza la visualización de todos los terrenos agrícolas registrados a su nombre. La vista presenta tarjetas informativas con el estado operativo de cada predio, su extensión y accesos rápidos a las operaciones CRUD. Desde este tablero, el usuario puede iniciar el registro de nuevas parcelas, editarlas o consultar su detalle.
 
 <p align="center">
-  <img src="assets/chapter-05/vista03.png" alt="Pantalla de Login" width="850" />
+  <a href="assets/chapter-05/vista03.png">
+    <img src="assets/chapter-05/vista03.png" alt="Panel Mis Parcelas del agricultor con tarjeta de parcela, estado, datos del terreno y acciones de gestión" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.5.3.** Catálogo de parcelas del agricultor. Seleccionar la imagen permite ampliarla.
 
 
 
@@ -3233,48 +3441,69 @@ Corresponde al panel principal del agricultor donde se centraliza la visualizaci
 Esta pantalla captura y actualiza los parámetros técnicos y geográficos de un terreno agrícola. El usuario puede ingresar datos clave como el nombre del predio, la superficie total en hectáreas, la ubicación exacta, el tipo de suelo, el costo estimado de la campaña y adjuntar fotografías de respaldo. Al guardar, la Fake API actualiza la información y refresca el catálogo.
 
 <p align="center">
-  <img src="assets/chapter-05/vista04.png" alt="Pantalla de Login" width="850" />
+  <a href="assets/chapter-05/vista04.png">
+    <img src="assets/chapter-05/vista04.png" alt="Formulario Register New Parcel con datos de nombre, área, suelo, costo y calendario de campaña" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.5.4.** Formulario de registro de una parcela agrícola. Seleccionar la imagen permite ampliarla.
 
 
 #### Vista 5: Ficha de Detalle de Parcela
 Es una vista resumida que consolida las especificaciones técnicas y la galería multimedia de una parcela en particular. Funciona como un centro de control desde el cual el usuario puede navegar directamente hacia el contrato asociado, revisar el historial de evidencias técnicas enviadas o consultar el estado financiero en la bóveda de custodia.
 
 <p align="center">
-  <img src="assets/chapter-05/vista05.png" alt="Pantalla de Login" width="850" />
+  <a href="assets/chapter-05/vista05.png">
+    <img src="assets/chapter-05/vista05.png" alt="Detalle de parcela con fotografía, ficha técnica y resumen de contratación por hitos" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.5.5.** Ficha de detalle de la parcela y condiciones de campaña. Seleccionar la imagen permite ampliarla.
 
 
 
 #### Vista 6: Emisión y Firma Digital de Contrato
-Muestra el documento de arrendamiento con sus cláusulas legales, los datos de las partes firmantes y el desglose de pagos estructurado en cuatro hitos equivalentes al 25% cada uno. Incluye un identificador único con formato CTR-YYYY-NNNN y un panel de firma digital para que el agricultor pueda aceptar y validar formalmente el acuerdo emitido por el comerciante.
+La captura muestra el contrato de arrendamiento, los datos de las partes y el desglose de cuatro hitos del 25 % cada uno. El panel lateral presenta el estado de las firmas, la carga de una imagen de firma y la aceptación de las condiciones del contrato dentro de la aplicación de demostración.
 
 <p align="center">
-  <img src="assets/chapter-05/vista06.png" alt="Pantalla de Login" width="850" />
+  <a href="assets/chapter-05/vista06.png">
+    <img src="assets/chapter-05/vista06.png" alt="Contrato agrícola con cláusulas, partes involucradas, distribución por hitos y panel de firma" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.5.6.** Vista de contrato y aceptación de las condiciones mostradas en la aplicación. Seleccionar la imagen permite ampliarla.
 
 
 #### Vista 7: Panel de Bóveda de Custodia (*Escrow Vault*)
-Esta vista financiera gestiona la retención y liberación progresiva de los fondos del contrato bajo el esquema de custodia (*Escrow*). Permite a ambas partes visualizar el balance total depositado, el monto retenido y el capital liberado a medida que se aprueban los hitos de trabajo programados.
+La bóveda presenta los montos de demostración asociados al contrato y una línea de tiempo con cuatro hitos. La captura permite identificar las partes, la parcela vinculada y el progreso de liberación simulado en el entorno del Sprint 2.
 
 <p align="center">
-  <img src="assets/chapter-05/vista07.png" alt="Pantalla de Login" width="850" />
+  <a href="assets/chapter-05/vista07.png">
+    <img src="assets/chapter-05/vista07.png" alt="Bóveda Escrow de demostración con contrato activo y línea de tiempo de los cuatro hitos" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.5.7.** Seguimiento de montos de demostración y avance de hitos en la bóveda. Seleccionar la imagen permite ampliarla.
 
 
 
 #### Vista 8: Panel de Control de Evidencias (*Agricultor*)
-Corresponde al tablero desde el cual el agricultor administra los entregables correspondientes a los cuatro hitos del contrato. La pantalla muestra el estado de cada etapa (Pendiente, En Revisión o Aprobado) y habilita los botones para adjuntar comprobantes fotográficos en el hito que se encuentre activo.
+La captura muestra el formulario de carga de evidencias para una parcela: selección del hito habilitado, zona para adjuntar archivos y campo de descripción u observaciones. Los hitos posteriores aparecen bloqueados en la vista conservada.
 
 <p align="center">
-  <img src="assets/chapter-05/vista08.png" alt="Pantalla de Login" width="850" />
+  <a href="assets/chapter-05/vista08.png">
+    <img src="assets/chapter-05/vista08.png" alt="Formulario de evidencias del agricultor con selector de hito, carga de archivos y observaciones" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.5.8.** Carga de evidencias para el hito habilitado de una parcela. Seleccionar la imagen permite ampliarla.
 
 
 
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
 
+El contrato de la API simulada define los recursos que consume la primera aplicación web. Su documentación permite revisar las operaciones y los datos utilizados para gestionar parcelas, contratos, evidencias, pagos y alertas.
 
 ### 1. Introducción
 
@@ -3289,15 +3518,15 @@ En este Sprint se completó la especificación, documentación y despliegue del 
 ###  Entornos de Servicio
 
 * **URL Base Desplegada (Producción/Staging):**  
-  <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1" style="text-decoration: none;">https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1</a>
+  <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">API simulada (Azure)</a>
 
 * **URL Base Local (Entorno de Desarrollo):**  
-  <a href="http://localhost:3000/api/v1" style="text-decoration: none;">http://localhost:3000/api/v1</a>
+  <a href="http://localhost:3000/api/v1">API local</a>
 
 
 ### 2. Repositorio y Commits de Documentación
 
-* **Repositorio de Web Services (GitHub):**  <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock" style="text-decoration: none;">Repositorio Web Mock API</a>
+* **Repositorio de Web Services (GitHub):**  <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock">TerraNova/allpatek-platform-mock</a>
 
 ###  Commits Relacionados con el Contrato de Servicios
 | Commit Hash | Tipo / Mensaje de Commit | Descripción / Alcance |
@@ -3310,10 +3539,10 @@ En este Sprint se completó la especificación, documentación y despliegue del 
 
 ### 3. Matriz de Endpoints del Alcance del Sprint
 
-> **Ruta Base (BASE):** <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1" style="text-decoration: none;">https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1</a>
+> **Ruta Base (BASE):** <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">API simulada (Azure)</a>
 
 | Endpoint | Verbo HTTP | Bounded Context | Descripción de Acción | URL Documentada / Desplegada |
-| :---: | :---: | :---: | :---: | :---: |
+| :---: | :---: | :--- | :--- | :---: |
 | /health | GET | Plataforma / Core | Verificar disponibilidad del servicio | BASE/health |
 | /profiles | GET | Shared Context | Obtener lista o detalle de perfiles | BASE/profiles |
 | /profiles/{id} | PUT | Shared Context | Actualizar perfil de usuario | BASE/profiles/{id} |
@@ -3341,7 +3570,7 @@ En este Sprint se completó la especificación, documentación y despliegue del 
 
 
 
-Este documento detalla el procedimiento técnico, las configuraciones y las evidencias de despliegue para el ecosistema **Allpatek**. Se han publicado dos componentes independientes de forma automatizada mediante pipelines de CI/CD:
+La publicación del Sprint 2 comprende la API simulada y la aplicación Angular. Los procedimientos describen la configuración y el despliegue automatizado de ambos componentes en sus respectivos servicios de alojamiento:
 
 <table align="center" style="margin: 0 auto; text-align: center;">
   <thead>
@@ -3359,14 +3588,14 @@ Este documento detalla el procedimiento técnico, las configuraciones y las evid
       <td style="text-align: center;">Node.js (json-server)</td>
       <td style="text-align: center;">Azure App Service</td>
       <td style="text-align: center;">allpatek-platform-mock</td>
-      <td style="text-align: center;"><a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/" target="_blank" style="text-decoration: none;">Ver API</a></td>
+      <td style="text-align: center;"><a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/" target="_blank">API simulada (Azure)</a></td>
     </tr>
     <tr>
       <td style="text-align: center;"><strong>Frontend</strong></td>
       <td style="text-align: center;">Angular 22</td>
       <td style="text-align: center;">Netlify</td>
       <td style="text-align: center;">allpatek-webapp</td>
-      <td style="text-align: center;"><a href="https://terranova-allpatek.netlify.app/" target="_blank" style="text-decoration: none;">Ver Web App</a></td>
+      <td style="text-align: center;"><a href="https://terranova-allpatek.netlify.app/" target="_blank">Web App</a></td>
     </tr>
   </tbody>
 </table>
@@ -3387,20 +3616,28 @@ Se configuró y creó una instancia de **Azure Web App** optimizada para ejecuta
 
 
 <p align="center">
-  <img src="assets/chapter-05/despliegueApi01.png" alt="Analíticos de Colaboración e Insights de GitHub - Sprint 1" width="850" />
+  <a href="assets/chapter-05/despliegueApi02.png">
+    <img src="assets/chapter-05/despliegueApi02.png" alt="Azure Portal con el aprovisionamiento de la Fake API en curso" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.7.1.** Aprovisionamiento de los recursos de Azure para la Fake API. Seleccionar la imagen permite ampliarla.
 
 
 ### Paso 2: Confirmación de Infraestructura Activa
 Azure completó exitosamente el aprovisionamiento de los recursos cloud. El endpoint base quedó activo y listo para recibir publicaciones de código.
 
-* **Endpoint Base API:** <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1" style="text-decoration: none;">https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1</a>
+* **Endpoint Base API:** <a href="https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/api/v1">API simulada (Azure)</a>
 * **Estado de Infraestructura:** OK / Se completó la implementación
 
 
 <p align="center">
-  <img src="assets/chapter-05/despliegueApi02.png" alt="Analíticos de Colaboración e Insights de GitHub - Sprint 1" width="850" />
+  <a href="assets/chapter-05/despliegueApi01.png">
+    <img src="assets/chapter-05/despliegueApi01.png" alt="Azure Portal con la implementación de recursos completada" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.7.2.** Confirmación de la implementación de recursos en Azure. Seleccionar la imagen permite ampliarla.
 
 ### Paso 3: Pipeline de CI/CD con GitHub Actions
 Se automatizó el flujo de integración y despliegue continuo (CI/CD) para la API desde GitHub.
@@ -3415,8 +3652,12 @@ Se automatizó el flujo de integración y despliegue continuo (CI/CD) para la AP
 
 
 <p align="center">
-  <img src="assets/chapter-05/despliegueApi03.png" alt="Analíticos de Colaboración e Insights de GitHub - Sprint 1" width="850" />
+  <a href="assets/chapter-05/despliegueApi03.png">
+    <img src="assets/chapter-05/despliegueApi03.png" alt="GitHub Actions con los trabajos build y deploy de la Fake API finalizados" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.7.3.** Pipeline de publicación de allpatek-platform-mock en GitHub Actions. Seleccionar la imagen permite ampliarla.
 
 
 ## 2. Despliegue del Frontend Angular en Netlify (terranova-allpatek)
@@ -3430,8 +3671,12 @@ Se conectó la plataforma de hosting Netlify con la organización de GitHub del 
 
 
 <p align="center">
-  <img src="assets/chapter-05/desplieguefront01.png" alt="Vinculación de repositorio allpatek-webapp en Netlify" width="850" />
+  <a href="assets/chapter-05/desplieguefront01.png">
+    <img src="assets/chapter-05/desplieguefront01.png" alt="Selección del repositorio allpatek-webapp en Netlify" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.7.4.** Vinculación del repositorio del frontend con Netlify. Seleccionar la imagen permite ampliarla.
 
 
 
@@ -3439,7 +3684,7 @@ Se conectó la plataforma de hosting Netlify con la organización de GitHub del 
 Se definieron los parámetros técnicos requeridos por Angular 22 para su compilación y posterior distribución estática.
 
 | Parámetro | Valor Configurado | Notas Técnicas |
-| :---: | :---: | :---: |
+| :--- | :--- | :--- |
 | **Nombre del Proyecto** | terranova-allpatek | Asigna la URL terranova-allpatek.netlify.app |
 | **Rama de Despliegue** | develop | Monitorea cambios en desarrollo |
 | **Comando de Build** | npm run build | Ejecuta el compilador CLI de Angular |
@@ -3448,8 +3693,12 @@ Se definieron los parámetros técnicos requeridos por Angular 22 para su compil
 
 
 <p align="center">
-  <img src="assets/chapter-05/desplieguefront02.png" alt="Configuración de parámetros de build en Netlify" width="850" />
+  <a href="assets/chapter-05/desplieguefront02.png">
+    <img src="assets/chapter-05/desplieguefront02.png" alt="Configuración de rama, comando de build y directorio de publicación del frontend en Netlify" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.7.5.** Parámetros de compilación y publicación del frontend. Seleccionar la imagen permite ampliarla.
 
 
 
@@ -3461,32 +3710,40 @@ Netlify procesó el pipeline de construcción de Angular y publicó el cliente w
 
 
 <p align="center">
-  <img src="assets/chapter-05/desplieguefront03.png" alt="Confirmación de sitio publicado en Netlify Dashboard" width="850" />
+  <a href="assets/chapter-05/desplieguefront03.png">
+    <img src="assets/chapter-05/desplieguefront03.png" alt="Panel de Netlify con el frontend ALLPATEK publicado" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.7.6.** Estado de publicación del sitio en Netlify. Seleccionar la imagen permite ampliarla.
 
 
 
 ### Paso 4: Verificación del Frontend desplegado en Producción
 Se realizó la comprobación final de acceso en vivo a la aplicación web, verificando la carga correcta de la interfaz Angular comunicándose con el entorno de backend.
 
-* **URL de Producción:** <a href="https://terranova-allpatek.netlify.app" style="text-decoration: none;">Ver App Web</a>
+* **URL de Producción:** <a href="https://terranova-allpatek.netlify.app">Web App</a>
 * **Resultado:** Carga interactiva correcta en navegador sin errores de renderizado.
 
 
 <p align="center">
-  <img src="assets/chapter-05/desplieguefront04.png" alt="Vista del cliente Frontend Angular desplegado y en ejecución" width="850" />
+  <a href="assets/chapter-05/desplieguefront04.png">
+    <img src="assets/chapter-05/desplieguefront04.png" alt="Aplicación Angular ALLPATEK abierta desde su dirección de Netlify" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.2.7.7.** Acceso a la interfaz web desplegada. Seleccionar la imagen permite ampliarla.
 
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
 
 
-Durante el **Sprint 2** el equipo TerraNova implementó la **Web Application** (SPA Angular, repositorio allpatek-webapp) y el **Web Service / Fake API** (repositorio allpatek-platform-mock). La Landing Page quedó cerrada en el Sprint 1; en este sprint no se reabrió como producto, salvo el consumo de la misma organización de GitHub.
+Durante el Sprint 2, el equipo trabajó en la aplicación Angular del repositorio `allpatek-webapp` y en la API simulada de `allpatek-platform-mock`. La distribución por módulos permitió desarrollar los recorridos de agricultores y comerciantes sobre los recursos compartidos de esa iteración.
 
 
 
 | Integrante | Usuario GitHub | Web Application (allpatek-webapp) | Web Services (allpatek-platform-mock) |
-| :--- | :--- | :--- | :--- |
+| :--- | :---: | :--- | :--- |
 | Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | Líder de feature/alerts-management: modelo climático, cliente Open-Meteo, climate board y rutas farmer-only. | Consumo de parcelas/perfiles por id y contrato REST /api/v1 documentado en la matriz de endpoints. |
 | Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | Líder de feature/escrow-payments: entidades de wallet/escrow, bóveda, depósito y liberación por hito. | Uso de /wallets y recursos de contrato/evidencia para el estado de la bóveda. |
 | Orellana Rodríguez, Mel Andree | melandree8 | Shared kernel (sesión, perfiles, shell, i18n) y líder de feature/agreements-management; integración en develop, release/v1.0.0 y main; despliegue Netlify. | Contrato mock, db.json, rewriter /api/v1, health check y pipeline Azure (allpatek-mockapi). |
@@ -3505,15 +3762,24 @@ Todos los miembros del equipo tienen commits de implementación en la **Web Appl
 5. Pruebas de ejecución sobre Netlify + Azure; n8n se usó para avisos de contrato, evidencia y pago, sin sustituir el contrato REST del mock.
 
 
-<div align="center">
-  <img src="assets/chapter-05/sprint02.png" alt="Impact Mapping" width="850">
-</div>
+<p align="center">
+  <a href="assets/chapter-05/sprint02.png">
+    <img src="assets/chapter-05/insights-04-tb2-web.png" alt="Captura histórica de GitHub Contributors de allpatek-webapp con los cinco integrantes del equipo" width="900" />
+  </a>
+</p>
+
+* **Figura 5.2.2.8.1.** Contribuciones del repositorio allpatek-webapp en el intervalo visible de la captura original. Se utiliza el PNG de mayor resolución disponible. Los commits y sus fechas se detallan en [5.2.2.4](#5224-development-evidence-for-sprint-review); [GitHub Contributors](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/graphs/contributors) permite consultar el historial del repositorio.
 
 
 
 
 ### 5.2.3. Sprint 3
+
+El Sprint 3 se centró en los servicios del backend de Allpatek con Java, Spring Boot y MySQL. El trabajo organizó las operaciones de negocio, su persistencia y su documentación para preparar la integración con la aplicación web.
+
 #### 5.2.3.1. Sprint Planning 3
+
+La planificación del Sprint 3 delimitó la primera versión de los servicios internos de Allpatek. Las tareas se distribuyeron por contexto de negocio para construir los recursos que respaldan parcelas, acuerdos, evidencias, custodia y clima.
 
 <table>
   <tr>
@@ -3545,301 +3811,283 @@ Todos los miembros del equipo tienen commits de implementación en la **Web Appl
   </tr>
   <tr>
     <td colspan="5">Sprint 2 Review Summary</td>
-    <td colspan="8">Se implementaron y desplegaron la aplicación web Angular (allpatek-webapp) y el mock de servicios (allpatek-platform-mock) en Netlify y Azure, cubriendo los bounded contexts de parcelas, acuerdos, custodia Escrow, evidencias y alertas. La revisión docente de TB1/Sprint 2, no obstante, identificó brechas de proceso, modelado y evidencia que deben cerrarse en este sprint: versiones incorrectas en los releases de GitHub; tareas del Sprint 2 que permanecían en To-Do; distribución desigual de commits entre los cinco integrantes; carátula aún incompleta respecto al formato institucional y mes de entrega desactualizado; persistencia de tipos de datos primitivos en los diagramas de clases, con clases y value objects aislados sin relación; orden de exposición que no parte de los bounded contexts core, luego los de soporte y al final los genéricos; diagrama de componentes del frontend insuficiente; Student Outcome incompleto, porque no todos los integrantes registran acciones realizadas por cada entrega; uso de un término no admitido por la guía en lugar de «requisitos»; tratamiento de Domain-Driven Design (DDD) como metodología en lugar de enfoque de diseño de software; y ausencia del video de exposición de la entrega.</td>
+    <td colspan="8">Se implementaron y desplegaron la aplicación web Angular (allpatek-webapp) y el mock de servicios (allpatek-platform-mock) en Netlify y Azure, cubriendo los bounded contexts de parcelas, acuerdos, custodia Escrow, evidencias y alertas. La revisión docente de TB1/Sprint 2, no obstante, identificó brechas de proceso, modelado y evidencia que deben cerrarse en este sprint: versiones incorrectas en los releases de GitHub; tareas del Sprint 2 que permanecían en To-Do; distribución desigual de commits entre los cinco integrantes; carátula aún incompleta respecto al formato institucional y mes de entrega desactualizado; persistencia de tipos de datos primitivos en los diagramas de clases, con clases y value objects aislados sin relación; orden de exposición que no parte de los bounded contexts core, luego los de soporte y al final los genéricos; diagrama de componentes del frontend insuficiente; Student Outcome incompleto, porque no todos los integrantes registran acciones realizadas por cada entrega; uso de un término no admitido por la guía en lugar de «requisitos»; tratamiento de Domain-Driven Design (DDD) sin precisar que es un enfoque de diseño de software; y ausencia del video de exposición de la entrega.</td>
   </tr>
   <tr>
     <td colspan="5">Sprint 2 Retrospective Summary</td>
-    <td colspan="8">El equipo acordó corregir el versionado de los releases en GitHub aplicando Semantic Versioning 2.0.0 de forma consistente; pasar a Done las tareas del Sprint 2 que quedaron en To-Do y mantener el tablero Trello alineado con el estado real; equilibrar el número de commits entre los cinco integrantes en todos los repositorios; ajustar la carátula al formato institucional al 100% y actualizar el mes en cada entrega; reemplazar tipos primitivos por value objects relacionados, sin clases aisladas; reordenar diagramas y User Stories presentando primero los bounded contexts core, luego los de soporte y al final los genéricos; rediseñar el diagrama de componentes del frontend; completar el Student Outcome con acciones de todos los integrantes en cada entrega; sustituir el vocabulario no admitido por «requisitos»; describir DDD como enfoque de diseño de software y no como metodología; y grabar y publicar el video de exposición.</td>
+    <td colspan="8">El equipo acordó corregir el versionado de los releases en GitHub aplicando Semantic Versioning 2.0.0 de forma consistente; pasar a Done las tareas del Sprint 2 que quedaron en To-Do y mantener el tablero Trello alineado con el estado real; equilibrar el número de commits entre los cinco integrantes en todos los repositorios; ajustar la carátula al formato institucional al 100% y actualizar el mes en cada entrega; reemplazar tipos primitivos por value objects relacionados, sin clases aisladas; reordenar diagramas y User Stories presentando primero los bounded contexts core, luego los de soporte y al final los genéricos; rediseñar el diagrama de componentes del frontend; completar el Student Outcome con acciones de todos los integrantes en cada entrega; sustituir el vocabulario no admitido por «requisitos»; describir DDD como enfoque de diseño de software; y grabar y publicar el video de exposición.</td>
   </tr>
   <tr>
     <td colspan="13"><strong>Sprint Goal & User Stories</strong></td>
   </tr>
   <tr>
     <td colspan="5">Sprint 3 Goal</td>
-    <td colspan="8"><strong>Our focus is on</strong> closing the TB1 review observations, documenting the core bounded-context services with OpenAPI, and validating the web application with farmers and urban merchants.<br><br><strong>We believe it delivers</strong> a consistent domain model, balanced team contribution, and evidence that both target segments can complete the parcel, contract, escrow and climate flows with confidence.<br><br><strong>This will be confirmed when</strong> GitHub releases follow Semantic Versioning 2.0.0, Sprint 2 tasks are marked Done, class diagrams use related value objects with no primitive types or isolated classes, Student Outcome lists actions for every member in each delivery, the exposition videos are published, and validation interviews with both segments are recorded.</td>
+    <td colspan="8">Nuestro enfoque está en consolidar las operaciones de parcelas, contratos, evidencias y custodia de pagos, validando su uso con usuarios reales. Creemos que esto aporta confianza comercial y certeza de utilidad a agricultores familiares y comerciantes urbanos. Esto se confirmará cuando al menos el 80 % de los participantes en las pruebas de validación completen los flujos principales sin asistencia.</td>
   </tr>
   <tr>
     <td colspan="5">Sprint 3 Velocity</td>
-    <td colspan="8">32 Story Points</td>
+    <td colspan="8">26 Story Points</td>
   </tr>
   <tr>
     <td colspan="5">Sum of Story Points</td>
-    <td colspan="8">20 Story Points</td>
+    <td colspan="8">26 Story Points</td>
   </tr>
 </table>
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
 
-<table>
-  <thead>
-    <tr style="background-color: #f2f2f2;">
-      <th style="border: 1px solid #dddddd; padding: 10px;">Team Member</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">GitHub Username</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">agreements-management</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">alerts-management</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">escrow-payments</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">parcel-management</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">tracking-evidence</th>
-      <th style="border: 1px solid #dddddd; padding: 10px;">shared</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Atauje Barreto, Alexander Sebastián</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Alexander1Alexander2</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Egocheaga Suyo, Miguel Angel</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">MiguelAngel0107</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Orellana Rodríguez, Mel Andree</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">melandree8</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Raymundo Villarroel, Abigail Nadhim</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">AbigailRV</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-    </tr>
-    <tr>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Vera Solsol, Nayely Macarena</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">Macaxprogram29</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-      <td style="border: 1px solid #dddddd; padding: 8px;">X</td>
-      <td style="border: 1px solid #dddddd; padding: 8px;"></td>
-    </tr>
-  </tbody>
-</table>
+La distribución del trabajo identifica con **L** a quien lidera cada aspecto y con **C** a los integrantes que colaboran en su desarrollo.
+
+| Team Member | GitHub Username | agreements-management | alerts-management | escrow-payments | parcel-management | tracking-evidence | shared |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | C | L | C | C | C | C |
+| Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | C | C | L | C | C | C |
+| Orellana Rodríguez, Mel Andree | melandree8 | L | C | C | C | C | L |
+| Raymundo Villarroel, Abigail Nadhim | AbigailRV | C | C | C | L | C | C |
+| Vera Solsol, Nayely Macarena | Macaxprogram29 | C | C | C | C | L | C |
 
 #### 5.2.3.3. Sprint Backlog 3
 
-El objetivo principal del **Sprint 3** es publicar la **primera versión de los Web Services** internos en allpatek-platform (Java / Spring Boot / MySQL). El alcance de este Sprint Backlog es solo el backend: endpoints REST y  persistencia JPA.
+El backlog del Sprint 3 reúne las tareas para publicar la primera versión del backend en `allpatek-platform`. El alcance comprende las operaciones REST y la persistencia JPA con Java, Spring Boot y MySQL.
 
 
-<div align="center">
+**Historias cubiertas por las tareas del Sprint**
 
-| Story Id | Story Title  | Story Points  |
-| :---: | :---: | :---: |
-| **US06** | Publicación y geolocalización de lote agrícola | 3 |
-| **US08** | Aceptación de propuesta y firma de contrato digital Escrow | 3 |
-| **US16** | Registro de perfil corporativo y validación fiscal | 3 |
-| **US03** | Aprobación de hito y orden de liberación de fondos | 5 |
-| **US04** | Registro y carga de evidencias fotográficas por hito | 3 |
-| **US14** | Revisión y observación técnica de evidencias de hito | 3 |
-| **Total** | | **20** |
+| Story ID | Story Title | Story Points | Tareas del informe |
+| :---: | :--- | :---: | :--- |
+| US06 | Publicación y geolocalización de lote agrícola | 3 | T001, T002, T003, T004, T005, T032, T033, T034 |
+| US16 | Registro de perfil corporativo y validación fiscal | 3 | T006, T007, T008, T009 |
+| US08 | Aceptación de propuesta y firma de contrato digital Escrow | 3 | T010, T011, T012, T013 |
+| US03 | Aprobación de hito y orden de liberación de fondos | 5 | T014, T015, T016, T017, T018 |
+| US09 | Depósito de fondos iniciales en custodia | 5 | T019, T020, T021 |
+| US04 | Registro y carga de evidencias fotográficas por hito | 3 | T022, T023, T024 |
+| US14 | Revisión y observación técnica de evidencias de hito | 3 | T025, T026, T027 |
+| US05 | Consulta de lecturas y alertas climáticas por parcela | 1 | T028, T029, T030, T031 |
+| **Total** | **8 historias** | **26 SP** | **34 tareas** |
 
-</div>
+Las estimaciones de las historias corresponden al Product Backlog; US05 conserva un punto en los sprints que incluyen alertas climáticas. Las horas de las tareas se presentan por separado.
 
 #### Tablero de Control del Sprint 3 (Sprint Board)
 
 <p align="center">
-  <img src="assets/chapter-05/trello-sprint-03.png" alt="Tablero del Sprint 3 en Trello - ALLPATEK" width="850" />
+  <a href="assets/chapter-05/trello-sprint-03.png">
+    <img src="assets/chapter-05/trello-sprint-03.png" alt="Tablero Allpatek-Sprint-03 en Trello, con tarjetas en Task, To-Do, In Progress y Done" width="900" />
+  </a>
 </p>
 
-* **Figura 5.2.3.3.1.** Captura del tablero del Sprint 3 en la herramienta de control, con el estado de las tareas.
-* **URL pública del Board:** <a href="https://trello.com/invite/b/6af3adfe4e9931bf475e1cc0/ATTIa72fe0d2bbda469b2e799bd8388d45fc57634FE6/allpatek-sprint-03" style="text-decoration: none;">Tablero Trello TerraNova</a>
+* **Figura 5.2.3.3.1.** Captura histórica del tablero Allpatek-Sprint-03 en Trello. Muestra las tareas y sus estados al momento de la captura; seleccionar la imagen permite ampliarla.
+* **URL del Board del Sprint 3:** <a href="https://trello.com/b/PffylQcc/allpatek-sprint-03">Trello – Sprint 3</a>
+
+**Distribución de tareas y esfuerzo estimado**
+
+| Integrante | Tareas | Estimación total (horas) |
+| :--- | :--- | :---: |
+| Alexander Sebastián | 4 | 18 |
+| Miguel Angel | 8 | 34 |
+| Mel Andree | 10 | 45 |
+| Abigail Nadhim | 6 | 27 |
+| Nayely Macarena | 6 | 27 |
+| **Total** | **34** | **151** |
+
+Estos valores se calculan a partir de las tareas detalladas a continuación. Las horas corresponden a estimaciones de trabajo; no representan horas efectivamente consumidas ni equivalen a Story Points.
 
 ### Tabla de Control de Estado del Sprint Backlog 3
 
+Los identificadores T001, T002, etc. son locales a este Sprint. Los estados de seguimiento son **To-Do** (pendiente), **In-Process** (en ejecución), **To-Review** (en revisión) y **Done** (finalizada). La tabla conserva el estado documentado del informe y las capturas conservan el estado histórico visible en Trello; el enlace al tablero permite consultar su evolución.
 
-| Sprint | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :--- | :--- |
-| **Sprint 3** | **US06** | Publicación y geolocalización de lote agrícola | **T001** | Listar parcelas del catálogo | Implementar el listado de parcelas en Spring Boot y responder 200 OK con colección JSON, incluso vacía. | 6 | Raymundo Villarroel, Abigail Nadhim | Done |
-| **Sprint 3** | **US06** | Publicación y geolocalización de lote agrícola | **T002** | Registrar, editar y eliminar parcelas | Exponer alta, edición y borrado de parcela con características y ubicación (201, 409, 200, 204, 404). | 6 | Raymundo Villarroel, Abigail Nadhim | Done |
-| **Sprint 3** | **US06** | Publicación y geolocalización de lote agrícola | **T003** | Documentar el catálogo de parcelas | Publicar el tag parcels en Swagger UI con verbos, parámetros y ejemplos de respuesta 200. | 4 | Raymundo Villarroel, Abigail Nadhim | Done |
-| **Sprint 3** | **US08** | Aceptación de propuesta y firma de contrato digital Escrow | **T004** | Registrar la firma digital del contrato | Implementar GET/POST /api/v1/agreements y PUT /agreements/{id} para registrar la aceptación del productor y del comerciante. | 6 | Orellana Rodríguez, Mel Andree | Done |
-| **Sprint 3** | **US08** | Aceptación de propuesta y firma de contrato digital Escrow | **T005** | Documentar el API de acuerdos | Publicar el tag agreements en Swagger UI con el cuerpo del acuerdo y las respuestas 200/201. | 4 | Orellana Rodríguez, Mel Andree | Done |
-| **Sprint 3** | **US16** | Registro de perfil corporativo y validación fiscal | **T006** | Consultar y actualizar el perfil corporativo | Implementar consulta y actualización de perfil con datos de empresa (CompanyDetails) y correo (EmailAddress), más /health y /v3/api-docs. | 5 | Orellana Rodríguez, Mel Andree | Done |
-| **Sprint 3** | **US03** | Aprobación de hito y orden de liberación de fondos | **T007** | Consultar el estado de custodia Escrow | Implementar GET/POST /api/v1/wallets y PUT /wallets/{id} para consultar el monto de demostración retenido y la tarjeta enmascarada. | 6 | Egocheaga Suyo, Miguel Angel | Done |
-| **Sprint 3** | **US03** | Aprobación de hito y orden de liberación de fondos | **T008** | Liberar fondos al aprobar un hito | Actualizar el estado de custodia en /api/v1/wallets/{id} cuando se aprueba un hito, registrando el monto de demostración asociado a la liberación. | 5 | Egocheaga Suyo, Miguel Angel | Done |
-| **Sprint 3** | **US03** | Aprobación de hito y orden de liberación de fondos | **T009** | Documentar el API de custodia | Publicar el tag escrow en Swagger UI con consulta de saldo, alta de wallet y actualización por id. | 4 | Egocheaga Suyo, Miguel Angel | Done |
-| **Sprint 3** | **US04** | Registro y carga de evidencias fotográficas por hito | **T010** | Registrar evidencias fotográficas por hito | Implementar el alta de evidencia de hito (notas, archivo, estado inicial review). | 6 | Vera Solsol, Nayely Macarena | Done |
-| **Sprint 3** | **US14** | Revisión y observación técnica de evidencias de hito | **T011** | Revisar el estado de las evidencias | Permitir al comerciante actualizar el estado a verified o accepted y conservar el registro asociado a la parcela. | 5 | Vera Solsol, Nayely Macarena | Done |
-| **Sprint 3** | **US14** | Revisión y observación técnica de evidencias de hito | **T012** | Documentar el API de evidencias | Publicar el tag tracking en Swagger UI con GET/POST de evidencias y PUT por id, incluidos los estados de revisión. | 4 | Vera Solsol, Nayely Macarena | Done |
-| **Sprint 3** | **US05** | Recepción de alertas climáticas de riesgo | **T013** | Emitir alertas climáticas de las parcelas | Calcular lecturas climáticas a partir de las coordenadas de las parcelas contratadas y de Open-Meteo, con filtro opcional ownerId. | 6 | Atauje Barreto, Alexander Sebastián | Done |
-| **Sprint 3** | **US05** | Recepción de alertas climáticas de riesgo | **T014** | Documentar el API de alertas | Publicar el tag alerts en Swagger UI con el query ownerId y el ejemplo de respuesta de lecturas. | 4 | Atauje Barreto, Alexander Sebastián | Done |
-| **Sprint 3** | **US06** | Publicación y geolocalización de lote agrícola | **T015** | Publicar la primera versión de Web Services | Configurar perfil prod, variables de MySQL y comprobar /health, Swagger y una operación persistente de parcelas en el entorno de operación. | 6 | Raymundo Villarroel, Abigail Nadhim | Done |
+| Sprint | User Story ID | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
+| Sprint 3 | US06 | T001 | Value objects y agregado Parcel | Modelar nombre, área, ubicación, suelo, costo, cultivos y media sin tipos primitivos sueltos. | 5 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | T002 | Persistencia JPA del catálogo de parcelas | Mapear entidad, embeddables y repositorio Spring Data sobre la tabla parcels. | 5 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | T003 | Servicios de aplicación de parcelas | Implementar comandos de alta/edición/borrado y query de listado con Result. | 4 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | T004 | API REST /api/v1/parcels | Exponer GET, POST, PUT y DELETE (200, 201, 204, 404, 409). | 5 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | T005 | Documentar el tag parcels en Swagger | Publicar verbos, parámetros y ejemplos de respuesta en springdoc. | 4 | Abigail Nadhim | Done |
+| Sprint 3 | US16 | T006 | Value objects de perfil corporativo | Definir EmailAddress, CompanyDetails y el agregado Profile. | 4 | Mel Andree | Done |
+| Sprint 3 | US16 | T007 | Persistencia JPA de profiles | Implementar entidad, converters y adaptador del repositorio. | 5 | Mel Andree | Done |
+| Sprint 3 | US16 | T008 | API REST de perfiles y kernel HTTP | Exponer GET/PUT /profiles/{id}, /health, CORS e i18n Accept-Language. | 5 | Mel Andree | Done |
+| Sprint 3 | US16 | T009 | OpenAPI / Swagger del kernel | Cablear springdoc y comprobar /v3/api-docs en local. | 4 | Mel Andree | Done |
+| Sprint 3 | US08 | T010 | Agregado Agreement y firmas embebidas | Modelar contrato, ids y banderas farmerSigned / merchantSigned. | 4 | Mel Andree | Done |
+| Sprint 3 | US08 | T011 | Persistencia JPA de agreements | Mapear entidad, assembler y repositorio Spring Data. | 5 | Mel Andree | Done |
+| Sprint 3 | US08 | T012 | API REST /api/v1/agreements | Exponer GET/POST y PUT /{id} para registrar la aceptación de ambas partes. | 5 | Mel Andree | Done |
+| Sprint 3 | US08 | T013 | Documentar el tag agreements en Swagger | Publicar cuerpo del acuerdo y respuestas 200/201. | 4 | Mel Andree | Done |
+| Sprint 3 | US03 | T014 | Agregado Wallet y MoneyCents | Modelar identificador, saldo en céntimos y tarjeta de demostración. | 4 | Miguel Angel | Done |
+| Sprint 3 | US03 | T015 | Persistencia JPA de wallets | Mapear wallet, embeddable de tarjeta y adaptador JPA. | 5 | Miguel Angel | Done |
+| Sprint 3 | US03 | T016 | Consulta y actualización de custodia | Exponer GET/POST /wallets y PUT /{id} con monto retenido y tarjeta enmascarada. | 5 | Miguel Angel | Done |
+| Sprint 3 | US03 | T017 | Liberación de fondos al aprobar hito | Actualizar el estado de custodia al aprobar un hito y registrar el monto de demostración. | 4 | Miguel Angel | Done |
+| Sprint 3 | US03 | T018 | Documentar el tag escrow en Swagger | Publicar alta, consulta de saldo y actualización por id. | 4 | Miguel Angel | Done |
+| Sprint 3 | US09 | T019 | Value object PaymentCard | Modelar titular, last4, expiración y marca, sin guardar el PAN completo. | 4 | Miguel Angel | Done |
+| Sprint 3 | US09 | T020 | Alta de wallet con tarjeta de demostración | Implementar POST /wallets para el depósito inicial simulado. | 4 | Miguel Angel | Done |
+| Sprint 3 | US09 | T021 | Enmascaramiento y validación de tarjeta | Devolver last4/brand en el recurso y rechazar un body incompleto. | 4 | Miguel Angel | Done |
+| Sprint 3 | US04 | T022 | Agregado Evidence y archivo embebido | Modelar hito (1–4), notas, fileName, imagen y estado inicial review. | 4 | Nayely Macarena | Done |
+| Sprint 3 | US04 | T023 | Persistencia JPA de evidencias | Mapear entidad, embeddable de archivo y repositorio Spring Data. | 5 | Nayely Macarena | Done |
+| Sprint 3 | US04 | T024 | API REST POST /api/v1/evidence | Registrar la evidencia fotográfica del agricultor (201, estado review). | 5 | Nayely Macarena | Done |
+| Sprint 3 | US14 | T025 | Transiciones de revisión técnica | Permitir PUT a verified / accepted y conservar el vínculo con la parcela. | 5 | Nayely Macarena | Done |
+| Sprint 3 | US14 | T026 | Rechazo de cambio en hito cerrado | No actualizar una evidencia si el desembolso asociado ya se ejecutó. | 4 | Nayely Macarena | Done |
+| Sprint 3 | US14 | T027 | Documentar el tag tracking en Swagger | Publicar GET/POST de evidencias y PUT por id con los estados de revisión. | 4 | Nayely Macarena | Done |
+| Sprint 3 | US05 | T028 | Modelo de lecturas y avisos climáticos | Definir ClimateReading, ClimateWarning y tonos de severidad (helada, inundación, viento). | 4 | Alexander Sebastián | Done |
+| Sprint 3 | US05 | T029 | Cliente Open-Meteo y ACL de parcelas | Obtener coordenadas vía ParcelsContextFacade y consultar el forecast. | 5 | Alexander Sebastián | Done |
+| Sprint 3 | US05 | T030 | API REST GET /api/v1/alerts | Devolver lecturas y avisos con filtro opcional ownerId. | 5 | Alexander Sebastián | Done |
+| Sprint 3 | US05 | T031 | Documentar el tag alerts en Swagger | Publicar query ownerId y ejemplo de respuesta de lecturas. | 4 | Alexander Sebastián | Done |
+| Sprint 3 | US06 | T032 | Dockerfile y perfil de producción | Contenerizar Spring Boot, puerto 8080 y variables DB_URL / DB_USERNAME / DB_PASSWORD. | 4 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | T033 | MySQL 8.4 en Aiven | Aprovisionar la base, SSL y comprobar tablas parcels, profiles, agreements, wallets, evidence. | 4 | Mel Andree | Done |
+| Sprint 3 | US06 | T034 | Despliegue en Render y verificación | Publicar el Web Service, inyectar env vars y comprobar /health, Swagger y POST de parcelas. | 5 | Mel Andree | Done |
 
 
 
 #### 5.2.3.4. Development Evidence for Sprint Review
 
+Los commits del Sprint 3 registran la construcción de los contextos del backend. La relación de repositorios, ramas, mensajes y fechas de autor en hora de Lima (UTC-05:00) permite seguir el desarrollo de cada parte.
+
 En el Sprint 3 se implementó la primera versión de los Web Services en allpatek-platform (Java / Spring Boot). Cada bounded context del Sprint Backlog 3 tiene su rama feature/*; abajo se listan los commits de implementación de ese repositorio.
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
-| --- | --- | --- | --- | --- | --- |
-| allpatek-platform | feature/shared | aa7aa48 | feat: UpdateProfileCommand | UpdateProfileCommand. | 2026-10-28 |
-| allpatek-platform | feature/shared | 74eb16a | feat: GetAllProfilesQuery | GetAllProfilesQuery. | 2026-10-29 |
-| allpatek-platform | feature/shared | b42ab18 | feat: GetProfileByIdQuery | GetProfileByIdQuery. | 2026-10-29 |
-| allpatek-platform | feature/shared | a2cbcbc | feat: ProfileRepository in shared | ProfileRepository in shared. | 2026-10-29 |
-| allpatek-platform | feature/shared | acc72d9 | feat: ProfileCommandService in shared | ProfileCommandService in shared. | 2026-10-29 |
-| allpatek-platform | feature/shared | 83fb558 | feat: ProfileQueryService in shared | ProfileQueryService in shared. | 2026-10-29 |
-| allpatek-platform | feature/shared | e324ebf | feat: auditable persistence superclass | Auditable persistence superclass. | 2026-10-29 |
-| allpatek-platform | feature/shared | 7147441 | feat: string-id persistence superclass | String-id persistence superclass. | 2026-10-29 |
-| allpatek-platform | feature/shared | 1e68e0a | feat: snake_case plural table names | Snake_case plural table names. | 2026-10-29 |
-| allpatek-platform | feature/shared | 72e3e24 | refactor: JPA converter for email | JPA converter for email. | 2026-10-29 |
-| allpatek-platform | feature/shared | 8612ca9 | refactor: JPA converter for string lists | JPA converter for string lists. | 2026-10-29 |
-| allpatek-platform | feature/shared | 9c88bb7 | feat: company details embeddable | Company details embeddable. | 2026-10-29 |
-| allpatek-platform | feature/shared | 586a4bd | feat: Profile persistence entity | Profile persistence entity. | 2026-10-29 |
-| allpatek-platform | feature/shared | 801d0fe | feat: Profile Spring Data repository | Profile Spring Data repository. | 2026-10-29 |
-| allpatek-platform | feature/shared | 6683b1f | feat: Profile persistence assembler | Profile persistence assembler. | 2026-10-29 |
-| allpatek-platform | feature/shared | 082ae3a | feat: ProfileRepository JPA adapter | ProfileRepository JPA adapter. | 2026-10-30 |
-| allpatek-platform | feature/shared | 4fd4c19 | feat: ProfileCommandService implementation | ProfileCommandService implementation. | 2026-10-30 |
-| allpatek-platform | feature/shared | dacf19e | feat: ProfileQueryService implementation | ProfileQueryService implementation. | 2026-10-30 |
-| allpatek-platform | feature/shared | c8e35f6 | feat: enable virtual threads | Enable virtual threads. | 2026-10-30 |
-| allpatek-platform | feature/shared | 01e6466 | feat: wire OpenAPI / Swagger | Wire OpenAPI / Swagger. | 2026-10-30 |
-| allpatek-platform | feature/shared | 6b8574c | feat: resolve locale from Accept-Language | Resolve locale from Accept-Language. | 2026-10-30 |
-| allpatek-platform | feature/shared | dfec650 | feat: CORS for the Angular app | CORS for the Angular app. | 2026-10-30 |
-| allpatek-platform | feature/shared | 198210b | feat: ProblemDetail from ApplicationError | ProblemDetail from ApplicationError. | 2026-10-30 |
-| allpatek-platform | feature/shared | 396c4cc | feat: Result to ResponseEntity helper | Result to ResponseEntity helper. | 2026-10-30 |
-| allpatek-platform | feature/shared | 2756a6a | feat: ProfileResource | ProfileResource. | 2026-10-30 |
-| allpatek-platform | feature/shared | 2cfb417 | feat: UpdateProfileResource | UpdateProfileResource. | 2026-10-30 |
-| allpatek-platform | feature/shared | 5f721cd | feat: Profile REST assembler | Profile REST assembler. | 2026-10-30 |
-| allpatek-platform | feature/shared | bd5a52b | feat: RFC 9457 exception handler | RFC 9457 exception handler. | 2026-10-30 |
-| allpatek-platform | feature/shared | be73176 | feat: health check endpoint | Health check endpoint. | 2026-10-30 |
-| allpatek-platform | feature/shared | e7c2d8d | feat: profiles REST API | Profiles REST API. | 2026-10-30 |
-| allpatek-platform | feature/agreements-management | 2b80f17 | feat: leave contracts out of the first platform drop | Leave contracts out of the first platform drop. | 2026-11-08 |
-| allpatek-platform | feature/agreements-management | e66bc2a | feat: keep agreement ids off primitives | Keep agreement ids off primitives. | 2026-11-01 |
-| allpatek-platform | feature/agreements-management | 1c03658 | feat: stamp contracts with a created-at date | Stamp contracts with a created-at date. | 2026-11-01 |
-| allpatek-platform | feature/agreements-management | cb8609a | feat: hold the merchant display name on the contract | Hold the merchant display name on the contract. | 2026-11-01 |
-| allpatek-platform | feature/agreements-management | cbd9c0d | feat: split agreement reads into a query service | Split agreement reads into a query service. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | 2370391 | feat: store agreements in a JPA entity | Store agreements in a JPA entity. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | ddf1ccd | feat: embed farmer and merchant signatures | Embed farmer and merchant signatures. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | a7edfa1 | feat: talk to agreements through Spring Data | Talk to agreements through Spring Data. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | f21451c | feat: assemble agreements in and out of persistence | Assemble agreements in and out of persistence. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | b9655b8 | feat: adapt the agreement repository to JPA | Adapt the agreement repository to JPA. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | 4bb6c63 | feat: handle save-agreement in the application layer | Handle save-agreement in the application layer. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | 6b5f18b | feat: handle agreement listing in the application layer | Handle agreement listing in the application layer. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | 3987741 | feat: shape the agreement REST payload | Shape the agreement REST payload. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | 4786db7 | feat: turn agreements into REST resources | Turn agreements into REST resources. | 2026-11-02 |
-| allpatek-platform | feature/agreements-management | 596eb15 | feat: publish contracts at /api/v1/agreements | Publish contracts at /api/v1/agreements. | 2026-11-02 |
-| allpatek-platform | feature/alerts-management | 53b577d | feat: add frost flood and wind warning copy | Add descriptive warning messages for frost, flooding, and strong winds. | 2026-11-06 |
-| allpatek-platform | feature/alerts-management | 699f564 | feat: add the parcel name shown on climate warnings | Include the parcel name in climate warning details. | 2026-11-06 |
-| allpatek-platform | feature/alerts-management | d448a85 | feat: add warning severity tones for field alerts | Define severity indicators for agricultural climate warnings. | 2026-11-06 |
-| allpatek-platform | feature/alerts-management | 59cd7c4 | feat: add a snapshot of current climate metrics | Capture current weather metrics for parcel climate monitoring. | 2026-11-06 |
-| allpatek-platform | feature/alerts-management | a019141 | feat: register farmer climate alerts under /api/v1/alerts | Register the farmer climate alerts REST endpoint at /api/v1/alerts. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | b9c0e9e | feat: present climate readings as REST resources | Expose climate readings as REST resources. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | 757c2d1 | feat: present climate readings in the REST payload | Include climate readings in REST response payloads. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | b52ef1a | feat: present climate warnings in the REST payload | Include climate warnings in REST response payloads. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | a9cdb16 | feat: integrate Open-Meteo forecast client inside alerts infrastructure | Integrate the Open-Meteo forecast client into the alerts infrastructure. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | 6948408 | feat: load parcel weather through the parcels ACL | Retrieve parcel weather data through the parcels Anti-Corruption Layer. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | 4d49405 | feat: integrate the climate alerts query service | Connect the application query service for retrieving climate alerts. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | d88a1bb | feat: integrate a weather forecast outbound port | Define the outbound port for accessing weather forecasts. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | 2aeef3a | feat: add a query that loads alerts by parcel owner | Add an application query to retrieve climate alerts by parcel owner. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | 708379a | feat: add climate readings that derive field alerts | Model climate readings used to derive field-specific alerts. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | 12c49fc | feat: add a climate warning composed for one parcel | Model a climate warning associated with an individual parcel. | 2026-11-07 |
-| allpatek-platform | feature/alerts-management | a6ef627 | feat: register farmer climate alerts under /api/v1/alerts | Register the farmer climate alerts REST endpoint at /api/v1/alerts. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 057667b | feat: present climate readings as REST resources | Expose climate readings as REST resources. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | cab03bb | feat: present climate readings in the REST payload | Include climate readings in REST response payloads. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 6fb481b | feat: present climate warnings in the REST payload | Include climate warnings in REST response payloads. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 01c2c5f | feat: integrate Open-Meteo forecast client inside alerts infrastructure | Integrate the Open-Meteo forecast client into the alerts infrastructure. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | d0ad251 | feat: load parcel weather through the parcels ACL | Retrieve parcel weather data through the parcels Anti-Corruption Layer. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 9215c17 | feat: integrate the climate alerts query service | Connect the application query service for retrieving climate alerts. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 3ce544f | feat: integrate a weather forecast outbound port | Define the outbound port for accessing weather forecasts. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | c8e2fc5 | feat: add a query that loads alerts by parcel owner | Add an application query to retrieve climate alerts by parcel owner. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 26aa3cc | feat: add climate readings that derive field alerts | Model climate readings used to derive field-specific alerts. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 6800fef | feat: add a climate warning composed for one parcel | Model a climate warning associated with an individual parcel. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 713a5e4 | feat: add frost flood and wind warning copy | Add descriptive warning messages for frost, flooding, and strong winds. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 1026635 | feat: add the parcel name shown on climate warnings | Include the parcel name in climate warning details. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | b3d3a93 | feat: add warning severity tones for field alerts | Define severity indicators for agricultural climate warnings. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 9c24b49 | feat: add a snapshot of current climate metrics | Capture current weather metrics for parcel climate monitoring. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | b080e51 | feat: add weather condition mapping from Open-Meteo codes | Map Open-Meteo weather codes to application weather conditions. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | f38a7a8 | feat: add parcel coordinates for forecast lookup | Provide parcel coordinates for weather forecast requests. | 2026-11-08 |
-| allpatek-platform | feature/alerts-management | 9464d99 | feat: add a geo point used by parcel weather | Introduce a geographic point for parcel weather coordinates. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | d461d46 | feat: define parcel name helper | Add the ParcelName value object, which rejects blank names and trims the stored value. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | c3093ab | feat: define listing status for a parcel | Add the ParcelStatus enum (available, in_production, maintenance) with parsing from API strings and conversion back to the API format. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 5a1829a | feat: define parcel area in hectares | Add the ParcelArea value object that stores the parcel area as a trimmed string. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | de22c0a | feat: define parcel location coordinates | Add the ParcelLocation value object that stores the parcel location as a trimmed string. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | fe4124d | feat: define soil type on the parcel | Add the SoilType value object that stores the parcel soil type as a trimmed string. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 483e6db | feat: define campaign cost helpers | Add the CampaignCost value object that stores the campaign cost as a trimmed string. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 374ce0c | feat: define campaign duration and start month | Add the CampaignSchedule value object with the campaign duration in months (never negative) and its start month. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 9f551bb | feat: define a crop grown on the parcel | Add the CropName value object that represents a single crop grown on the parcel. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | abf94ff | feat: coordinate crops planted together | Add the Crops value object, an immutable list of CropName built from plain strings and convertible back to them. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 8d6f87c | feat: define parcel image urls | Add the ParcelMedia value object with the main image URL and the image list, defaulting the list to the main image when empty. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 843768f | feat: define the parcel entity | Add the Parcel aggregate root that groups the parcel value objects and its owner profile id, applying defaults for optional fields. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 9028eec | feat: expose parcel creation as a command | Add the CreateParcelCommand record with the fields required to register a new parcel. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 2b8799c | feat: expose parcel updates as a command | Add the UpdateParcelCommand record with the fields used to modify an existing parcel. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 757e17e | feat: expose parcel deletion as a command | Add the DeleteParcelCommand record that identifies the parcel to remove by its id. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | c0f557d | feat: coordinate parcel catalog reads | Add the GetAllParcelsQuery record used to request the full parcel catalog. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | d92108f | feat: expose parcel persistence through a repository port | Add the ParcelRepository domain port with save, find by id, exists by id, find all and delete by id operations. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | ab78f21 | feat: coordinate parcel writes in the application layer | Add the ParcelCommandService interface that handles the create, update and delete parcel commands and returns Result values. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | efd6c18 | feat: coordinate parcel reads in the application layer | Add the ParcelQueryService interface that handles the GetAllParcelsQuery. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | e1bfed5 | feat: expose parcels as a JPA entity | Add the ParcelPersistenceEntity mapped to the parcels table, with embedded schedule and media and crops stored through a string list converter. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 66d730f | feat: expose campaign schedule as a JPA embeddable | Add the CampaignSchedulePersistenceEmbeddable that maps the duration_months and start_month columns. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | f1f335a | feat: expose parcel media as a JPA embeddable | Add the ParcelMediaPersistenceEmbeddable that maps the image_url column and the image list. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | a4ee837 | feat: expose parcel persistence through Spring Data | Add the ParcelPersistenceRepository Spring Data JPA interface for parcel persistence entities. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 0beb21a | feat: coordinate parcel mapping to persistence | Add the ParcelPersistenceAssembler that converts parcels between the domain model and the JPA persistence entity. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 7afa010 | feat: expose parcel persistence through the JPA adapter | Add the ParcelRepositoryImpl adapter that implements the ParcelRepository port on top of Spring Data JPA. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 8dac756 | feat: coordinate create update and delete parcel commands | Implement ParcelCommandService, validating the id, rejecting duplicate parcels and returning not found errors on update or delete. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | caf7beb | feat: coordinate parcel catalog queries | Implement ParcelQueryService with a read-only transaction that returns all stored parcels. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 259177b | feat: expose parcel location to other contexts | Add the ParcelLocation ACL record with the parcel id, name and location shared with other bounded contexts. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | bcd844f | feat: expose a parcels ACL for climate lookups | Add the ParcelsContextFacade interface that returns parcel locations by owner for climate lookups. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | a3d4a47 | feat: coordinate the parcels ACL implementation | Implement ParcelsContextFacade by filtering stored parcels by owner and mapping them to ParcelLocation records. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 0c0cf31 | feat: define the parcel REST payload | Add the ParcelResource REST payload with validation on the id, owner id, name and location fields. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 016ea54 | feat: render parcels as REST resources | Add the ParcelResourceAssembler that maps parcels to REST resources and REST resources to create and update commands. | 2026-11-08 |
-| allpatek-platform | feature/parcel-management | 864d4f7 | feat: mount parcel routes at /api/v1/parcels | Add the ParcelsController with GET, POST, PUT and DELETE endpoints under /api/v1/parcels. | 2026-11-08 |
-| allpatek-platform | feature/escrow-payments | 962ac4f | feat: introduce wallet identifiers | Add the WalletId value object used to identify a demonstration vault. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 4380249 | feat: introduce money stored as cents | Add MoneyCents to store the opening balance in cents. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 728a77b | feat: introduce payment card details | Add PaymentCard with holder, last 4 digits, expiry and brand. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | cdb81be | feat: introduce the wallet aggregate | Add the Wallet aggregate that groups the profile, the card and the opening balance. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | b3e5e4b | feat: connect save-wallet writes | Add SaveWalletCommand for creating or updating a wallet. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 70ad0e8 | feat: connect wallet listing reads | Add GetAllWalletsQuery to list the stored wallets. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 4ebc991 | feat: connect the wallet repository port | Add the WalletRepository domain port. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | e9a7760 | feat: implement wallet commands | Add WalletCommandService for save-wallet writes. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | f418bd2 | feat: implement wallet queries | Add WalletQueryService for wallet listing reads. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | bba6733 | feat: persist wallets with JPA | Add WalletPersistenceEntity mapped to the wallets table. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 73e5c00 | feat: persist card fields on the wallet | Add PaymentCardPersistenceEmbeddable for the card columns. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 303f589 | feat: persist wallets through Spring Data | Add the Spring Data JPA repository for wallets. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | d3785af | feat: build wallet persistence mapping | Add WalletPersistenceAssembler between the domain model and JPA. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 938a52c | feat: build the JPA wallet adapter | Add WalletRepositoryImpl on top of Spring Data. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 46ffee3 | feat: implement command handling for wallets | Implement WalletCommandService with a transactional save. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | 4f9bf28 | feat: implement query handling for wallets | Implement WalletQueryService with a read-only listing. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | a1fd848 | feat: build the wallet REST resource | Add WalletResource as the REST payload. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | ba1d7c3 | feat: build wallet resource mapping | Add WalletResourceAssembler to map wallets to REST resources. | 2026-11-07 |
-| allpatek-platform | feature/escrow-payments | e401018 | feat: register wallet routes | Add WalletsController with GET/POST /api/v1/wallets and PUT /wallets/{id}. | 2026-11-07 |
-| allpatek-platform | feature/tracking-evidence | d1fa5c3 | feat: attach evidence routes under | Register REST controller endpoints and request mappings for evidence | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 7976d83 | feat: ship evidence resource mapping | Map domain entities to API resource DTOs and responses| 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 006b15c | feat: ship the evidence REST payload |Define JSON request schemas and payload validation rules  | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | d8b4142 | feat: orchestrate evidence listing queries | Implement query handlers for listing and filtering evidence records | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 776e192 | feat: orchestrate save-evidence command handling | Add command handlers and transaction flow for saving evidence | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 97f5a77 | feat: persist evidence through the JPA adapter | Connect domain repository to Spring Data JPA implementation | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 985b519 | feat: persist evidence mapping in the assembler |Add entity-to-domain mapping logic in the persistence layer  | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | f03df4a | feat: persist evidence through the plataform evidence API store |Expose platform storage interface for evidence persistence  | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 4cd80d3 | feat: persist evidence files as an embeddable | Define JPA @Embeddable class for storing file metadata | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 4dbb13d | feat: persist evidence with a JPA entity | Create base JPA entity model and table mapping for evidence | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 48380dc | feat: orchestrate evidence reads in the application layer | Define JPA @Embeddable class for storing file metadata | 2026-11-08 |
-| allpatek-platform | feature/tracking-evidence | 4ae606e | feat: feat: orchestrate evidence writes in the application layer | Create base JPA entity model and table mapping for evidence | 2026-11-08 |
+| :---: | :---: | :---: | :--- | :--- | :---: |
+| allpatek-platform | feature/shared | [aa7aa48](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/aa7aa489bdea) | feat: UpdateProfileCommand | UpdateProfileCommand. | 2026-10-28 |
+| allpatek-platform | feature/shared | [74eb16a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/74eb16a419e7) | feat: GetAllProfilesQuery | GetAllProfilesQuery. | 2026-10-29 |
+| allpatek-platform | feature/shared | [b42ab18](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/b42ab18c2723) | feat: GetProfileByIdQuery | GetProfileByIdQuery. | 2026-10-29 |
+| allpatek-platform | feature/shared | [a2cbcbc](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/a2cbcbcfdf09) | feat: ProfileRepository in shared | ProfileRepository in shared. | 2026-10-29 |
+| allpatek-platform | feature/shared | [acc72d9](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/acc72d94d75c) | feat: ProfileCommandService in shared | ProfileCommandService in shared. | 2026-10-29 |
+| allpatek-platform | feature/shared | [83fb558](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/83fb558161d2) | feat: ProfileQueryService in shared | ProfileQueryService in shared. | 2026-10-29 |
+| allpatek-platform | feature/shared | [e324ebf](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/e324ebf84525) | feat: auditable persistence superclass | Auditable persistence superclass. | 2026-10-29 |
+| allpatek-platform | feature/shared | [7147441](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/7147441f1661) | feat: string-id persistence superclass | String-id persistence superclass. | 2026-10-29 |
+| allpatek-platform | feature/shared | [1e68e0a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/1e68e0a0ffd1) | feat: snake_case plural table names | Snake_case plural table names. | 2026-10-29 |
+| allpatek-platform | feature/shared | [72e3e24](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/72e3e245f338) | refactor: JPA converter for email | JPA converter for email. | 2026-10-29 |
+| allpatek-platform | feature/shared | [8612ca9](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/8612ca91be08) | refactor: JPA converter for string lists | JPA converter for string lists. | 2026-10-29 |
+| allpatek-platform | feature/shared | [9c88bb7](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/9c88bb74264b) | feat: company details embeddable | Company details embeddable. | 2026-10-29 |
+| allpatek-platform | feature/shared | [586a4bd](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/586a4bdf1406) | feat: Profile persistence entity | Profile persistence entity. | 2026-10-29 |
+| allpatek-platform | feature/shared | [801d0fe](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/801d0fefec54) | feat: Profile Spring Data repository | Profile Spring Data repository. | 2026-10-29 |
+| allpatek-platform | feature/shared | [6683b1f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/6683b1fcae49) | feat: Profile persistence assembler | Profile persistence assembler. | 2026-10-29 |
+| allpatek-platform | feature/shared | [082ae3a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/082ae3a3326a) | feat: ProfileRepository JPA adapter | ProfileRepository JPA adapter. | 2026-10-30 |
+| allpatek-platform | feature/shared | [4fd4c19](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4fd4c194c03f) | feat: ProfileCommandService implementation | ProfileCommandService implementation. | 2026-10-30 |
+| allpatek-platform | feature/shared | [dacf19e](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/dacf19e1c24c) | feat: ProfileQueryService implementation | ProfileQueryService implementation. | 2026-10-30 |
+| allpatek-platform | feature/shared | [c8e35f6](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/c8e35f669e53) | feat: enable virtual threads | Enable virtual threads. | 2026-10-30 |
+| allpatek-platform | feature/shared | [01e6466](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/01e6466b3e34) | feat: wire OpenAPI / Swagger | Wire OpenAPI / Swagger. | 2026-10-30 |
+| allpatek-platform | feature/shared | [6b8574c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/6b8574c4f925) | feat: resolve locale from Accept-Language | Resolve locale from Accept-Language. | 2026-10-30 |
+| allpatek-platform | feature/shared | [dfec650](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/dfec6509fbaa) | feat: CORS for the Angular app | CORS for the Angular app. | 2026-10-30 |
+| allpatek-platform | feature/shared | [198210b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/198210b5261e) | feat: ProblemDetail from ApplicationError | ProblemDetail from ApplicationError. | 2026-10-30 |
+| allpatek-platform | feature/shared | [396c4cc](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/396c4ccc857d) | feat: Result to ResponseEntity helper | Result to ResponseEntity helper. | 2026-10-30 |
+| allpatek-platform | feature/shared | [2756a6a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/2756a6a8adec) | feat: ProfileResource | ProfileResource. | 2026-10-30 |
+| allpatek-platform | feature/shared | [2cfb417](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/2cfb417736a8) | feat: UpdateProfileResource | UpdateProfileResource. | 2026-10-30 |
+| allpatek-platform | feature/shared | [5f721cd](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/5f721cdaf157) | feat: Profile REST assembler | Profile REST assembler. | 2026-10-30 |
+| allpatek-platform | feature/shared | [bd5a52b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/bd5a52b71fef) | feat: RFC 9457 exception handler | RFC 9457 exception handler. | 2026-10-30 |
+| allpatek-platform | feature/shared | [be73176](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/be73176682db) | feat: health check endpoint | Health check endpoint. | 2026-10-30 |
+| allpatek-platform | feature/shared | [e7c2d8d](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/e7c2d8d11266) | feat: profiles REST API | Profiles REST API. | 2026-10-30 |
+| allpatek-platform | feature/agreements-management | [2b80f17](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/2b80f17267e5) | feat: leave contracts out of the first platform drop | Leave contracts out of the first platform drop. | 2026-11-08 |
+| allpatek-platform | feature/agreements-management | [e66bc2a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/e66bc2a7de8c) | feat: keep agreement ids off primitives | Keep agreement ids off primitives. | 2026-11-01 |
+| allpatek-platform | feature/agreements-management | [1c03658](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/1c036583e50a) | feat: stamp contracts with a created-at date | Stamp contracts with a created-at date. | 2026-11-01 |
+| allpatek-platform | feature/agreements-management | [cb8609a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/cb8609a2e1a1) | feat: hold the merchant display name on the contract | Hold the merchant display name on the contract. | 2026-11-01 |
+| allpatek-platform | feature/agreements-management | [cbd9c0d](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/cbd9c0d17356) | feat: split agreement reads into a query service | Split agreement reads into a query service. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [2370391](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/23703917ffaa) | feat: store agreements in a JPA entity | Store agreements in a JPA entity. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [ddf1ccd](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/ddf1ccd8b6d0) | feat: embed farmer and merchant signatures | Embed farmer and merchant signatures. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [a7edfa1](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/a7edfa183593) | feat: talk to agreements through Spring Data | Talk to agreements through Spring Data. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [f21451c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/f21451c23dd1) | feat: assemble agreements in and out of persistence | Assemble agreements in and out of persistence. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [b9655b8](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/b9655b875bee) | feat: adapt the agreement repository to JPA | Adapt the agreement repository to JPA. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [4bb6c63](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4bb6c63d45db) | feat: handle save-agreement in the application layer | Handle save-agreement in the application layer. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [6b5f18b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/6b5f18bd2263) | feat: handle agreement listing in the application layer | Handle agreement listing in the application layer. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [3987741](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/3987741d98e4) | feat: shape the agreement REST payload | Shape the agreement REST payload. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [4786db7](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4786db767a0a) | feat: turn agreements into REST resources | Turn agreements into REST resources. | 2026-11-02 |
+| allpatek-platform | feature/agreements-management | [596eb15](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/596eb150ed47) | feat: publish contracts at /api/v1/agreements | Publish contracts at /api/v1/agreements. | 2026-11-02 |
+| allpatek-platform | feature/alerts-management | [53b577d](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/53b577deb48b) | feat: add frost flood and wind warning copy | Add descriptive warning messages for frost, flooding, and strong winds. | 2026-11-06 |
+| allpatek-platform | feature/alerts-management | [699f564](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/699f564b021b) | feat: add the parcel name shown on climate warnings | Include the parcel name in climate warning details. | 2026-11-06 |
+| allpatek-platform | feature/alerts-management | [d448a85](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/d448a8539c6b) | feat: add warning severity tones for field alerts | Define severity indicators for agricultural climate warnings. | 2026-11-06 |
+| allpatek-platform | feature/alerts-management | [59cd7c4](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/59cd7c492b9f) | feat: add a snapshot of current climate metrics | Capture current weather metrics for parcel climate monitoring. | 2026-11-06 |
+| allpatek-platform | feature/alerts-management | [a019141](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/a019141a3a05) | feat: register farmer climate alerts under /api/v1/alerts | Register the farmer climate alerts REST endpoint at /api/v1/alerts. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [b9c0e9e](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/b9c0e9e8a880) | feat: present climate readings as REST resources | Expose climate readings as REST resources. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [757c2d1](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/757c2d173034) | feat: present climate readings in the REST payload | Include climate readings in REST response payloads. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [b52ef1a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/b52ef1ad3e44) | feat: present climate warnings in the REST payload | Include climate warnings in REST response payloads. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [a9cdb16](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/a9cdb162c03b) | feat: integrate Open-Meteo forecast client inside alerts infrastructure | Integrate the Open-Meteo forecast client into the alerts infrastructure. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [6948408](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/69484083fcd5) | feat: load parcel weather through the parcels ACL | Retrieve parcel weather data through the parcels Anti-Corruption Layer. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [4d49405](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4d494058a3e7) | feat: integrate the climate alerts query service | Connect the application query service for retrieving climate alerts. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [d88a1bb](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/d88a1bbf79d6) | feat: integrate a weather forecast outbound port | Define the outbound port for accessing weather forecasts. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [2aeef3a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/2aeef3a14ddc) | feat: add a query that loads alerts by parcel owner | Add an application query to retrieve climate alerts by parcel owner. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [708379a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/708379ae04b0) | feat: add climate readings that derive field alerts | Model climate readings used to derive field-specific alerts. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [12c49fc](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/12c49fcb2fce) | feat: add a climate warning composed for one parcel | Model a climate warning associated with an individual parcel. | 2026-11-07 |
+| allpatek-platform | feature/alerts-management | [a6ef627](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/a6ef627cfe8a) | feat: register farmer climate alerts under /api/v1/alerts | Register the farmer climate alerts REST endpoint at /api/v1/alerts. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [057667b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/057667bc5693) | feat: present climate readings as REST resources | Expose climate readings as REST resources. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [cab03bb](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/cab03bb0cd34) | feat: present climate readings in the REST payload | Include climate readings in REST response payloads. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [6fb481b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/6fb481b6f4d4) | feat: present climate warnings in the REST payload | Include climate warnings in REST response payloads. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [01c2c5f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/01c2c5fb121e) | feat: integrate Open-Meteo forecast client inside alerts infrastructure | Integrate the Open-Meteo forecast client into the alerts infrastructure. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [d0ad251](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/d0ad251411a0) | feat: load parcel weather through the parcels ACL | Retrieve parcel weather data through the parcels Anti-Corruption Layer. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [9215c17](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/9215c17ad181) | feat: integrate the climate alerts query service | Connect the application query service for retrieving climate alerts. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [3ce544f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/3ce544f26ad5) | feat: integrate a weather forecast outbound port | Define the outbound port for accessing weather forecasts. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [c8e2fc5](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/c8e2fc5054c1) | feat: add a query that loads alerts by parcel owner | Add an application query to retrieve climate alerts by parcel owner. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [26aa9cc](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/26aa9ccac388) | feat: add climate readings that derive field alerts | Model climate readings used to derive field-specific alerts. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [6800fef](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/6800fefdd4dc) | feat: add a climate warning composed for one parcel | Model a climate warning associated with an individual parcel. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [713a5e4](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/713a5e42672a) | feat: add frost flood and wind warning copy | Add descriptive warning messages for frost, flooding, and strong winds. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [1026635](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/1026635e665c) | feat: add the parcel name shown on climate warnings | Include the parcel name in climate warning details. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [b3d3a93](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/b3d3a9382437) | feat: add warning severity tones for field alerts | Define severity indicators for agricultural climate warnings. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [9c24b49](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/9c24b49a22ab) | feat: add a snapshot of current climate metrics | Capture current weather metrics for parcel climate monitoring. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [b080e51](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/b080e51b46e0) | feat: add weather condition mapping from Open-Meteo codes | Map Open-Meteo weather codes to application weather conditions. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [f38a7a8](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/f38a7a83a5f4) | feat: add parcel coordinates for forecast lookup | Provide parcel coordinates for weather forecast requests. | 2026-11-08 |
+| allpatek-platform | feature/alerts-management | [9464d99](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/9464d996a932) | feat: add a geo point used by parcel weather | Introduce a geographic point for parcel weather coordinates. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [d461d46](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/d461d4658290) | feat: define parcel name helper | Add the ParcelName value object, which rejects blank names and trims the stored value. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [c3093ab](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/c3093ab6b911) | feat: define listing status for a parcel | Add the ParcelStatus enum (available, in_production, maintenance) with parsing from API strings and conversion back to the API format. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [5a1829a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/5a1829afb338) | feat: define parcel area in hectares | Add the ParcelArea value object that stores the parcel area as a trimmed string. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [de22c0a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/de22c0a840c8) | feat: define parcel location coordinates | Add the ParcelLocation value object that stores the parcel location as a trimmed string. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [fe4124d](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/fe4124d143c8) | feat: define soil type on the parcel | Add the SoilType value object that stores the parcel soil type as a trimmed string. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [483e6db](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/483e6db4a3db) | feat: define campaign cost helpers | Add the CampaignCost value object that stores the campaign cost as a trimmed string. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [374ce0c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/374ce0cc7dc6) | feat: define campaign duration and start month | Add the CampaignSchedule value object with the campaign duration in months (never negative) and its start month. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [9f551bb](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/9f551bbb849f) | feat: define a crop grown on the parcel | Add the CropName value object that represents a single crop grown on the parcel. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [abf94ff](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/abf94ff736b1) | feat: coordinate crops planted together | Add the Crops value object, an immutable list of CropName built from plain strings and convertible back to them. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [8d6f87c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/8d6f87c2db5b) | feat: define parcel image urls | Add the ParcelMedia value object with the main image URL and the image list, defaulting the list to the main image when empty. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [843768f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/843768f531cc) | feat: define the parcel entity | Add the Parcel aggregate root that groups the parcel value objects and its owner profile id, applying defaults for optional fields. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [9028eec](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/9028eec7497f) | feat: expose parcel creation as a command | Add the CreateParcelCommand record with the fields required to register a new parcel. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [2b8799c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/2b8799cfefaf) | feat: expose parcel updates as a command | Add the UpdateParcelCommand record with the fields used to modify an existing parcel. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [757e17e](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/757e17ee5978) | feat: expose parcel deletion as a command | Add the DeleteParcelCommand record that identifies the parcel to remove by its id. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [c0f557d](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/c0f557d1b0de) | feat: coordinate parcel catalog reads | Add the GetAllParcelsQuery record used to request the full parcel catalog. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [d92108f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/d92108f1bac9) | feat: expose parcel persistence through a repository port | Add the ParcelRepository domain port with save, find by id, exists by id, find all and delete by id operations. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [ab78f21](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/ab78f217778e) | feat: coordinate parcel writes in the application layer | Add the ParcelCommandService interface that handles the create, update and delete parcel commands and returns Result values. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [efd6c18](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/efd6c185f38a) | feat: coordinate parcel reads in the application layer | Add the ParcelQueryService interface that handles the GetAllParcelsQuery. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [e1bfed5](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/e1bfed5ec2e0) | feat: expose parcels as a JPA entity | Add the ParcelPersistenceEntity mapped to the parcels table, with embedded schedule and media and crops stored through a string list converter. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [66d730f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/66d730fc0a68) | feat: expose campaign schedule as a JPA embeddable | Add the CampaignSchedulePersistenceEmbeddable that maps the duration_months and start_month columns. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [f1f335a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/f1f335a84550) | feat: expose parcel media as a JPA embeddable | Add the ParcelMediaPersistenceEmbeddable that maps the image_url column and the image list. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [a4ee837](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/a4ee837d5aa7) | feat: expose parcel persistence through Spring Data | Add the ParcelPersistenceRepository Spring Data JPA interface for parcel persistence entities. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [0beb21a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/0beb21a4abbc) | feat: coordinate parcel mapping to persistence | Add the ParcelPersistenceAssembler that converts parcels between the domain model and the JPA persistence entity. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [7afa010](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/7afa0102dd04) | feat: expose parcel persistence through the JPA adapter | Add the ParcelRepositoryImpl adapter that implements the ParcelRepository port on top of Spring Data JPA. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [8dac756](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/8dac7566f20a) | feat: coordinate create update and delete parcel commands | Implement ParcelCommandService, validating the id, rejecting duplicate parcels and returning not found errors on update or delete. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [caf7beb](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/caf7bebad9bf) | feat: coordinate parcel catalog queries | Implement ParcelQueryService with a read-only transaction that returns all stored parcels. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [259177b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/259177bda01c) | feat: expose parcel location to other contexts | Add the ParcelLocation ACL record with the parcel id, name and location shared with other bounded contexts. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [bcd844f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/bcd844f5da28) | feat: expose a parcels ACL for climate lookups | Add the ParcelsContextFacade interface that returns parcel locations by owner for climate lookups. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [a3d4a47](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/a3d4a4796954) | feat: coordinate the parcels ACL implementation | Implement ParcelsContextFacade by filtering stored parcels by owner and mapping them to ParcelLocation records. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [0c0cf31](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/0c0cf31701a1) | feat: define the parcel REST payload | Add the ParcelResource REST payload with validation on the id, owner id, name and location fields. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [016ea54](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/016ea54b0f75) | feat: render parcels as REST resources | Add the ParcelResourceAssembler that maps parcels to REST resources and REST resources to create and update commands. | 2026-11-08 |
+| allpatek-platform | feature/parcel-management | [864d4f7](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/864d4f714c62) | feat: mount parcel routes at /api/v1/parcels | Add the ParcelsController with GET, POST, PUT and DELETE endpoints under /api/v1/parcels. | 2026-11-08 |
+| allpatek-platform | feature/escrow-payments | [962ac4f](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/962ac4f20141) | feat: introduce wallet identifiers | Add the WalletId value object used to identify a demonstration vault. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [4380249](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/438024926553) | feat: introduce money stored as cents | Add MoneyCents to store the opening balance in cents. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [728a77b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/728a77b1064d) | feat: introduce payment card details | Add PaymentCard with holder, last 4 digits, expiry and brand. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [cdb81be](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/cdb81be40d41) | feat: introduce the wallet aggregate | Add the Wallet aggregate that groups the profile, the card and the opening balance. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [b3e5e4b](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/b3e5e4b5377e) | feat: connect save-wallet writes | Add SaveWalletCommand for creating or updating a wallet. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [70ad0e8](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/70ad0e80c052) | feat: connect wallet listing reads | Add GetAllWalletsQuery to list the stored wallets. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [4ebc991](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4ebc9916356e) | feat: connect the wallet repository port | Add the WalletRepository domain port. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [e9a7760](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/e9a7760a207d) | feat: implement wallet commands | Add WalletCommandService for save-wallet writes. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [f418bd2](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/f418bd2d436b) | feat: implement wallet queries | Add WalletQueryService for wallet listing reads. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [bba6733](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/bba673379115) | feat: persist wallets with JPA | Add WalletPersistenceEntity mapped to the wallets table. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [73e5c00](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/73e5c003ecc1) | feat: persist card fields on the wallet | Add PaymentCardPersistenceEmbeddable for the card columns. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [303f589](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/303f589eed52) | feat: persist wallets through Spring Data | Add the Spring Data JPA repository for wallets. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [d3785af](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/d3785af2d5e4) | feat: build wallet persistence mapping | Add WalletPersistenceAssembler between the domain model and JPA. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [938a52c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/938a52c3b870) | feat: build the JPA wallet adapter | Add WalletRepositoryImpl on top of Spring Data. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [46ffee3](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/46ffee34be5c) | feat: implement command handling for wallets | Implement WalletCommandService with a transactional save. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [4f9bf28](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4f9bf281ab88) | feat: implement query handling for wallets | Implement WalletQueryService with a read-only listing. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [a1fd848](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/a1fd8486501c) | feat: build the wallet REST resource | Add WalletResource as the REST payload. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [ba1d7c3](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/ba1d7c3f063a) | feat: build wallet resource mapping | Add WalletResourceAssembler to map wallets to REST resources. | 2026-11-07 |
+| allpatek-platform | feature/escrow-payments | [e401018](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/e401018991fb) | feat: register wallet routes | Add WalletsController with GET/POST /api/v1/wallets and PUT /wallets/{id}. | 2026-11-07 |
+| allpatek-platform | feature/tracking-evidence | [d1fa5c3](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/d1fa5c30e1e9) | feat: attach evidence routes under /api/v1/evidence | Register REST controller endpoints and request mappings for evidence | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [7976d83](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/7976d83f94e1) | feat: ship evidence resource mapping | Map domain entities to API resource DTOs and responses | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [006b15c](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/006b15c3ab93) | feat: ship the evidence REST payload | Define JSON request schemas and payload validation rules | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [d8b4142](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/d8b4142ae494) | feat: orchestrate evidence listing queries | Implement query handlers for listing and filtering evidence records | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [776e192](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/776e192df1d4) | feat: orchestrate save-evidence command handling | Add command handlers and transaction flow for saving evidence | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [97f5a77](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/97f5a77ced37) | feat: persist evidence through the JPA adapter | Connect domain repository to Spring Data JPA implementation | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [985b519](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/985b51958db8) | feat: persist evidence mapping in the assembler | Add entity-to-domain mapping logic in the persistence layer | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [f03df4a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/f03df4af23e6) | feat: persist evidence through the platform evidence API store | Expose platform storage interface for evidence persistence | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [4cd80d3](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4cd80d3b8772) | feat: persist evidence files as an embeddable | Define JPA @Embeddable class for storing file metadata | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [4dbb13d](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4dbb13d30602) | feat: persist evidence with a JPA entity | Create base JPA entity model and table mapping for evidence | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [48380dc](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/48380dc8ad51) | feat: orchestrate evidence reads in the application layer | Define JPA @Embeddable class for storing file metadata | 2026-11-08 |
+| allpatek-platform | feature/tracking-evidence | [4ae606e](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/4ae606ede2c2) | feat: orchestrate evidence writes in the application layer | Create base JPA entity model and table mapping for evidence | 2026-11-08 |
 
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
 
-Repositorio allpatek-platform en GitHub: código fuente, commits y build con Maven.
+Las evidencias del Sprint 3 reúnen el código y los commits de `allpatek-platform`, junto con la construcción del backend mediante Maven. Su revisión permite reconocer la versión de servicios desarrollada en esta iteración.
 
 <p align="center">
   <img src="assets/chapter-05/imgrepositorio.png" alt="Repositorio allpatek-platform en GitHub" width="850" />
@@ -3878,26 +4126,26 @@ phpMyAdmin sobre allpatek-os: tablas agreements, evidence, parcels, profiles y w
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
 
-Los Web Services de este sprint (allpatek-platform) se documentaron con springdoc. La spec OpenAPI es la misma en local y en Render: si un endpoint aparece en Swagger, está en la API. Lo que cubre el sprint está en la matriz de abajo.
+Los servicios del Sprint 3 se documentaron con springdoc y OpenAPI. La especificación describe las rutas de la API y permite consultar sus operaciones desde Swagger, tanto en el entorno local como en el despliegue de Render.
 
 ### Entornos de servicio
 
-* **Swagger UI (publicado):** <a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html" style="text-decoration: none;">https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html</a>
-* **URL base publicada:** <a href="https://allpatek-platform.onrender.com/api/v1" style="text-decoration: none;">https://allpatek-platform.onrender.com/api/v1</a>
-* **URL base local:** <a href="http://localhost:8090/api/v1" style="text-decoration: none;">http://localhost:8090/api/v1</a>
-* **Swagger UI local:** <a href="http://localhost:8090/swagger-ui/index.html" style="text-decoration: none;">http://localhost:8090/swagger-ui/index.html</a>
+* **Swagger UI (publicado):** <a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html">Swagger UI (Render)</a>
+* **URL base publicada:** <a href="https://allpatek-platform.onrender.com/api/v1">API v1 (Render)</a>
+* **URL base local:** <a href="http://localhost:8090/api/v1">API local</a>
+* **Swagger UI local:** <a href="http://localhost:8090/swagger-ui/index.html">Swagger UI (Local)</a>
 
 ### 2. Repositorio y commits de documentación
 
-* **Repositorio de Web Services:** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform" style="text-decoration: none;">allpatek-platform</a>
+* **Repositorio de Web Services:** <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform">TerraNova/allpatek-platform</a>
 
 
 ### 3. Matriz de endpoints del alcance del Sprint
 
-> **Ruta base (BASE):** <a href="https://allpatek-platform.onrender.com/api/v1" style="text-decoration: none;">https://allpatek-platform.onrender.com/api/v1</a>
+> **Ruta base (BASE):** <a href="https://allpatek-platform.onrender.com/api/v1">API v1 (Render)</a>
 
 | US | Endpoint | Verbo | Parámetros | Acción | Ejemplo de respuesta |
-| :---: | :--- | :---: | :--- | :--- | :--- |
+| :---: | :---: | :---: | :--- | :--- | :--- |
 | **US06** | /parcels | GET | Header Accept-Language (opcional) | Listar parcelas | Colección JSON, vacía [] si no hay ofertas · HTTP 200 |
 | **US06** | /parcels | POST | Body: id, ownerId, name, location, area, soilType, campaignCost, crops | Publicar parcela | Recurso creado · HTTP 201; 409 si el id ya existe |
 | **US06** | /parcels/{id} | PUT | Path id; mismo body | Editar parcela | Recurso actualizado · HTTP 200; 404 si no existe |
@@ -3917,7 +4165,7 @@ Los Web Services de este sprint (allpatek-platform) se documentaron con springdo
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
-El backend del Sprint 3 ya corría en local, pero para la revisión hacía falta una URL que no dependiera de localhost. Lo subimos a Render con Docker, desde la rama develop, y lo conectamos a MySQL 8.4. El chequeo público es Swagger: si esa página carga, la API está arriba.
+El backend del Sprint 3 se publicó en Render mediante Docker desde la rama `develop`, con conexión a MySQL 8.4. El despliegue proporcionó una dirección pública para consultar la documentación Swagger y revisar los servicios fuera del entorno local.
 
 <table align="center" style="margin: 0 auto; text-align: center;">
   <thead>
@@ -3933,9 +4181,9 @@ El backend del Sprint 3 ya corría en local, pero para la revisión hacía falta
     <tr>
       <td style="text-align: center;"><strong>Web Services</strong></td>
       <td style="text-align: center;">Java 27, Spring Boot 4, Spring Data JPA, MySQL 8.4</td>
-      <td style="text-align: center;"><a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform" target="_blank" style="text-decoration: none;">allpatek-platform</a></td>
+      <td style="text-align: center;"><a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform" target="_blank">TerraNova/allpatek-platform</a></td>
       <td style="text-align: center;">Primera versión de la API RESTful interna</td>
-      <td style="text-align: center;"><a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html" target="_blank" style="text-decoration: none;">Swagger UI (Render)</a></td>
+      <td style="text-align: center;"><a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html" target="_blank">Swagger UI (Render)</a></td>
     </tr>
   </tbody>
 </table>
@@ -3945,52 +4193,73 @@ El backend del Sprint 3 ya corría en local, pero para la revisión hacía falta
 En Aiven se levantó un **MySQL 8.4** (mysql-9db0808) en *North America*: 1 CPU, 1 GB RAM y 8 GB de disco. Cuando el servicio pasó a *Running*, del panel *Connection information* se copiaron host (mysql-9db0808-mel-d917.c.aivencloud.com), puerto 18036, base defaultdb, usuario avnadmin y SSL mode REQUIRED.
 
 <p align="center">
-  <img src="assets/chapter-05/desplieguee01.png" alt="desplieguee01" width="750" />
+  <a href="assets/chapter-05/desplieguee01.png">
+    <img src="assets/chapter-05/desplieguee01.png" alt="Panel de Aiven con métricas y configuración del servicio MySQL de ALLPATEK" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.3.7.1.** Servicio MySQL utilizado para el backend. Seleccionar la imagen permite ampliarla.
 
 #### Paso 2: Contenerización y Externalización de Configuración en GitHub
 
 En allpatek-platform se agregó un Dockerfile de dos etapas: Maven arma el .jar y el contenedor lo corre en el puerto 8080. Las credenciales de MySQL salen de DB_URL, DB_USERNAME y DB_PASSWORD; ddl-auto queda en update y Swagger queda abierto en prod. Eso se subió a develop.
 
 <p align="center">
-  <img src="assets/chapter-05/desplieguee02.png" alt="desplieguee01" width="750" />
+  <a href="assets/chapter-05/desplieguee02.png">
+    <img src="assets/chapter-05/desplieguee02.png" alt="Repositorio allpatek-platform en GitHub con el Dockerfile de producción" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.3.7.2.** Código y Dockerfile del backend en la rama de integración. Seleccionar la imagen permite ampliarla.
 
 #### Paso 3: Creación y Configuración del Web Service en Render
 
 En Render se creó el **Web Service** allpatek-platform, pegado al repositorio de GitHub, rama develop, región *Oregon (US West)* y plan gratuito (512 MB RAM). Runtime: **Docker**, archivo ./Dockerfile.
 
 <p align="center">
-  <img src="assets/chapter-05/desplieguee03.png" alt="desplieguee01" width="750" />
+  <a href="assets/chapter-05/desplieguee03.png">
+    <img src="assets/chapter-05/desplieguee03.png" alt="Configuración del Web Service en Render: rama develop, región y plan de ejecución" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.3.7.3.** Configuración de creación del servicio Docker en Render. Seleccionar la imagen permite ampliarla.
 
 #### Paso 4: Inyección de Variables de Entorno en Render
 
 En *Environment Variables* se cargaron DB_URL, DB_USERNAME, DB_PASSWORD y PORT=8080. Las claves no van en el código.
 
-<p align="center">
-  <img src="assets/chapter-05/desplieguee04.png" alt="desplieguee01" width="750" />
-</p>
+La configuración se documenta por nombre de variable, sin publicar los valores de acceso:
+
+| Variable | Propósito |
+| :--- | :--- |
+| `DB_URL` | URL JDBC de MySQL con la configuración SSL del entorno. |
+| `DB_USERNAME` | Usuario de la base de datos suministrado al servicio. |
+| `DB_PASSWORD` | Contraseña guardada en la configuración privada del entorno. |
+| `PORT` | Puerto de escucha de la aplicación, configurado como `8080`. |
 
 #### Paso 5: Despliegue y Verificación Pública de Swagger UI
 
 El último commit de develop compiló la imagen, conectó a MySQL en Aiven por SSL y dejó el servicio arriba. Se comprobó abriendo **Swagger UI**.
 
-* **Swagger UI:** <a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html" style="text-decoration: none;">https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html</a>
-* **API:** <a href="https://allpatek-platform.onrender.com/api/v1" style="text-decoration: none;">https://allpatek-platform.onrender.com/api/v1</a>
+* **Swagger UI:** <a href="https://allpatek-platform.onrender.com/swagger-ui/swagger-ui/index.html">Swagger UI (Render)</a>
+* **API:** <a href="https://allpatek-platform.onrender.com/api/v1">API v1 (Render)</a>
 
 <p align="center">
-  <img src="assets/chapter-05/desplieguee05.png" alt="Swagger UI de allpatek-platform en Render" width="750" />
+  <a href="assets/chapter-05/desplieguee05.png">
+    <img src="assets/chapter-05/desplieguee05.png" alt="Swagger UI de ALLPATEK en Render con los recursos escrow y parcels" width="900" />
+  </a>
 </p>
+
+* **Figura 5.2.3.7.5.** Interfaz Swagger UI del backend publicado. Seleccionar la imagen permite ampliarla.
 
 > Importante: como está en el plan gratuito de Render, la primera carga puede tardar; es normal que salga una pantalla esperando.
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
 
-En el Sprint 3 el trabajo pasó al backend: el repositorio allpatek-platform (Java, Spring Boot y MySQL). Cada integrante llevó su bounded context en una rama feature/* y, al cerrar, se integró a develop. Los commits siguen Conventional Commits en inglés, igual que en los sprints anteriores.
+En el Sprint 3, cada integrante desarrolló su contexto del backend en `allpatek-platform`, con Java, Spring Boot y MySQL. El trabajo se organizó en ramas `feature/*` y se integró en `develop`, conservando mensajes de commit en inglés con Conventional Commits.
 
 | Integrante | Usuario GitHub | allpatek-platform |
-| :--- | :--- | :--- |
+| :--- | :---: | :--- |
 | Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | Líder de feature/alerts-management: lecturas climáticas, avisos de helada / inundación / viento, cliente Open-Meteo y GET /api/v1/alerts. |
 | Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | Líder de feature/escrow-payments: agregado Wallet, persistencia de la tarjeta y GET/POST/PUT /api/v1/wallets. |
 | Orellana Rodríguez, Mel Andree | melandree8 | Kernel shared (perfiles, CORS, Swagger, i18n) y líder de feature/agreements-management; Dockerfile, variables de entorno y despliegue en Render + Aiven. |
@@ -4001,33 +4270,373 @@ Los cinco salen en Insights del repositorio. El pico de commits cae entre finale
 
 
 <p align="center">
-  <img src="assets/chapter-05/insight03.png" alt="Contribuciones del Sprint 3 en GitHub Insights" width="65%" />
+  <a href="assets/chapter-05/insight03.png">
+    <img src="assets/chapter-05/insight03.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="900" />
+  </a>
 </p>
 
-* **Figura 5.2.3.8.1.** *Contribuciones por usuario en GitHub Insights (allpatek-platform) durante el Sprint 3.*
+* **Figura 5.2.3.8.1.** Contribuciones por usuario de allpatek-platform en el intervalo visible de la captura. La imagen se puede ampliar; el historial se consulta en [GitHub Contributors](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/graphs/contributors) y los commits documentados en [5.2.3.4](#5234-development-evidence-for-sprint-review).
 
 
 ### 5.2.4. Sprint 4
+
+El Sprint 4 incorpora la identidad y el acceso autenticado a los servicios de Allpatek y conecta la aplicación web con la API publicada. La integración considera los perfiles y los contextos de parcelas, acuerdos, custodia, evidencias y alertas.
+
 #### 5.2.4.1. Sprint Planning 4
+
+La planificación del Sprint 4 organiza la incorporación de usuarios, roles y autenticación, junto con la conexión de la aplicación al backend publicado. El objetivo es que los módulos trabajen con la identidad de la cuenta que inicia la sesión.
+
+<table>
+  <tr>
+    <th colspan="5">Sprint #</th>
+    <th colspan="8">Sprint 4</th>
+  </tr>
+  <tr>
+    <td colspan="13"><strong>Sprint Planning Background</strong></td>
+  </tr>
+  <tr>
+    <td colspan="5">Date</td>
+    <td colspan="8">2026-11-24</td>
+  </tr>
+  <tr>
+    <td colspan="5">Time</td>
+    <td colspan="8">5:00 PM</td>
+  </tr>
+  <tr>
+    <td colspan="5">Location</td>
+    <td colspan="8">Reuniones Presenciales (Biblioteca)</td>
+  </tr>
+  <tr>
+    <td colspan="5">Prepared By</td>
+    <td colspan="8">Orellana Rodríguez, Mel Andree</td>
+  </tr>
+  <tr>
+    <td colspan="5">Attendees (to planning meeting)</td>
+  <td colspan="8"> Alexander Sebastián, Miguel Angel, Mel Andree, Abigail Nadhim, Nayely  Macarena</td>
+  </tr>
+  <tr>
+    <td colspan="5">Sprint 3 Review Summary</td>
+<td colspan="8">Se publicaron los servicios internos en Spring Boot y MySQL junto con su documentación OpenAPI para parcelas, acuerdos, custodia Escrow, evidencias y alertas climáticas, y se realizaron entrevistas de validación con agricultores y comerciantes. No obstante, la revisión docente de TB2 señaló observaciones de modelado, arquitectura y evidencia que deben cerrarse en este último sprint: alinear los integrantes en la carátula; traducir los Hypothesis Statements al español y alinear el Lean UX Canvas con las etapas previas; ampliar los eventos del Design-Level Event Storming; incluir la aplicación web en el diagrama C4 de contenedores y añadir los diagramas de componentes por cada bounded context; estructurar los diagramas de clases por capas iniciando por la capa de dominio; corregir la notación del diagrama de base de datos; redactar los Sprint Goals en español con enfoque de negocio y métricas de cumplimiento; desglosar cada User Story en múltiples tareas en los Sprint Backlogs; incorporar enlaces de redes sociales en la Landing Page; equilibrar los commits de todos los integrantes en el repositorio de la Web App; incluir enlaces de despliegue y usuarios de prueba por segmento en los anexos; y actualizar los videos con testimonios positivos y evidencias de reunión presencial.</td>  </tr>
+  <tr>
+    <td colspan="5">Sprint 3 Retrospective Summary</td>
+<td colspan="8">El equipo acordó subsanar al 100 % las observaciones de TB2 antes del cierre del Sprint 4: ajustar la alineación de la carátula; traducir los Hypothesis Statements al español y sincronizar el Lean UX Canvas; enriquecer el Design-Level Event Storming con eventos de dominio completos; actualizar los diagramas C4 (contenedores con Web App y componentes por bounded context), los diagramas de clases por capas partiendo del dominio y la notación del modelo de base de datos; reescribir los Sprint Goals con enfoque comercial y desglosar todas las User Stories en múltiples tareas técnicas; añadir enlaces sociales a la Landing Page; distribuir equitativamente los commits en el repositorio frontend; incluir los accesos y credenciales de prueba por segmento en los anexos; y grabar los nuevos segmentos para los videos About the Product y About the Team.</td>  </tr>
+  <tr>
+    <td colspan="13"><strong>Sprint Goal & User Stories</strong></td>
+  </tr>
+  <tr>
+    <td colspan="5">Sprint 4 Goal</td>
+<td colspan="8">Nuestro enfoque está en habilitar el acceso personalizado y seguro de cada usuario según su perfil, integrando de extremo a extremo la reserva de parcelas, la contratación digital y la liberación de pagos por hitos aprobados. Creemos que esto aporta una experiencia comercial fluida, autónoma y confiable que facilita el abastecimiento directo entre el campo y la ciudad. Esto se confirmará cuando el 100 % de los agricultores familiares y comerciantes urbanos puedan ingresar con su propia cuenta y completar de principio a fin los flujos críticos de una campaña agrícola sin intermediarios.</td>  </tr>
+  <tr>
+    <td colspan="5">Sprint 4 Velocity</td>
+    <td colspan="8">23 Story Points</td>
+  </tr>
+  <tr>
+    <td colspan="5">Sum of Story Points</td>
+    <td colspan="8">23 Story Points</td>
+  </tr>
+</table>
+
 #### 5.2.4.2. Aspect Leaders and Collaborators
+
+La distribución del trabajo identifica con **L** a quien lidera cada aspecto y con **C** a los integrantes que colaboran en su desarrollo.
+
+| Team Member | GitHub Username | agreements-management | alerts-management | escrow-payments | parcel-management | tracking-evidence | shared |
+| :--- | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
+| Atauje Barreto, Alexander Sebastián | Alexander1Alexander2 | C | L | C | C | C | C |
+| Egocheaga Suyo, Miguel Angel | MiguelAngel0107 | C | C | L | C | C | C |
+| Orellana Rodríguez, Mel Andree | melandree8 | L | C | C | C | C | L |
+| Raymundo Villarroel, Abigail Nadhim | AbigailRV | C | C | C | L | C | C |
+| Vera Solsol, Nayely Macarena | Macaxprogram29 | C | C | C | C | L | C |
+
 #### 5.2.4.3. Sprint Backlog 4
+
+El backlog del Sprint 4 reúne las tareas de identidad, autenticación JWT y perfiles en `allpatek-platform`, además de la conexión de la aplicación web con la API publicada. Las tareas vinculan los recursos de negocio con el usuario autenticado.
+
+<div align="center">
+
+| Story Id | Story Title  | Story Points  |
+| :---: | :--- | :---: |
+| **US01** | Registro de perfil y verificación de identidad | 5 |
+| **US16** | Registro de perfil corporativo y validación fiscal | 3 |
+| **US06** | Publicación y geolocalización de lote agrícola | 3 |
+| **US08** | Aceptación de propuesta y firma de contrato digital Escrow | 3 |
+| **US03** | Aprobación de hito y orden de liberación de fondos | 5 |
+| **US04** | Registro y carga de evidencias fotográficas por hito | 3 |
+| **US05** | Recepción de alertas climáticas de riesgo | 1 |
+| **Total** | | **23** |
+
+</div>
+
+#### Tablero de Control del Sprint 4 (Sprint Board)
+
+* **URL del tablero del Sprint 4:** <a href="https://trello.com/b/Rowl4alL/allpatek-sprint-04">Trello – Sprint 4</a>
+
+<p align="center">
+  <a href="assets/chapter-05/trello-sprint-04.png">
+    <img src="assets/chapter-05/trello-sprint-04.png" alt="Tablero Allpatek-Sprint-04 con las columnas Sprint 04, To-Do, In-Progress y Done" width="900" />
+  </a>
+</p>
+
+* **Figura 5.2.4.3.1.** Tablero Allpatek-Sprint-04.
+
+### Tabla de Control de Estado del Sprint Backlog 4
+
+| Sprint | Story Id | Story Title | Task Id | Task Title | Task Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
+| **Sprint 4** | **US01** | Registro de perfil y verificación de identidad | **T001** | Modelar usuarios y roles de IAM | Definir el modelo de dominio de usuario y rol y persistirlo con JPA en el bounded context iam de allpatek-platform. | 6 | Atauje Barreto, Alexander Sebastián | Done |
+| **Sprint 4** | **US01** | Registro de perfil y verificación de identidad | **T002** | Configurar la autenticación JWT | Configurar Spring Security con autenticación por token JWT para proteger los endpoints de /api/v1. | 6 | Atauje Barreto, Alexander Sebastián | Done |
+| **Sprint 4** | **US01** | Registro de perfil y verificación de identidad | **T003** | Exponer registro e inicio de sesión | Exponer los endpoints REST de sign-up, sign-in y consulta de usuarios del bounded context iam. | 6 | Egocheaga Suyo, Miguel Angel | Done |
+| **Sprint 4** | **US01** | Registro de perfil y verificación de identidad | **T004** | Extraer el bounded context Profile | Separar Profile de shared y habilitar la creación de perfiles con eventos de dominio y una fachada de contexto. | 6 | Raymundo Villarroel, Abigail Nadhim | Done |
+| **Sprint 4** | **US01** | Registro de perfil y verificación de identidad | **T005** | Documentar la seguridad JWT en OpenAPI | Documentar en Swagger UI la seguridad JWT y los nuevos bounded contexts de allpatek-platform. | 4 | Raymundo Villarroel, Abigail Nadhim | Done |
+| **Sprint 4** | **US01** | Registro de perfil y verificación de identidad | **T006** | Iniciar sesión desde la Web App | Iniciar sesión mediante el endpoint de tokens de IAM, validar las credenciales y adjuntar el token Bearer a las solicitudes del workspace. | 5 | Egocheaga Suyo, Miguel Angel | Done |
+| **Sprint 4** | **US01** | Registro de perfil y verificación de identidad | **T007** | Validar identidad y persistir perfiles | Agregar validadores de campos de identidad en la Web App y persistir los perfiles de usuario mediante el API de la plataforma. | 5 | Atauje Barreto, Alexander Sebastián | Done |
+| **Sprint 4** | **US16** | Registro de perfil corporativo y validación fiscal | **T008** | Registrar y editar datos personales y comerciales | Recolectar los datos de identidad y de empresa durante el registro y permitir editar el perfil personal y comercial. | 5 | Vera Solsol, Nayely Macarena | Done |
+| **Sprint 4** | **US06** | Publicación y geolocalización de lote agrícola | **T009** | Filtrar el catálogo por agricultor autenticado | Mover la ACL de parcelas, extender el API de parcelas y limitar el catálogo de la Web App al agricultor con sesión iniciada. | 5 | Vera Solsol, Nayely Macarena | Done |
+| **Sprint 4** | **US08** | Aceptación de propuesta y firma de contrato digital Escrow | **T010** | Firmar el contrato como agricultor | Agregar la firma del agricultor y la ACL de acuerdos en el backend, y enviar el contrato desde la sesión iniciada en la Web App. | 6 | Egocheaga Suyo, Miguel Angel | Done |
+| **Sprint 4** | **US03** | Aprobación de hito y orden de liberación de fondos | **T011** | Acreditar fondos al liberar un hito | Crear wallets automáticamente y acreditar fondos al liberar la evidencia; mantener las consultas de custodia sobre la wallet del usuario. | 6 | Egocheaga Suyo, Miguel Angel | Done |
+| **Sprint 4** | **US04** | Registro y carga de evidencias fotográficas por hito | **T012** | Verificar y liberar evidencias de hito | Verificar y liberar evidencias en tracking-evidence, y enviar la evidencia del hito con el agricultor autenticado desde la Web App. | 6 | Vera Solsol, Nayely Macarena | Done |
+| **Sprint 4** | **US05** | Recepción de alertas climáticas de riesgo | **T013** | Emitir alertas con parcelas por ACL | Resolver las parcelas mediante ACL para las consultas climáticas y cargar las alertas desde el API de la plataforma en la Web App. | 5 | Atauje Barreto, Alexander Sebastián | Done |
+| **Sprint 4** | **US06** | Publicación y geolocalización de lote agrícola | **T014** | Conectar la Web App al API publicado | Apuntar la Web App al API publicado en Render, permitir el origen de Netlify en CORS y dejar Swagger solo con el servidor de producción. | 4 | Vera Solsol, Nayely Macarena | Done |
+| **Sprint 4** | **US06** | Publicación y geolocalización de lote agrícola | **T015** | Pulir la interfaz de parcelas y navegación | Agregar estados de hover y foco en el sidebar, las tarjetas, el buscador, el formulario y la galería de parcelas, sin cambiar el diseño del Figma. | 4 | Raymundo Villarroel, Abigail Nadhim | Done |
+| **Sprint 4** | **US06** | Publicación y geolocalización de lote agrícola | **T016** | Integrar las ramas del Sprint 4 en develop | Integrar en develop las ramas feature/iam-and-bounded-contexts, feature/implements-reponse y las de CORS, Swagger y conexión al API publicado. | 4 | Orellana Rodríguez, Mel Andree | Done |
+
 #### 5.2.4.4. Development Evidence for Sprint Review
+
+Los commits del Sprint 4 registran la incorporación de identidad, autenticación JWT y perfiles en el backend y su consumo desde `allpatek-webapp`. Las ramas de implementación reúnen los cambios de parcelas, acuerdos, custodia, evidencias y alertas asociados al usuario autenticado.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| :---: | :---: | :---: | :--- | :--- | :---: |
+| allpatek-platform | feature/iam-and-bounded-contexts | 859429a | refactor(profiles): extract the Profile bounded context from shared | Extract the Profile bounded context from shared. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | c38c933 | feat(profiles): add profile creation, domain events and context facade | Add profile creation, domain events and context facade. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | 4c4d5dc | feat(iam): add the user and role domain model | Add the user and role domain model. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | 0ff1486 | feat(iam): persist users and roles with JPA | Persist users and roles with JPA. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | 4bafca5 | feat(iam): configure JWT authentication and Spring Security | Configure JWT authentication and Spring Security. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | d31741a | feat(iam): expose sign-up, sign-in and user REST endpoints | Expose sign-up, sign-in and user REST endpoints. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | 842e201 | feat(agreements): add farmer signature and the agreements ACL | Add farmer signature and the agreements ACL. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | 06a29c6 | feat(escrow): auto-create wallets and credit funds on evidence release | Auto-create wallets and credit funds on evidence release. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | f23c474 | feat(tracking): verify and release milestone evidence | Verify and release milestone evidence. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | c5c7a11 | feat(parcels): move the parcels ACL and extend the parcel API | Move the parcels ACL and extend the parcel API. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | 57158a4 | feat(alerts): resolve parcels through ACL for climate queries | Resolve parcels through ACL for climate queries. | 2026-11-25 |
+| allpatek-platform | feature/iam-and-bounded-contexts | 96fb88d | docs(openapi): document JWT security and the new bounded contexts | Document JWT security and the new bounded contexts. | 2026-11-25 |
+| allpatek-platform | develop | d84f28b | Merge branch 'feature/iam-and-bounded-contexts' into develop | Merge branch 'feature/iam-and-bounded-contexts' into develop. | 2026-11-25 |
+| allpatek-platform | feature/allow-netlify-cors | 055932d | feat: allow the Netlify webapp origin in CORS | Allow the Netlify webapp origin in CORS. | 2026-11-25 |
+| allpatek-platform | develop | 357be19 | Merge branch 'feature/allow-netlify-cors' into develop | Merge branch 'feature/allow-netlify-cors' into develop. | 2026-11-25 |
+| allpatek-platform | feature/allow-netlify-cors | b951d23 | fix(openapi): default Swagger server to the current host | Default Swagger server to the current host. | 2026-11-25 |
+| allpatek-platform | develop | df38e9e | Merge branch 'feature/allow-netlify-cors' into develop | Merge branch 'feature/allow-netlify-cors' into develop. | 2026-11-25 |
+| allpatek-platform | feature/swagger-production-server | b15985b | fix(openapi): expose only the production Swagger server | Expose only the production Swagger server. | 2026-11-25 |
+| allpatek-platform | develop | 153fa9c | Merge branch 'feature/swagger-production-server' into develop | Merge branch 'feature/swagger-production-server' into develop. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | 1bd6da4 | feat: add identity field validators for profiles | Add identity field validators for profiles. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | f8f828c | feat: sign in through the IAM tokens endpoint | Sign in through the IAM tokens endpoint. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | 87d09c2 | feat: attach a bearer token interceptor to workspace requests | Attach a bearer token interceptor to workspace requests. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | 5aa1b84 | feat: persist user profiles through the platform API | Persist user profiles through the platform API. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | dc22e0f | feat: validate credentials on the sign-in screen | Validate credentials on the sign-in screen. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | 321d43f | feat: collect identity and company data during sign-up | Collect identity and company data during sign-up. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | a362d95 | feat: edit personal and commercial profile details | Edit personal and commercial profile details. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | 31e17c6 | feat: send the contract through the signed-in session | Send the contract through the signed-in session. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | d34a62d | feat: submit milestone evidence with the authenticated farmer | Submit milestone evidence with the authenticated farmer. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | 111b04a | feat: load climate alerts from the platform API | Load climate alerts from the platform API. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | 9c753d7 | feat: keep escrow lookups on the signed-in wallet | Keep escrow lookups on the signed-in wallet. | 2026-11-25 |
+| allpatek-webapp | feature/implements-reponse | 77dede3 | feat: scope the parcel catalog to the signed-in farmer | Scope the parcel catalog to the signed-in farmer. | 2026-11-25 |
+| allpatek-webapp | develop | b5d794d | Merge branch 'feature/implements-reponse' into develop | Merge branch 'feature/implements-reponse' into develop. | 2026-11-25 |
+| allpatek-webapp | feature/connect-published-api | 844b1cc | feat: point the webapp at the published platform API | Point the webapp at the published platform API. | 2026-11-25 |
+| allpatek-webapp | develop | f8f5c2b | Merge branch 'feature/connect-published-api' into develop | Merge branch 'feature/connect-published-api' into develop. | 2026-11-25 |
+| allpatek-webapp | feature/connect-published-api | f34567a | fix: drop local API wording from sign-in errors | Drop local API wording from sign-in errors. | 2026-11-25 |
+| allpatek-webapp | develop | 76da75d | Merge branch 'feature/connect-published-api' into develop | Merge branch 'feature/connect-published-api' into develop. | 2026-11-25 |
+| allpatek-webapp | develop | 443d3d5 | feat: smooth page scrolling and font rendering | Smooth page scrolling and font rendering. | 2026-11-26 |
+| allpatek-webapp | develop | 2b298bd | feat: highlight sidebar links on hover | Highlight sidebar links on hover. | 2026-11-26 |
+| allpatek-webapp | develop | 6257bd8 | feat: show a focus ring on sidebar controls | Show a focus ring on sidebar controls. | 2026-11-26 |
+| allpatek-webapp | develop | 05c246c | feat: lift parcel cards slightly on hover | Lift parcel cards slightly on hover. | 2026-11-26 |
+| allpatek-webapp | develop | 864def6 | feat: brighten the parcel photo on card hover | Brighten the parcel photo on card hover. | 2026-11-26 |
+| allpatek-webapp | develop | 5b46969 | feat: highlight the parcel search field on focus | Highlight the parcel search field on focus. | 2026-11-26 |
+| allpatek-webapp | develop | 56144cc | feat: highlight parcel form fields on focus | Highlight parcel form fields on focus. | 2026-11-26 |
+| allpatek-webapp | develop | 6411f64 | feat: soften inactive gallery thumbnails on hover | Soften inactive gallery thumbnails on hover. | 2026-11-26 |
+| allpatek-report | feature/report-corrections | f90ffd8 | docs: finalize updated video references | Finalize updated video references. | 2026-11-26 |
+| allpatek-website | feature/report-corrections | a59d68a | fix: finalize landing video sources | Finalize landing video sources. | 2026-11-26 |
+
 #### 5.2.4.5. Execution Evidence for Sprint Review
+
+Las capturas del Sprint 4 muestran las solicitudes de autenticación, consulta de perfil, registro de parcela y consulta del catálogo. Corresponden al backend Spring Boot publicado en `https://allpatek.proyectaconsultora.com` y al catálogo de la aplicación Angular desplegada en Netlify.
+
+A continuación, se presentan las evidencias de ejecución de las principales vistas y endpoints implementados:
+
+- **Arquitectura de Endpoints RESTful en Producción (Swagger UI):** Vista general de la documentación interactiva OpenAPI con los controladores implementados para gestión de usuarios (`Users`), emisión de tokens JWT (`Tokens`), perfiles (`Profiles`), roles (`Roles`), billetera en custodia (`escrow`) y gestión de parcelas (`parcels`).
+  <img src="assets/chapter-05/swagger-mod-06.png" alt="Documentación Swagger de usuarios, tokens, perfiles, roles y billeteras" width="900" />
+
+- **Solicitud de Autenticación (`POST /api/v1/tokens`):** La captura registra una respuesta `500 Internal Server Error`. El detalle de la respuesta indica un error de análisis del JSON por un carácter de control sin escapar en la solicitud.
+  <img src="assets/chapter-05/swagger-mod-01.png" alt="Solicitud POST de tokens con respuesta HTTP 500 y detalle del error de análisis JSON" width="900" />
+
+- **Consulta de Perfil Autenticado (`GET /api/v1/profiles/me`):** Verificación de respuesta exitosa (`200 OK`) retornando los datos del perfil activo del agricultor autenticado mediante cabecera `Authorization: Bearer`.
+  <img src="assets/chapter-05/swagger-mod-02.png" alt="Consulta GET del perfil autenticado con respuesta HTTP 200" width="900" />
+
+- **Registro de Parcelas Agrícolas (`POST /api/v1/parcels`):** Envío de payload estructurado en formato JSON con información agronómica (área, coordenadas geográficas, tipo de suelo, costo de campaña y cultivos) para la creación de nuevas parcelas en la plataforma.
+  <img src="assets/chapter-05/swagger-mod-03.png" alt="Cuerpo JSON de la solicitud de registro de una parcela en Swagger" width="900" />
+
+- **Listado de Parcelas Persistidas (`GET /api/v1/parcels`):** Validación de respuesta exitosa (`200 OK`) devolviendo el arreglo de parcelas almacenadas en el servidor (`PA-01`, `PA-02`, entre otras) listas para ser consumidas por la aplicación cliente.
+  <img src="assets/chapter-05/swagger-mod-05.png" alt="Consulta GET de parcelas con respuesta HTTP 200 y colección JSON" width="900" />
+
+- **Vista Principal de Gestión de Parcelas Agrícolas (Frontend):** Interfaz web implementada en Angular donde el usuario con rol *Agricultor* visualiza sus parcelas registradas (*Quinua Organica Junin*, *Cafe Especial Villa Rica* y *Maiz Blanco Urubamba*), con controles para publicar, editar y eliminar parcelas.
+  <img src="assets/chapter-05/swagger-mod-04.png" alt="Panel Angular del agricultor con tres parcelas y controles de gestión" width="900" />
+
+
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
+
+La documentación OpenAPI 3.1 y Swagger UI reúne las operaciones del Sprint 4 para autenticar cuentas y gestionar perfiles, parcelas, firmas de acuerdos, evidencias por hitos, billeteras de demostración y consultas climáticas. El contrato describe cómo la aplicación intercambia datos con esos servicios.
+
+<div align="center">
+
+| Recurso | Enlace |
+| :--- | :---: |
+| URL base de los servicios | [API v1](https://allpatek.proyectaconsultora.com/api/v1) |
+| Documentación interactiva | [Swagger UI](https://allpatek.proyectaconsultora.com/swagger-ui/index.html) |
+| Especificación de rutas, parámetros y esquemas | [OpenAPI JSON](https://allpatek.proyectaconsultora.com/v3/api-docs) |
+| Código del backend del Sprint 4 | [allpatek-platform · 82e8832](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/tree/82e8832d1e70498ea183aa661af5b27a3f9924e4) |
+
+</div>
+
+**Autenticación y formato de las solicitudes**
+
+El registro de cuentas (`POST /api/v1/users`) y el inicio de sesión (`POST /api/v1/tokens`) tienen acceso público. El inicio de sesión recibe `username` y `password` y devuelve `id`, `username`, `token`, `roles` y `profileId` (cuando existe un perfil asociado). Los demás servicios requieren el token JWT en la cabecera `Authorization` con el esquema `Bearer`, configurable directamente desde el botón **Authorize** de Swagger UI.
+
+Los cuerpos de las solicitudes utilizan `Content-Type: application/json` y aceptan la cabecera opcional `Accept-Language` para definir el idioma de las respuestas (`es` o `en`). Los parámetros `id` y `userId` se envían como variables de ruta (*path parameters*), mientras que la consulta climática identifica al propietario automáticamente desde la sesión autenticada.
+
+**Recursos y acciones REST**
+
+Las URLs son recursos bajo `/api/v1` (`/users`, `/tokens`, `/parcels`, `/agreements`, `/evidence`, `/wallets`). GET lista, POST crea, PUT actualiza, DELETE borra. Las acciones cuelgan del recurso (`POST /tokens`, `GET /profiles/me`, `POST /agreements/{id}/farmer-signature`, `POST /evidence/{id}/verify`), no de rutas tipo `/auth/login`.
+
+**Matriz de servicios**
+
+Las rutas de la siguiente tabla son relativas a `/api/v1`:
+
+<div align="center">
+
+| Módulo | Método | Ruta | Entrada | Operación |
+| :--- | :---: | :---: | :--- | :--- |
+| IAM | `POST` | `/users` | `SignUpRequest` (`username`, `password`, `roles`) | Registrar una cuenta de usuario. |
+| IAM | `POST` | `/tokens` | `SignInRequest` (`username`, `password`) | Autenticar la cuenta y emitir el token JWT. |
+| IAM | `GET` | `/users` | Cabecera `Authorization` | Consultar usuarios y sus roles. |
+| IAM | `GET` | `/users/{userId}` | `userId` (`Long`) | Consultar un usuario por identificador. |
+| IAM | `GET` | `/roles` | Cabecera `Authorization` | Consultar los roles disponibles. |
+| Perfiles | `GET` | `/profiles` | Cabecera `Authorization` | Consultar los perfiles registrados. |
+| Perfiles | `POST` | `/profiles` | `CreateProfileResource` | Crear el perfil personal y comercial. |
+| Perfiles | `GET` | `/profiles/me` | Cabecera `Authorization` | Consultar el perfil de la cuenta autenticada. |
+| Perfiles | `GET` | `/profiles/{id}` | `id` (`Long`) | Consultar un perfil por identificador. |
+| Perfiles | `PUT` | `/profiles/{id}` | `id` y `UpdateProfileResource` | Actualizar los datos personales y comerciales. |
+| Parcelas | `GET` | `/parcels` | Cabecera `Authorization` | Consultar el catálogo de parcelas según la sesión. |
+| Parcelas | `POST` | `/parcels` | `ParcelResource` | Registrar una parcela agrícola. |
+| Parcelas | `PUT` | `/parcels/{id}` | `id` y `ParcelResource` | Actualizar los datos de una parcela. |
+| Parcelas | `DELETE` | `/parcels/{id}` | `id` (`String`) | Eliminar una parcela. |
+| Acuerdos | `GET` | `/agreements` | Cabecera `Authorization` | Consultar los acuerdos agrícolas. |
+| Acuerdos | `POST` | `/agreements` | `AgreementResource` | Crear una solicitud de acuerdo con la firma del comerciante. |
+| Acuerdos | `GET` | `/agreements/{id}` | `id` (`String`) | Consultar un acuerdo por identificador. |
+| Acuerdos | `PUT` | `/agreements/{id}` | `id` y `AgreementResource` | Actualizar los datos del acuerdo. |
+| Acuerdos | `DELETE` | `/agreements/{id}` | `id` (`String`) | Eliminar un acuerdo. |
+| Acuerdos | `POST` | `/agreements/{id}/farmer-signature` | `id` (`String`) | Registrar la firma del agricultor. |
+| Evidencias | `GET` | `/evidence` | Cabecera `Authorization` | Consultar las evidencias agrícolas. |
+| Evidencias | `POST` | `/evidence` | `EvidenceResource` | Registrar la evidencia de un hito. |
+| Evidencias | `PUT` | `/evidence/{id}` | `id` y `EvidenceResource` | Actualizar la evidencia. |
+| Evidencias | `DELETE` | `/evidence/{id}` | `id` (`String`) | Eliminar una evidencia. |
+| Evidencias | `POST` | `/evidence/{id}/verify` | `id` (`String`) | Registrar la verificación de la evidencia por el comerciante. |
+| Evidencias | `POST` | `/evidence/{id}/release` | `id` (`String`) | Solicitar la liberación de la cuota de custodia asociada a una evidencia verificada. |
+| Custodia | `GET` | `/wallets` | Cabecera `Authorization` | Consultar las billeteras de demostración. |
+| Custodia | `POST` | `/wallets` | `WalletResource` | Registrar una billetera de demostración. |
+| Custodia | `PUT` | `/wallets/{id}` | `id` y `WalletResource` | Actualizar los datos de la billetera. |
+| Custodia | `DELETE` | `/wallets/{id}` | `id` (`String`) | Eliminar una billetera. |
+| Clima | `GET` | `/alerts` | Cabecera `Authorization` | Consultar lecturas y alertas climáticas de las parcelas del usuario autenticado. |
+
+</div>
+
+**Esquemas de datos**
+
+<div align="center">
+
+| Esquema | Campos del contrato |
+| :--- | :--- |
+| `SignUpRequest` / `SignInRequest` | `username` y `password`; el registro incorpora la colección `roles`. |
+| `CreateProfileResource` / `UpdateProfileResource` | `fullName`, `phone`, `document`, `address`, `email`, `company`, `ruc` y `activity` (`fullName` y `email` son obligatorios). |
+| `ParcelResource` | `id`, `ownerId`, `name`, `status`, `area`, `location`, `soilType`, `campaignCost`, `durationMonths`, `startMonth`, `crops`, `imageUrl` e `images` (`id`, `name` y `location` son obligatorios). |
+| `AgreementResource` | `id`, `parcelId`, `merchantName`, `merchantProfileId`, `merchantSigned`, `farmerSigned` y `createdAt` (`parcelId` es obligatorio). |
+| `EvidenceResource` | `id`, `parcelId`, `agreementId`, `milestone`, `status`, `notes`, `fileName` e `image` (`parcelId` y `milestone` son obligatorios). |
+| `WalletResource` | `id`, `profileId`, `holder`, `last4`, `expiry`, `brand` y `openingCents` (`holder` es obligatorio; `number` y `cvv` se reciben como entrada y no se persisten). |
+| `ClimateReadingResource` | Identificación y coordenadas de la parcela, temperatura, sensación térmica, humedad, precipitación, viento, nubosidad, condición meteorológica, resumen diario y colección `alerts` de tipo `ClimateAlertResource`. |
+
+</div>
+
+**Respuestas documentadas y ejemplo de respuesta**
+
+El contrato de registro de cuentas define `201 Created` para la creación, `400 Bad Request` para datos o roles no válidos y `409 Conflict` para un nombre de usuario duplicado. El inicio de sesión define `200 OK` para la autenticación, `400 Bad Request` para credenciales no válidas y `404 Not Found` para un usuario inexistente. Los servicios protegidos rechazan solicitudes sin un token válido (`401 Unauthorized`).
+
+Para `GET /alerts`, OpenAPI especifica `200 OK` con una colección de lecturas meteorológicas, `400 Bad Request` si una parcela tiene coordenadas no válidas, `401 Unauthorized` por falta de autenticación, `404 Not Found` si la cuenta no tiene perfil, `502 Bad Gateway` ante una respuesta meteorológica externa no válida y `503 Service Unavailable` si el proveedor meteorológico no está disponible.
+
+La respuesta exitosa (`200 OK`) de `GET /api/v1/parcels` se muestra en la [Respuesta de parcelas](assets/chapter-05/swagger-mod-05.png). El cuerpo contiene una colección JSON de parcelas con sus identificadores, propietarios, nombres, ubicación, cultivos y costos de campaña.
+
+
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+La versión `82e8832` del backend se publicó en el servidor de Proyecta el 26 de noviembre de 2026 a las 17:03, hora de Lima. El proceso de despliegue describe cómo se preparó, activó y comprobó esa versión y cómo la aplicación web se comunica con ella.
+
+**Preparación del servidor**
+
+Antes de automatizar los despliegues, el equipo preparó un servidor Ubuntu con Java 27 para ejecutar la API y una base MySQL dedicada para guardar los datos de Allpatek. Configuró **PM2** para administrar el proceso de Java y **Nginx** para recibir las solicitudes HTTPS del dominio público y reenviarlas a la API. La configuración de producción, incluidos los datos de conexión a MySQL, quedó en el servidor, en una carpeta compartida por las versiones. Así, cada actualización del código puede usar la misma base de datos.
+
+**Cómo se publicó la versión del Sprint 4**
+
+1. **Detectar el cambio.** Cada minuto, una tarea programada del servidor consulta el identificador del último commit de `develop` en GitHub y lo compara con el que está en ejecución. Si coinciden, termina la revisión. Cuando detectó la versión `82e8832`, inició el despliegue. Un bloqueo impide que la siguiente revisión arranque otro despliegue mientras el primero sigue en curso.
+
+2. **Preparar la nueva versión.** El servidor descargó el código en una carpeta propia, identificada por fecha y commit. La API siguió atendiendo solicitudes con la versión anterior mientras se preparaba la nueva. El proceso guardó la ubicación de la versión activa para poder recuperarla si algo fallaba.
+
+3. **Probar y empaquetar.** Maven ejecutó las pruebas antes de activar el cambio. Las pruebas de integración usaron H2, una base temporal para ensayar operaciones sin afectar los datos de producción. Las **45 pruebas pasaron**. Después, Maven generó el **JAR**, el archivo que Java ejecuta para iniciar Allpatek. El proceso comprobó que el archivo tuviera contenido y que incluyera la biblioteca que la aplicación usa para registrar errores.
+
+4. **Activar la versión.** En el servidor, `current` es un enlace que indica qué carpeta contiene la versión activa. El proceso cambió ese enlace a la nueva carpeta en una sola operación y pidió a PM2 que reiniciara únicamente el proceso de Allpatek. Al arrancar, Java tomó el JAR recién preparado y cargó la configuración de producción para conectarse a MySQL.
+
+5. **Comprobar que la API arrancó.** Desde el propio servidor, el proceso solicitó `/v3/api-docs`, la ruta donde la API publica la descripción de sus operaciones. La comprobación admite varios intentos porque Java tarda unos segundos en arrancar. Cuando la ruta respondió correctamente, el servidor guardó el commit y la hora del despliegue. En la revisión del 28 de noviembre también se abrió Swagger desde el dominio público. Esa segunda comprobación permitió verificar que una solicitud externa llegaba a la aplicación a través de Nginx y HTTPS.
+
+6. **Recuperar la versión anterior si falla la activación.** Si la nueva API no llega a responder, el procedimiento vuelve a apuntar `current` a la carpeta anterior, reinicia Allpatek con PM2 y comprueba de nuevo la API. Esta recuperación corresponde a la aplicación. Restaurar datos de MySQL requeriría un procedimiento distinto. En el despliegue del 26 de noviembre la comprobación fue satisfactoria y la recuperación quedó como mecanismo previsto.
+
+**Cómo llega el usuario a la versión publicada**
+
+El usuario entra a la landing publicada en GitHub Pages y desde allí abre la aplicación web alojada en Netlify. Por ejemplo, cuando la aplicación necesita consultar parcelas, el navegador envía una solicitud HTTPS al dominio de Proyecta. Nginx la entrega al backend, que verifica la autenticación antes de consultar MySQL y devolver el resultado al navegador. Durante la revisión se comprobó que la aplicación publicada apuntaba a ese dominio y que el servidor autorizaba al navegador a comunicarse desde Netlify en la consulta previa de permisos (CORS). Quedó pendiente probar el recorrido completo con una cuenta e identificar el commit exacto del frontend desplegado. [Landing Page](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) · [Web App](https://terranova-allpatek.netlify.app/)
+
+**Cómo reproducir la API en una computadora del equipo**
+
+El 28/11 probé una segunda forma de ejecutar el backend para la revisión en clase. Docker Compose levanta dos contenedores. El primero inicia MySQL y acepta una consulta de prueba con el usuario de la aplicación. Cuando MySQL está listo, el segundo inicia el mismo backend Spring Boot y se conecta a la base por la red interna de Compose. Solo el puerto de la API se publica en localhost.
+
+Para repetirlo, se configuran una contraseña local y una clave de firma como indica el README de `allpatek-platform`, en la rama `feature/tb2-platform-verification`. Después se ejecuta `docker compose --env-file ../allpatek-local.env up --build -d` y se consulta `/v3/api-docs`. La prueba local devolvió HTTP 200 y la descripción de 19 rutas, incluida la de billeteras. Este ensayo permite revisar los contenedores en clase. El servidor público descrito arriba ejecuta el JAR con PM2.
+
+<details>
+<summary>Ver evidencia del despliegue del Sprint 4</summary>
+
+[Registro del despliegue](assets/chapter-05/sprint-04-deployment-devops.txt) · [Comprobaciones HTTP](assets/chapter-05/sprint-04-deployment-http.json) · [Swagger en producción](assets/chapter-05/sprint-04-swagger-publico.png)
+
+</details>
+
 #### 5.2.4.8. Team Collaboration Insights during Sprint
+
+
+
+El trabajo del Sprint 4 conectó los cambios de identidad y de los contextos del backend con su consumo desde la aplicación web. Los integrantes organizaron sus aportes en ramas de implementación y documentaron los cambios mediante commits en los repositorios de Allpatek.
+
+
+
+<p align="center">
+  <a href="assets/chapter-05/insight03.png">
+    <img src="assets/chapter-05/insights-04-tb2-platform.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="900" />
+  </a>
+</p>
+
+
+
+
+
+
 
 ## 5.3. Validation Interviews
 
-Entrevistas de validación con los dos segmentos (agricultor familiar y comerciante urbano), sobre la Landing Page y la aplicación web.
+Las sesiones de validación recogen la experiencia de agricultores familiares y comerciantes urbanos al revisar la landing page y la aplicación web. Sus observaciones permiten evaluar la comprensión de la propuesta, los recorridos y las dificultades de uso.
 
 ### 5.3.1. Diseño de Entrevistas
 
-El proceso de validación se estructuró mediante entrevistas semiestructuradas divididas en cuatro bloques metodológicos:
-1. **Apertura y Consentimiento:** Presentación del equipo, explicación del propósito académico y solicitud de autorización para la grabación en video.
-2. **Preguntas Básicas de Perfilamiento:** Registro de datos demográficos y rol/ocupación de los participantes.
-3. **Tareas Guiadas / User Flows:** Interacción directa con la Landing Page y los prototipos interactivos.
-4. **Cuestionario de Validación:** Evaluación de 12 preguntas por segmento orientadas a medir usabilidad, propuesta de valor y confianza.
+Las guías de validación combinan la presentación y el consentimiento, las preguntas de perfil, las tareas de uso y la valoración de la experiencia. Los recorridos se adaptan al agricultor y al comerciante para conocer cómo interpretan el servicio y sus funciones.
 
 
 ### A. Guía de Validación — Segmento 1: Agricultores Familiares
@@ -4113,7 +4722,7 @@ El proceso de validación se estructuró mediante entrevistas semiestructuradas 
 
 ### 5.3.2. Registro de Entrevistas
 
-Las fichas mantienen los datos de identificación y actividad registrados en la sección 2.2.2. Las capturas de validación se obtienen directamente de las grabaciones actuales y se identifican con el nombre del archivo y el instante capturado.
+Los registros reúnen los datos de los participantes, las grabaciones, las capturas y sus apreciaciones sobre Allpatek. La organización por segmento permite reconocer qué aspectos generan confianza y cuáles dificultan la contratación o el seguimiento del cultivo.
 
 #### Evidencia audiovisual sobre la percepción de la plataforma
 
@@ -4173,7 +4782,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     </tr>
     <tr>
       <td align="center">URL del video</td>
-      <td align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQCXWmxVVzRyTKLNnMjuRh8cAanVcxuNzSX2roCt7lOrZm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWoAks" target="_blank" style="text-decoration: none;">Ver entrevista de validación: Entrevista Agricultor 3</a></td>
+      <td align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQCXWmxVVzRyTKLNnMjuRh8cAanVcxuNzSX2roCt7lOrZm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWoAks" target="_blank">Validación Agricultor (Stream)</a></td>
     </tr>
     <tr>
       <td align="center"><b>Fotografía</b></td>
@@ -4185,7 +4794,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     </tr>
     <tr>
       <td align="center">Fuente del perfil</td>
-      <td align="center"><a href="#entrevista-[N]-rosa-flores" style="text-decoration: none;">Entrevista inicial de Rosa Flores</a></td>
+      <td align="center"><a href="#entrevista-1-rosa-flores">Entrevista inicial de Rosa Flores</a></td>
     </tr>
   </tbody>
 </table>
@@ -4244,7 +4853,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     </tr>
     <tr>
       <td align="center">URL del video</td>
-      <td align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQDhDCYqAhxbSKhg92qWZNqhAYT4gneD9GoPPK-jzUowbr8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=vkukAa" target="_blank" style="text-decoration: none;">Ver entrevista de validación: Entrevista Agricultor Dos</a></td>
+      <td align="center"><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQDhDCYqAhxbSKhg92qWZNqhAYT4gneD9GoPPK-jzUowbr8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&amp;e=vkukAa" target="_blank">Validación Agricultor (Stream)</a></td>
     </tr>
     <tr>
       <td align="center"><b>Fotografía</b></td>
@@ -4256,7 +4865,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     </tr>
     <tr>
       <td align="center">Fuente del perfil</td>
-      <td align="center"><a href="#entrevista-2-gustavo-adolfo-suyo" style="text-decoration: none;">Entrevista inicial de Gustavo Adolfo Suyo (sección 2.2.2)</a></td>
+      <td align="center"><a href="#entrevista-2-gustavo-adolfo-suyo">Entrevista inicial de Gustavo Adolfo Suyo (sección 2.2.2)</a></td>
     </tr>
   </tbody>
 </table>
@@ -4317,7 +4926,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     <tr>
       <td align="center">URL del video</td>
       <td align="center">
-        <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA3Ki7VhhDdQIWWQzMUBKdlAX8OWAtP6xUPKwXCyBXh3w0?e=9NLXS5" target="_blank" style="text-decoration: none;">Video evidencia</a>
+        <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA3Ki7VhhDdQIWWQzMUBKdlAX8OWAtP6xUPKwXCyBXh3w0?e=9NLXS5" target="_blank">Validación Comerciante (Stream)</a>
       </td>
     </tr>
     <tr>
@@ -4400,7 +5009,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
     </tr>
     <tr>
       <td align="center">Fuente del perfil</td>
-      <td align="center"><a href="#entrevista-2-césar-hugo-egocheaga" style="text-decoration: none;">Entrevista inicial de César Hugo Egocheaga (sección 2.2.2)</a></td>
+      <td align="center"><a href="#entrevista-2-césar-hugo-egocheaga">Entrevista inicial de César Hugo Egocheaga (sección 2.2.2)</a></td>
     </tr>
   </tbody>
 </table>
@@ -4411,7 +5020,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
 
 
 
-En esta sección se evalúan las sesiones de validación del Sprint 3 según heurísticas de **usabilidad**, **arquitectura de información** y **diseño inclusivo**, con el formato del Anexo D del enunciado del trabajo final. El equipo TerraNova actuó como auditor. Los clientes de la sesión son los participantes de 5.3.2 que ya cuentan con resumen de validación: **Gustavo Adolfo Suyo** (agricultor familiar), **Irma Barreto Castro** y **César Hugo Egocheaga** (comerciantes urbanos).
+La evaluación examina la usabilidad, la organización de la información y el diseño inclusivo a partir de las sesiones de validación del Sprint 3. TerraNova actuó como equipo auditor y aplicó el formato del Anexo D del enunciado a las observaciones de Gustavo Adolfo Suyo, Irma Barreto Castro y César Hugo Egocheaga.
 
 
 <div style="color:#1a365d;">
@@ -4446,9 +5055,9 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 5. Lectura y firma digital de un acuerdo de temporada.
 6. Revisión de evidencias de un hito y aprobación de la liberación simulada en la Bóveda de Pagos.
 
-No están incluidas en esta versión de la evaluación las siguientes tareas:
+Fuera del alcance de esta evaluación quedaron las siguientes tareas:
 
-1. Registro con verificación de identidad.
+1. Verificación de identidad con documento.
 2. Depósito real de fondos en una pasarela de pagos.
 3. Generación y descarga de un contrato en PDF con firma verificable.
 4. Calificación y reseña al cierre de la temporada.
@@ -4469,13 +5078,13 @@ Los errores se puntúan con la siguiente escala de severidad.
 **TABLA RESUMEN:**
 
 | # | Problema | Escala de severidad | Heurística / principio violado |
-| :---: | :--- | :---: | :--- |
+| :--- | :--- | :---: | :--- |
 | 1 | La carga de fotografías de parcela y de evidencia exige conectividad continua; en zonas rurales el envío se retrasa o se abandona. | 3 | Inclusive Design: Proporciona experiencias comparables |
 | 2 | El catálogo no muestra cantidad disponible, precio en chacra frente a precio puesto en mercado ni quién asume el transporte. | 3 | Information Architecture: Is it findable? |
 | 3 | La ficha de parcela omite rendimiento estimado y referencias del agricultor, datos que el comerciante usa para decidir. | 2 | Information Architecture: Is it findable? |
 | 4 | El acuerdo digital no deja explícitas fechas, lugar ni acciones ante retraso o incumplimiento. | 3 | Usability: Visibilidad del estado del sistema |
 | 5 | Las evidencias fotográficas no muestran fecha de captura, coordenadas GPS ni estado del cultivo. | 3 | Usability: Reconocimiento antes que recuerdo |
-| 6 | No hay verificación de identidad ni señal visible de productores ya conocidos por el comerciante. | 3 | Usability: Prevención de errores |
+| 6 | En las pruebas se elegía un perfil de muestra. Ahora cada usuario entra con su cuenta. | 3 | Usability: Prevención de errores |
 
 </div>
 
@@ -4572,35 +5181,36 @@ Exigir y mostrar en la tarjeta de evidencia la marca de tiempo, las coordenadas 
 ---
 
 
-**PROBLEMA #6:** No hay verificación de identidad ni productores ya conocidos
+**PROBLEMA #6:** En las pruebas se usaba un perfil de muestra
 
 **Severidad:** 3  
 **Heurística violada:** Usability — Prevención de errores  
 **Origen:** Cierre de sesión con Irma Barreto Castro y César Hugo Egocheaga.
 
 **Problema:**  
-Irma usaría Allpatek si existieran agricultores verificados, contratos claros y respaldo ante incumplimientos. César destacó que la confianza en los productores es decisiva y que encontrar en la plataforma a proveedores con los que ya trabaja le daría seguridad. El acceso actual selecciona un perfil de demostración; no hay verificación de identidad ni una marca de “productor conocido”. El comerciante puede firmar y liberar fondos de demo sin un control que prevenga el error de confiar en un actor no acreditado.
+Irma y César quisieron saber con quién estaban tratando. En esa sesión se elegía un perfil de demostración. Ahora cada usuario entra con su propia cuenta.
 
 <p align="center">
   <img src="assets/chapter-05/heuristica06.png" alt="heuristica06" width="850" />
 </p>
 
 **Recomendación:**  
-Marcar en el catálogo el estado de verificación del agricultor y, cuando exista, la relación previa con el comerciante. No habilitar la firma del acuerdo hasta que el perfil tenga esa marca, aunque la custodia siga siendo simulada en este Sprint.
+Mantener el acceso con cuenta propia. No volver al perfil de muestra.
 
 
 
 ## 5.4. Video About-the-Product
 
-Video **About-the-Product**: demo de Allpatek (catálogo de parcelas, clima, aceptaciones y bóveda de pagos). La custodia que se ve es de demostración; pagos reales y envíos van aparte.
+El video presenta el recorrido de Allpatek por el catálogo de parcelas, la información climática, las aceptaciones del acuerdo y la bóveda de pagos. Los movimientos de custodia corresponden a una demostración; el producto no realiza pagos bancarios reales ni gestiona envíos.
 
 
 <div align="center">
     
 | Tipo | Enlace del Video |
-| :--- | :--- |
-| **About the Product**  | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQC1ol8FG1iqRY-bGG2ue1M_AUxwB8p8jD8BnEUAGKaZdVA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=whZtiU" style="text-decoration: none;">Enlace About the Product</a> |
-| **About the Product (Youtube)**  | <a href="https://youtu.be/HzLCMS18Pqg" style="text-decoration: none;">Enlace About the Product</a> |
+| :--- | :---: |
+| **About the Product (YouTube)** | <a href="https://www.youtube.com/watch?v=se1KsUnUtmI">YouTube</a> |
+| **About the Product (Microsoft Stream)** | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBjoFXsy1XOTZzY_L08Ps3OAQjs3OMtjF0pjF8OC38QGwk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tSZGKT">Stream</a> |
+
 
     
 </div>
@@ -4617,37 +5227,36 @@ Video **About-the-Product**: demo de Allpatek (catálogo de parcelas, clima, ace
 
 ## Conclusiones
 
+Las entrevistas de validación muestran que agricultores y comerciantes comprenden el valor de relacionarse de forma directa y disponer de acuerdos más claros. Los agricultores valoraron el respaldo de los pagos y el seguimiento de su trabajo; los comerciantes destacaron la necesidad de conocer costos, cantidades, plazos y origen de la producción. Estas apreciaciones respaldan la pertinencia del problema abordado, aunque la conectividad rural y la información disponible siguen condicionando la experiencia de uso.
 
+La arquitectura organiza Allpatek en una landing page, una aplicación Angular y una API Spring Boot con MySQL. Los contextos de identidad, perfiles, parcelas, acuerdos, evidencias, custodia y clima separan responsabilidades y permiten relacionar las funciones con las tareas de cada usuario. La documentación OpenAPI y las evidencias de despliegue facilitan la consulta de los servicios y la identificación de las versiones revisadas.
 
-La landing en GitHub Pages quedó como puerta de entrada: modelo Agro-as-a-Service, catálogo, bóveda Escrow y avisos de clima. En el Sprint 2 se publicó la web Angular (Netlify) y el mock. En el Sprint 3 el API Java (allpatek-platform) quedó en Render, con MySQL 8.4 en Aiven y Swagger público.
+El flujo de negocio propuesto vincula la custodia de fondos con la revisión del trabajo agrícola en cuatro hitos: preparación del suelo, siembra, desarrollo del cultivo y cosecha. La versión documentada utiliza saldos y movimientos de demostración. La acreditación simulada al comerciante tras liberar una evidencia no equivale a un desembolso bancario al agricultor; la integración financiera real forma parte de la evolución del producto.
 
-Las entrevistas con agricultores y comerciantes sirvieron para ver si se entiende el flujo de parcela, contrato, evidencias y clima. Lo que pidieron (letra más grande, menos datos móviles, WhatsApp) queda para el siguiente sprint. Cada bounded context lo llevó un integrante; los cinco aparecen en Insights de GitHub.
+La validación aporta indicios favorables sobre la claridad de los acuerdos, la trazabilidad y la previsibilidad que plantean las hipótesis Lean UX. Sin embargo, no acredita todavía las metas de formalizar 150 contratos en ocho meses, superar el 60 % de renovación ni alcanzar el ahorro del 25 % para los comerciantes. Esos criterios requieren seguimiento durante la operación del servicio, mientras las observaciones de uso permiten priorizar mejoras de conectividad, legibilidad y detalle de la oferta.
 
-
+El trabajo de los cinco integrantes se organizó a lo largo de cuatro sprints, con aportes a los repositorios y al informe. La distribución por componentes y contextos permitió avanzar desde la presentación del modelo hasta la integración de la aplicación con servicios autenticados. Los registros de versiones, las tareas y los commits conservan la trazabilidad de ese trabajo colaborativo.
 
 ## Recomendaciones
 
-
-* Autenticación: el API todavía no valida identidad. Hay que cerrar eso antes de datos reales.
-
-* Bóveda: hoy el wallet es de demostración. Falta pasarela de pago y liberar el 25% por hito cuando el comerciante acepta la evidencia.
-
-* Render free se duerme a los 15 minutos. Para una demo hay que avisar del cold start o pasar a un plan que no se apague.
-
-* Campo: seguir con cooperativas y talleres; el clima y las fotos de hito son el gancho que pidieron los agricultores.
-
+- Priorizar las mejoras detectadas en la validación: optimizar el envío de fotografías con conexión limitada, mejorar la legibilidad en campo y completar la información de cantidades, costos, plazos y transporte. Comprobar cada ajuste con agricultores y comerciantes antes de considerarlo resuelto.
+- Ampliar la validación en ambos segmentos y contrastar la comprensión de los acuerdos, las evidencias y los pagos. Registrar los resultados de las tareas para comparar la experiencia antes y después de cada mejora.
+- Definir el flujo financiero real con un proveedor de pagos, incluyendo el destinatario de cada desembolso y las condiciones de liberación. Verificar su correspondencia con los hitos y acuerdos antes de habilitar movimientos de dinero real.
+- Repetir los recorridos completos de la aplicación con cuentas de agricultor y comerciante, desde la autenticación hasta la consulta de evidencias y custodia. Relacionar los resultados con las versiones desplegadas del frontend y del backend.
+- Preparar la evolución operativa con pruebas de carga, seguimiento de errores y comprobaciones de recuperación de la aplicación y de MySQL. Utilizar estos resultados para ajustar los recursos del despliegue a la demanda del servicio.
+- Dar seguimiento a los criterios de éxito del modelo —contratos formalizados, renovación, tiempo de contratación y ahorro— durante la operación con usuarios. Utilizar las observaciones y los resultados medidos para actualizar las prioridades del Product Backlog.
 
 
 # Video About-the-Team
 
-Video **About-the-Team**: el equipo TerraNova cuenta quién hizo qué en Allpatek (web, DDD, n8n) y cómo se repartió el trabajo.
+El video reúne la experiencia de trabajo de TerraNova en Allpatek, las responsabilidades de sus integrantes y la coordinación del desarrollo web, la arquitectura de dominio y los flujos con n8n.
 
 <div align="center">
     
 | Tipo | Enlace del Video |
-| :--- | :--- |
-| **About the Team**  | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBcbq4xfH8tQr_ZPnlJKrMLAXb2-topoxDPFkdP2Z097vs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PB8hMC" style="text-decoration: none;">Enlace About the Team</a> |
-| **About the Team (Youtube)**  | <a href="https://youtu.be/Fv-fpNivSHE">Enlace About the Team</a> |
+| :--- | :---: |
+| **About the Team (YouTube)** | <a href="https://youtu.be/A21O5V0Lg9M">YouTube</a> |
+| **About the Team (Microsoft Stream)** | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQA518jIj7mNSL1Y-mU3XkJNAbZQB-AB4fLiWgRK-5NOgVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7M7tir">Stream</a> |
 
 
     
@@ -4662,41 +5271,52 @@ Video **About-the-Team**: el equipo TerraNova cuenta quién hizo qué en Allpate
 
 
 # Bibliografía
-Fan, Q., & Salas Garcia, V. B. (2018). Information access and smallholder farmers' market participation in Peru. Journal of Agricultural Economics, 69(2), 476–494. <a href="https://doi.org/10.1111/1477-9552.12243" style="text-decoration: none;">https://doi.org/10.1111/1477-9552.12243</a>
+Fan, Q., & Salas Garcia, V. B. (2018). Information access and smallholder farmers' market participation in Peru. Journal of Agricultural Economics, 69(2), 476–494. <a href="https://doi.org/10.1111/1477-9552.12243">https://doi.org/10.1111/1477-9552.12243</a>
 
-Heikkinen, A. M. (2021). Climate change, power, and vulnerabilities in the Peruvian Highlands. Regional Environmental Change, 21(3), 82. <a href="https://doi.org/10.1007/s10113-021-01825-8" style="text-decoration: none;">https://doi.org/10.1007/s10113-021-01825-8</a>
+Heikkinen, A. M. (2021). Climate change, power, and vulnerabilities in the Peruvian Highlands. Regional Environmental Change, 21(3), 82. <a href="https://doi.org/10.1007/s10113-021-01825-8">https://doi.org/10.1007/s10113-021-01825-8</a>
 
-Heros, C., & De la Torre Ugarte, D. (2022). Política para el impulso de la Pequeña Agricultura Familiar. Consorcio de Investigación Económica y Social. <a href="https://cies.org.pe/investigacion/politica-para-el-impulso-de-la-pequena-agricultura-familiar/" style="text-decoration: none;">https://cies.org.pe/investigacion/politica-para-el-impulso-de-la-pequena-agricultura-familiar/</a>
+Heros, C., & De la Torre Ugarte, D. (2022). Política para el impulso de la Pequeña Agricultura Familiar. Consorcio de Investigación Económica y Social. <a href="https://cies.org.pe/investigacion/politica-para-el-impulso-de-la-pequena-agricultura-familiar/">https://cies.org.pe/investigacion/politica-para-el-impulso-de-la-pequena-agricultura-familiar/</a>
 
-Otsuka, K., Nakano, Y., & Takahashi, K. (2016). Contract farming in developed and developing countries. Annual Review of Resource Economics, 8(1), 353–376. <a href="https://doi.org/10.1146/annurev-resource-100815-095459" style="text-decoration: none;">https://doi.org/10.1146/annurev-resource-100815-095459</a>
+Otsuka, K., Nakano, Y., & Takahashi, K. (2016). Contract farming in developed and developing countries. Annual Review of Resource Economics, 8(1), 353–376. <a href="https://doi.org/10.1146/annurev-resource-100815-095459">https://doi.org/10.1146/annurev-resource-100815-095459</a>
 
-Tambet, H., & Stopnitzky, Y. (2021). Climate adaptation and conservation agriculture among Peruvian farmers. American Journal of Agricultural Economics, 103(3), 900–922. <a href="https://doi.org/10.1111/ajae.12177" style="text-decoration: none;">https://doi.org/10.1111/ajae.12177</a>
+Tambet, H., & Stopnitzky, Y. (2021). Climate adaptation and conservation agriculture among Peruvian farmers. American Journal of Agricultural Economics, 103(3), 900–922. <a href="https://doi.org/10.1111/ajae.12177">https://doi.org/10.1111/ajae.12177</a>
 
 
 
 # Anexos
 
+Los anexos reúnen los recursos de consulta del proyecto: repositorios, productos publicados, tableros, artefactos de diseño, grabaciones y cuentas de prueba.
+
 ## Anexo A. Registros de Participación del Equipo (Participant Performance Report)
 
-Evidencia del desempeño individual del equipo **TerraNova** evaluado para el hito **AV1**:
+Los identificadores de los reportes de participación de TerraNova se organizan por entrega para facilitar su consulta junto con la documentación del proyecto.
 
-| Entrega | Documento de Rendimiento | Archivos Adjuntos |
-| :---: | :--- | :---: |
-| **AV1** | upc-pre-202620-1asi0729-7753-terranova-performance-av1 | upc-pre-202620-1asi0729-7753-terranova-performance-av1.docx<br>upc-pre-202620-1asi0729-7753-terranova-performance-av1.pdf |
+<div align="center">
+
+| Entrega | Identificador del reporte |
+| :---: | :--- |
+| **AV1** | upc-pre-202620-1asi0729-7753-terranova-performance-av1 |
+| **TB1** | upc-pre-202620-1asi0729-7753-terranova-performance-tb1 |
+| **AV2** | upc-pre-202620-1asi0729-7753-terranova-performance-av2 |
+| **TB2** | upc-pre-202620-1asi0729-7753-terranova-performance-tb2 |
+
+</div>
 
 ---
 
 ## Anexo B. Repositorios de Código Fuente y Control de Versiones
 
-Repositorios oficiales en la organización pública de **GitHub** para el hito **AV1**:
-
+Los repositorios de Allpatek reúnen el informe, la landing page, la aplicación web y el backend. Cada enlace permite consultar el código y el historial del producto correspondiente.
 
 <div align="center">
 
-| Producto / Artefacto | Repositorio Oficial | Rama Principal | Estado | Enlace al Repositorio |
-| :--- | :--- | :---: | :---: | :---: |
-| **Project Report** | allpatek-report | main | Active | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-report" style="text-decoration: none;">Ver Repositorio del Informe</a> |
-| **Landing Page** | allpatek-website | main | Deployed | <a href="https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website" style="text-decoration: none;">Ver Repositorio Landing Page</a> |
+| Producto | Repositorio |
+| :--- | :---: |
+| **Informe** | [TerraNova/allpatek-report](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-report) |
+| **Landing Page** | [TerraNova/allpatek-website](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-website) |
+| **Web App** | [TerraNova/allpatek-webapp](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp) |
+| **Backend** | [TerraNova/allpatek-platform](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform) |
+| **Mock API** | [TerraNova/allpatek-platform-mock](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform-mock) |
 
 </div>
 
@@ -4704,28 +5324,123 @@ Repositorios oficiales en la organización pública de **GitHub** para el hito *
 
 ## Anexo C. Enlaces de Despliegue en Entornos de Operación (Cloud Deployments)
 
-Acceso al sitio web estático (Landing Page) desplegado públicamente para la entrega **AV1**:
+Los enlaces de despliegue permiten acceder a la landing page, la aplicación web y la documentación de los servicios publicados de Allpatek.
 
-| Producto Digital | Entorno / Provider | Estado | Dirección URL de Acceso Público |
-| :--- | :---: | :---: | :---: |
-| **Landing Page (ALLPATEK)** | GitHub Pages | Live | <a href="https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/" style="text-decoration: none;">https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/</a> |
+<div align="center">
+
+| Producto | Plataforma | Enlace |
+| :--- | :---: | :---: |
+| **Landing Page** | GitHub Pages | [Landing Page](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/) |
+| **Web App** | Netlify | [Web App](https://terranova-allpatek.netlify.app/) |
+| **API REST** | Backend | [API v1](https://allpatek.proyectaconsultora.com/api/v1) |
+| **Swagger UI** | Backend | [Swagger UI](https://allpatek.proyectaconsultora.com/swagger-ui/index.html) |
+| **Mock API** | Azure App Service | [API simulada (Azure)](https://allpatek-mockapi-byctbpd8czefe5e6.chilecentral-01.azurewebsites.net/) |
+| **Términos y Condiciones** | GitHub Pages | [Español · PDF](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-terminos-y-condiciones-es.pdf) · [English · PDF](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-terms-and-conditions-en.pdf) |
+| **Política de Privacidad** | GitHub Pages | [Español · PDF](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-politica-de-privacidad-es.pdf) · [English · PDF](https://upc-pre-202620-1asi0729-7753-terranova.github.io/allpatek-website/assets/legal/allpatek-privacy-policy-en.pdf) |
+
+</div>
 
 ---
 
 ## Anexo D. Gestión del Proyecto y Product Backlog (Trello)
 
-Seguimiento interactivo de tareas y planificación del Product Backlog / Sprint 1:
+Los tableros de Trello reúnen el Product Backlog y el seguimiento de los cuatro sprints. Permiten consultar las historias y las tareas organizadas durante el desarrollo de Allpatek.
 
 <div align="center">
 
 | Artefacto de Gestión | Herramienta | Enlace Público al Tablero |
 | :--- | :---: | :---: |
-| **Product Backlog & Sprint 1 Board** | Trello | <a href="https://trello.com/b/A0csigUo/terranova" style="text-decoration: none;">Ver Tablero Trello - TerraNova ALLPATEK</a> |
-| **Product Backlog & Sprint 2 Board** | Trello | <a href="https://trello.com/b/A0csigUo/terranova" style="text-decoration: none;">Ver Tablero Trello - TerraNova ALLPATEK</a> |
-| **Product Backlog & Sprint 3 Board** | Trello | <a href="https://trello.com/b/PffylQcc" style="text-decoration: none;">Ver Tablero Trello - TerraNova ALLPATEK</a> |
-
+| **Product Backlog & Sprint 1 Board** | Trello | <a href="https://trello.com/b/A0csigUo/terranova">Trello – Backlog</a><br />[Sprint 1 · Captura](assets/chapter-05/trello-sprint-01.png) |
+| **Product Backlog & Sprint 2 Board** | Trello | <a href="https://trello.com/b/wg5hoQwD/allpatek-sprint-02">Trello – Sprint 2</a><br />[Sprint 2 · Captura](assets/chapter-05/trello-sprint-02.png) |
+| **Product Backlog & Sprint 3 Board** | Trello | <a href="https://trello.com/b/PffylQcc/allpatek-sprint-03">Trello – Sprint 3</a><br />[Sprint 3 · Captura](assets/chapter-05/trello-sprint-03.png) |
+| **Product Backlog & Sprint 4 Board** | Trello | <a href="https://trello.com/b/Rowl4alL/allpatek-sprint-04">Trello – Sprint 4</a><br />[Sprint 4 · Captura](assets/chapter-05/trello-sprint-04.png) |
 
 </div>
 
+---
 
+## Anexo E. Artefactos de Descubrimiento y Diseño (Miro y Figma)
 
+Los tableros y prototipos reúnen los modelos de descubrimiento, las decisiones de diseño y los recorridos propuestos para agricultores y comerciantes.
+
+<div align="center">
+
+| Artefacto | Herramienta | Enlace |
+| :--- | :---: | :---: |
+| **Lean UX Canvas** | Miro | <a href="https://miro.com/app/board/uXjVHInt5w4=/">Lean UX (Miro)</a> |
+| **Event Storming** | Miro | <a href="https://miro.com/app/board/uXjVEOzTlmg=/?share_link_id=401600368120">Event Storming (Miro)</a> |
+| **Wireflow** | Figma | <a href="https://www.figma.com/board/KAFi24QzlDrbm4DzuM1DgV/Untitled?node-id=0-1&t=xxM3mTqylB25csWf-1">Wireflows (Figma)</a> |
+| **User Flow** | Figma | <a href="https://www.figma.com/board/qh5vL4xQoPmKWNJbFj7TGj/Untitled?node-id=0-1&t=gEVZUOH5xRFhc4Dp-1">User Flows (Figma)</a> |
+| **Prototipo Desktop (Web App)** | Figma | <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=85-504&t=DTHiWfYH71axACfB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=123%3A494&show-proto-sidebar=1">Prototipo Desktop (Figma)</a> |
+| **Prototipo Mobile (Web App)** | Figma | <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=257-10099&t=g4J1J50GPL689wBS-1&scaling=scale-down&content-scaling=fixed&page-id=236%3A5996">Prototipo Mobile (Figma)</a> |
+
+</div>
+
+Referencias dentro del informe: [Lean UX Canvas](#1224-lean-ux-canvas), [Big Picture Event Storming](#24-big-picture-event-storming), [Wireflow](#442-web-applications-wireflow-diagrams), [User Flow](#444-web-applications-user-flow-diagrams) y [Prototyping](#45-web-applications-prototyping).
+
+---
+
+## Anexo F. Videos de Entrevistas (Needfinding)
+
+Las grabaciones documentan las entrevistas iniciales con agricultores y comerciantes y permiten consultar las experiencias que sustentan el conocimiento de ambos segmentos.
+
+<div align="center">
+
+| Entrevistado | Tipo de Video | Enlace |
+| :--- | :--- | :---: |
+| **Rosa Flores** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQBbQDY3p2SiRq-xBW2hRB-dARiTcCuKw4tJ7sUQ8oeVau8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iVsXEQ">Entrevista – Rosa</a> |
+| **Gustavo Adolfo Suyo** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/r/personal/u20231h171_upc_edu_pe/Documents/Video%20Entrevista.mp4?d=w350e6ee8e89f44e3a0801080e03a5a37&csf=1&web=1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vPTAoG">Entrevista – Gustavo</a> |
+| **Irma Barreto Castro** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQCadRcKNFI3QJCRvB7MCwswAakotnQDzxFR-FZchZomOuI?e=W8zn4F">Entrevista – Irma</a> |
+| **César Hugo Egocheaga** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQA2ALZ3uFutSaQ8ve7Nk7hqAXADf3-eTjCN6dlRHIPgDVI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MX0bNw">Entrevista – César</a> |
+| **Carolin Solsol** | Entrevista | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231h171_upc_edu_pe/IQDobg41n-jjRKCAEIDgOlo3AfXMuQqEXkTp0vU3WnDO5Eg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7Z15UJ">Entrevista – Carolin</a> |
+
+</div>
+
+---
+
+## Anexo G. Videos de Prototipos y Evidencias de Sprint
+
+Las demostraciones permiten recorrer los prototipos de escritorio y móvil y consultar la evidencia audiovisual de ejecución del Sprint 1.
+
+<div align="center">
+
+| Video | Tipo | Enlace |
+| :--- | :--- | :---: |
+| **Navegación del prototipo Desktop** | Prototypes | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQDF54TKL6PlS58DK7p4wuJAAQiikz0rs6edE33i_ATjpPk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7pTDmu">Demo Desktop (Stream)</a> |
+| **Navegación del prototipo Mobile** | Prototypes | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQAF9cog3awORKq4HYfc7F9uAa-vd6s6V_oT3BiDwhjeADQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Y3j1dP">Demo Mobile (Stream)</a> |
+| **Evidencia de ejecución del Sprint 1** | Sprint | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQApudu7-aW0R6zofbarn9-pAd96aUTXm_GwyTKAwac5l90?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7oUJHv">Sprint 1 (Stream)</a> |
+
+</div>
+
+---
+
+## Anexo H. Videos de Validación, Producto y Equipo
+
+Las grabaciones reúnen las sesiones de validación y las presentaciones de Allpatek y TerraNova para facilitar la consulta de la experiencia de usuarios y equipo.
+
+<div align="center">
+
+| Video | Tipo | Enlace |
+| :--- | :--- | :---: |
+| **App Validation (1)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQCXWmxVVzRyTKLNnMjuRh8cAanVcxuNzSX2roCt7lOrZm0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWoAks">Validación Agricultor (Stream)</a> |
+| **App Validation (2)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202215188_upc_edu_pe/IQDhDCYqAhxbSKhg92qWZNqhAYT4gneD9GoPPK-jzUowbr8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=vkukAa">Validación Agricultor (Stream)</a> |
+| **App Validation (3)** | Validation | <a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f246_upc_edu_pe/IQA3Ki7VhhDdQIWWQzMUBKdlAX8OWAtP6xUPKwXCyBXh3w0?e=9NLXS5">Validación Comerciante (Stream)</a> |
+| **About the Product** | About the product | <a href="https://www.youtube.com/watch?v=se1KsUnUtmI">YouTube</a> |
+| **About the Team** | About the team | <a href="https://youtu.be/A21O5V0Lg9M">YouTube</a><br><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202116018_upc_edu_pe/IQA518jIj7mNSL1Y-mU3XkJNAbZQB-AB4fLiWgRK-5NOgVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=7M7tir">Stream</a> |
+
+</div>
+
+---
+
+## Anexo I. Usuarios de Prueba
+
+Cuentas de prueba para los segmentos Agricultor Familiar y Comerciante Urbano de la [Web App](https://terranova-allpatek.netlify.app/).
+
+<div align="center">
+
+| Segmento | Entrevistado | Rol en la Plataforma | Usuario (Correo) | Contraseña |
+| :--- | :--- | :---: | :--- | :--- |
+| **Agricultor Familiar** | Gustavo Adolfo Suyo | Agricultor | gustavo.suyo23@gmail.com | Gustavo2026 |
+| **Comerciante Urbano** | Irma Barreto Castro | Comerciante | irma.barreto23@gmail.com | Irma2026 |
+
+</div>

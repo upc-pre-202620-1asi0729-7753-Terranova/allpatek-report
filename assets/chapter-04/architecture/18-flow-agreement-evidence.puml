@@ -1,35 +1,37 @@
 @startuml
-title Allpatek | Agreement and Milestone Flow - Angular Demo
 skinparam backgroundColor white
-skinparam shadowing false
 skinparam defaultFontName SansSerif
-skinparam defaultFontSize 15
-skinparam dpi 140
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
 hide footbox
+title Allpatek | Agreement signature and parcel production
 actor Merchant
 actor Farmer
 participant "Angular SPA" as Web
-database "JSON Server /\nAzure Mock API" as Mock
-participant "n8n webhook\n(external)" as N8n
-
-Merchant -> Web : Open parcel and accept terms
-Web -> Mock : Save agreement with merchantSigned
-Farmer -> Web : Open request and confirm on /agreements
-Web -> Mock : Save farmerSigned
-Web -> N8n : Request agreement notice after save
-note over Web,Mock : Vault lists agreements with both flags.\nNo bank confirmation or Spring connection.
-Farmer -> Web : Attach photo to an open milestone
-Web -> N8n : Request evidence notice before save
-Web -> Mock : Save evidence as review
-Merchant -> Web : Verify evidence on /evidence/review
-Web -> Mock : Update review to verified
-Merchant -> Web : Release milestone on /escrow
-note right of Web : Demo card and sufficient\nremaining balance required.
-Web -> Mock : PUT reduced evidence as accepted
-Web -> N8n : Request payout notice if UI reports success
-note over Web,Mock
-  Release is a status change, not a funds transfer.
-  The reduced PUT omits notes and file data;
-  its HTTP error can be reported as success.
-end note
+participant "Agreements / REST" as Rest
+participant "Profiles / current account" as Acct
+participant "Agreement service and JPA adapter" as Repo
+participant "Parcels / event handler" as Parcels
+Merchant -> Web : Accept terms for a parcel
+Web -> Rest : POST /api/v1/agreements (bearer, ROLE_MERCHANT)
+Rest -> Acct : Resolve profile ID and full name
+Rest -> Repo : SaveAgreementCommand (resource fallback for missing identity)
+Repo --> Web : AgreementResource via controller
+Farmer -> Web : Accept the request
+Web -> Rest : POST /api/v1/agreements/{id}/farmer-signature\nBearer, ROLE_FARMER
+Rest -> Repo : SignFarmerCommand; look up agreement
+alt Agreement absent
+  Repo --> Web : Not found via controller
+else Agreement found
+  Repo -> Repo : Save withFarmerSignature(); compare previous signatures
+  opt First transition to fully signed
+    Repo -> Repo : AgreementFullySignedEvent → integration event
+    Repo -> Parcels : AgreementFullySignedIntegrationEvent
+    Parcels -> Parcels : MarkParcelInProductionCommand
+    note right of Parcels : A failed command is logged.
+  end
+  Rest --> Web : Updated agreement
+end
+note over Web,Rest : Both flags are also accepted on generic writes.\nThe intended acceptance is an application action; a certified signature is planned.
 @enduml

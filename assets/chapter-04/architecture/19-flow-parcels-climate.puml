@@ -1,39 +1,41 @@
 @startuml
-title Allpatek | Parcels and On-demand Weather
 skinparam backgroundColor white
-skinparam shadowing false
 skinparam defaultFontName SansSerif
-skinparam defaultFontSize 15
-skinparam dpi 140
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam dpi 120
 hide footbox
+title Allpatek | Authenticated parcel registration and weather lookup
 actor Farmer
 participant "Angular SPA" as Web
-database "Mock API" as Mock
-participant "Open-Meteo" as Weather
-
-Farmer -> Web : Select demo farmer role
-Farmer -> Web : Open /parcels/new and fill in details
-note right of Web
-  Choose coordinates manually, by department or GPS.
-  Add crops and optional photos.
-end note
-Web -> Mock : POST /parcels (status available)
-Mock --> Web : Saved parcel
-Web --> Farmer : Return to /parcels on success
-Farmer -> Web : Open /alerts
-Web -> Mock : Read parcel references
-Mock --> Web : Parcels
-Web -> Web : Keep owner's parcels with valid coordinates
-alt Coordinates available
-  Web -> Weather : GET forecasts for the owner's parcels
-  Weather --> Web : Current, hourly and daily forecast
-  Web --> Farmer : Show readings and estimated risk
-else No usable coordinates
-  Web --> Farmer : No readings
+participant "Parcels / REST + JPA" as P
+participant "Profiles / current account or facade" as Pf
+participant "Alerts / REST + application" as A
+participant "Parcels facade" as Pa
+participant "Open-Meteo" as Met
+Farmer -> Web : Publish parcel
+Web -> P : POST /api/v1/parcels (bearer, ROLE_FARMER)
+P -> Pf : Resolve current profileId
+P -> P : CreateParcelCommand; fall back to resource.ownerId
+P --> Web : Saved parcel
+Farmer -> Web : Open climate view
+Web -> A : GET /api/v1/alerts (bearer)
+A -> Pf : ExternalProfileService: resolve username as email
+alt Profile missing
+  A --> Web : Profile not found
+else Profile resolved
+  A -> Pa : ExternalParcelService: findLocations(ownerId)
+  alt No eligible locations
+    A --> Web : 200 with empty list
+  else Locations returned
+    A -> Met : Forecast for selected coordinates
+    alt Usable response
+      A -> A : Parse forecast; compute risk; assemble REST readings
+      A --> Web : Climate readings
+    else Provider or structure error
+      A --> Web : Mapped service error
+    end
+  end
 end
-note over Web,Weather
-  The browser calls Open-Meteo directly.
-  The separate Spring GET /api/v1/alerts reads MySQL parcels
-  and calls Open-Meteo independently; Angular does not call it.
-end note
+note over Web,A : ownerId is derived on the server.\nThe current AlertsApi calls the platform; the screen does not query contracts.
 @enduml
