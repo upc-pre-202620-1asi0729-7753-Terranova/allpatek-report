@@ -1,5 +1,5 @@
  <div align="center">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" width="120"><br>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fc/UPC_logo_transparente.png" alt="Logo de la Universidad Peruana de Ciencias Aplicadas" width="120"><br>
 </div>
 
 <p align="center">Universidad Peruana de Ciencias Aplicadas</p>
@@ -143,7 +143,7 @@ El registro reúne las modificaciones relevantes del informe por entrega, fecha 
 | TB2 | 27/11/2026 | Atauje Barreto, Alexander Sebastián | Documentación de 5.2.4.6 con los enlaces de Swagger UI y OpenAPI, las 31 operaciones de la API publicada, la autenticación JWT, los esquemas de datos y las respuestas documentadas de los servicios del Sprint 4. |
 | TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Actualización de las tablas del anexo A,B,C,D |
 | TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Desarrollo del Sprint 1,2,3 |
-| TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Actualizacion del Sprint 1,2,3|
+| TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Actualización de los sprints 1, 2 y 3 |
 | TB2 | 27/11/2026 | Vera Solsol, Nayely Macarena | Desarrollo del PPT del proyecto |
 | TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | Redacción de outcomes en Lean UX y enlace con personas, task matrix y journeys |
 | TB2 | 28/11/2026 | Vera Solsol, Nayely Macarena | User Stories y URLs de TS01, TS02 y TS04 alineadas con el API |
@@ -164,7 +164,7 @@ El registro reúne las modificaciones relevantes del informe por entrega, fecha 
 
 La elaboración del informe reúne los aportes del equipo a lo largo de las entregas. Los registros de actividades y las evidencias de GitHub permiten relacionar ese trabajo con el desarrollo de la landing page, la aplicación web y los servicios de Allpatek.
 
-Repositorios del proyecto:
+Repositorio del informe: [TerraNova/allpatek-report](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-report). [Historial de `develop`](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-report/commits/develop/) · [Colaboradores](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-report/graphs/contributors).
 
 <div align="center">
   <table style="border-collapse: collapse; margin: 0 auto; text-align: left;">
@@ -177,7 +177,7 @@ Repositorios del proyecto:
     <tbody>
       <tr>
         <td><strong>Orellana Rodríguez, Mel Andree</strong></td>
-        <td style="border: 1px solid #dddddd; padding: 8px; text-align: center;">melandree08</td>
+        <td style="border: 1px solid #dddddd; padding: 8px; text-align: center;">melandree8</td>
       </tr>
       <tr>
         <td><strong>Egocheaga Suyo, Miguel Angel</strong></td>
@@ -253,6 +253,8 @@ Repositorios del proyecto:
   </a>
 </p>
 
+
+<div style="page-break-after: always;"></div>
 
 ## Tabla de Contenidos
 
@@ -367,9 +369,9 @@ Repositorios del proyecto:
     * <a href="#533-evaluaciones-según-heurísticas">5.3.3. Evaluaciones según heurísticas</a>
   * <a href="#54-video-about-the-product">5.4. Video About-the-Product</a>
 * <a href="#conclusiones-y-recomendaciones">Conclusiones y Recomendaciones</a>
-* <a href="#532-registro-de-entrevistas">Videos de validación</a>
-* <a href="#video-about-the-team">Video About the Team</a>
-* <a href="#25-ubiquitous-language">Glosario (Ubiquitous Language)</a>
+  * <a href="#conclusiones">Conclusiones</a>
+  * <a href="#recomendaciones">Recomendaciones</a>
+  * <a href="#video-about-the-team">Video About the Team</a>
 * <a href="#bibliografía">Bibliografía</a>
 
 
@@ -385,6 +387,8 @@ Repositorios del proyecto:
   * [G. Videos de Prototipos y Evidencias de Sprint](#anexo-g-videos-de-prototipos-y-evidencias-de-sprint)
   * [H. Videos de Validación, Producto y Equipo](#anexo-h-videos-de-validación-producto-y-equipo)
   * [I. Usuarios de Prueba](#anexo-i-usuarios-de-prueba)
+
+<div style="page-break-after: always;"></div>
 
 # Student Outcome 3
 
@@ -822,7 +826,7 @@ El análisis de competidores permite reconocer otras formas de conectar la ofert
 
 La comparación considera cómo las alternativas del mercado atienden el acceso a compradores, la información comercial y la confianza entre las partes. Sus diferencias permiten identificar oportunidades para la contratación directa, la trazabilidad y el seguimiento de pagos que propone Allpatek.
 
-<table>
+<table align="center" style="margin: 0 auto;">
     <tr>
        <td colspan="6" class="sub"><h1>Competitive Analysis Landscape</h1></td>
     </tr>
@@ -1256,7 +1260,7 @@ En total se identificaron **20 domain events**, **2 actores**, **3 sistemas exte
 Los tres hotspots quedan como insumo para el Design-Level Event Storming del Capítulo IV, donde el equipo profundizará el modelado a nivel de Bounded Contexts, Commands y Policies.
 
 <p align="center">
-  <img src="./assets/chapter-04/architecture/eventstormingudpate.png" width="900">
+  <img src="./assets/chapter-04/architecture/eventstormingudpate.png" alt="Tablero Big Picture EventStorming del ciclo agrícola" width="900">
 </p>
 
 
@@ -1298,9 +1302,11 @@ Las necesidades de agricultores y comerciantes se traducen en historias de usuar
 
 Las historias describen lo que cada usuario necesita conseguir con Allpatek y los criterios que permiten evaluar el resultado. Las épicas EP01–EP05 agrupan la aplicación web y EP06 reúne la experiencia informativa de la landing page. Las historias técnicas TS01–TS04 especifican las operaciones de la API REST, sus rutas y sus verbos HTTP.
 
-## Epics
+### Epics
 
-Las épicas agrupan las historias según el propósito que cumplen para el usuario: acreditar su identidad, contratar una temporada, gestionar la custodia, seguir el cultivo y conocer el servicio.
+Las épicas agrupan el alcance funcional de Allpatek. EP01–EP05 corresponden a la aplicación web y EP06 a la landing page.
+
+<div align="center">
 
 | Epic ID | Título | Descripción |
 | :---: | :--- | :--- |
@@ -1311,56 +1317,59 @@ Las épicas agrupan las historias según el propósito que cumplen para el usuar
 | **EP05** | Confianza operativa, alertas y reputación | Epic que incluye la emisión de alertas climáticas, programación de visitas a campo y reporte de incidencias. |
 | **EP06** | Experiencia informativa de la Landing Page | Epic que agrupa la presentación pública de la propuesta de valor, catálogo de servicios, planes, testimonios y captura de solicitudes informativas en el sitio web estático. |
 
+</div>
 
-
-## User Stories 
+### User Stories
 
 Cada historia expresa una necesidad desde la perspectiva de quien utilizará el producto. Los escenarios de aceptación describen las condiciones iniciales, la acción y el resultado esperado, y mantienen la relación con su épica.
 
-| Epic / Story ID | Título | Descripción | Criterios de Aceptación | Relacionado con (Epic ID) |
-| :---: | :--- | :--- | :--- | :---: |
-| **US01** | Registro de perfil y verificación de identidad | **Como** productor agrícola,<br>**quiero** registrar mi perfil y verificar mis datos de identidad,<br>**para** transmitir confianza a los comerciantes y ofrecer mis hectáreas de cultivo. | **Escenario 1: Registro exitoso con datos válidos**<br>- Given que el productor no cuenta con un registro previo en la plataforma.<br>- When proporciona nombres completos, documento de identidad y número telefónico válido.<br>- Then el sistema crea la cuenta en estado pendiente de verificación y genera un código de confirmación asociado al número telefónico.<br><br>**Escenario 2: Documento de identidad ya registrado**<br>- Given que existe un usuario registrado con el mismo número de documento.<br>- When el productor intenta registrar sus datos.<br>- Then el sistema rechaza el registro e informa que el documento de identidad ya está asociado a una cuenta existente. | EP01 |
-| **TS01** | API RESTful para autenticación y emisión de tokens JWT | **Como** developer,<br>**quiero** implementar un servicio RESTful de autenticación,<br>**para** validar las credenciales de los usuarios y emitir tokens JWT seguros para los clientes de la plataforma. | **Escenario 1: Autenticación correcta**<br>- Given que el cliente envía una petición POST a /api/v1/tokens con credenciales válidas (`username` y `password`).<br>- When el servicio valida las credenciales.<br>- Then responde con 200 OK y un cuerpo JSON que contiene `id`, `username`, `token`, `roles` y `profileId` cuando existe un perfil asociado.<br><br>**Escenario 2: Credenciales inválidas**<br>- Given que el cliente envía una petición POST a /api/v1/tokens con credenciales inválidas.<br>- When el servicio valida las credenciales.<br>- Then responde con 400 Bad Request o 404 Not Found, según corresponda, y un cuerpo JSON que identifica el error de autenticación. | EP01 |
-| **US02** | Búsqueda y filtrado de parcelas disponibles | **Como** comerciante,<br>**quiero** filtrar parcelas agrícolas por tipo de cultivo, zona geográfica y extensión de hectáreas,<br>**para** seleccionar la opción que mejor se ajuste a mis necesidades de abastecimiento. | **Escenario 1: Filtrado con resultados**<br>- Given que existen parcelas activas que coinciden con los criterios de búsqueda.<br>- When el comerciante consulta las parcelas utilizando región y tipo de cultivo.<br>- Then el sistema devuelve las parcelas activas que cumplen los criterios especificados.<br><br>**Escenario 2: Sin coincidencias**<br>- Given que no existen parcelas activas que coincidan con los criterios especificados.<br>- When el comerciante ejecuta la consulta.<br>- Then el sistema devuelve un resultado vacío e informa que no existen coincidencias. | EP02 |
-| **US03** | Aprobación de hito y orden de liberación de fondos | **Como** comerciante,<br>**quiero** revisar las evidencias de un hito cumplido y aprobar la liberación parcial de los fondos en custodia,<br>**para** que el productor disponga del capital correspondiente a la etapa completada. | **Escenario 1: Aprobación y liberación**<br>- Given que un hito se encuentra pendiente de validación y cuenta con las evidencias requeridas.<br>- When el comerciante aprueba el cumplimiento del hito.<br>- Then el sistema cambia el estado del hito a aprobado y genera la orden de liberación de los fondos correspondientes.<br><br>**Escenario 2: Fondos insuficientes**<br>- Given que el saldo disponible en custodia es inferior al monto requerido para la liberación.<br>- When el comerciante aprueba el hito.<br>- Then el sistema no ejecuta la liberación y registra que el saldo disponible es insuficiente. | EP03 |
-| **TS02** | API RESTful para consulta e integración del estado Escrow | **Como** developer,<br>**quiero** implementar una API RESTful para consultar el saldo y estado de las cuentas Escrow asociadas a contratos,<br>**para** integrar la custodia de fondos con los servicios de pago y el historial de transacciones. | **Escenario 1: Consulta exitosa**<br>- Given que el cliente envía una petición GET a /api/v1/wallets con un token JWT válido.<br>- When la API procesa la solicitud.<br>- Then responde con 200 OK y un JSON con las billeteras de demostración (`id`, `profileId`, `holder`, `last4`, `openingCents`).<br><br>**Escenario 2: Sin autenticación**<br>- Given que el cliente no envía la cabecera Authorization o el token no es válido.<br>- When la API procesa la consulta GET a /api/v1/wallets.<br>- Then responde con 401 Unauthorized y un objeto JSON estructurado con el error correspondiente. | EP03 |
-| **US04** | Registro y carga de evidencias fotográficas por hito | **Como** productor agrícola,<br>**quiero** registrar evidencias fotográficas de mi cultivo con información de ubicación,<br>**para** demostrar el avance de cada hito y solicitar la liberación de fondos. | **Escenario 1: Registro exitoso de evidencia**<br>- Given que el productor se encuentra dentro de la ubicación autorizada de la parcela asociada al contrato.<br>- When registra una fotografía y la información correspondiente al hito.<br>- Then el sistema almacena la evidencia con las coordenadas GPS verificadas y cambia el estado del hito a "En Revisión".<br><br>**Escenario 2: Ubicación no válida**<br>- Given que las coordenadas registradas no coinciden con la ubicación autorizada de la parcela.<br>- When el productor intenta registrar la evidencia.<br>- Then el sistema rechaza la evidencia e informa la inconsistencia de geolocalización. | EP04 |
-| **US05** | Recepción de alertas climáticas de riesgo | **Como** comerciante,<br>**quiero** recibir alertas ante eventos climáticos adversos en las parcelas contratadas,<br>**para** coordinar medidas preventivas con el productor. | **Escenario 1: Evento climático crítico**<br>- Given que una parcela contratada presenta una anomalía climática.<br>- When el evento supera el umbral de riesgo configurado.<br>- Then el sistema genera una alerta dirigida al comerciante y al productor e incluye el nivel de riesgo identificado.<br><br>**Escenario 2: Evento de riesgo bajo no notificable**<br>- Given que el usuario tiene desactivadas las alertas de riesgo bajo.<br>- When se registra un evento climático clasificado como riesgo bajo.<br>- Then el sistema no genera una notificación para ese usuario. | EP05 |
-| **US06** | Publicación y geolocalización de lote agrícola | **Como** productor agrícola,<br>**quiero** registrar las dimensiones, características y ubicación de mi parcela,<br>**para** hacer visible mi oferta productiva a los comerciantes. | **Escenario 1: Publicación exitosa**<br>- Given que el productor tiene un perfil verificado.<br>- When registra las características de la parcela y una ubicación válida.<br>- Then el sistema valida la información y publica la parcela como oferta disponible.<br><br>**Escenario 2: Ubicación no válida**<br>- Given que la ubicación registrada no pertenece a una zona autorizada.<br>- When el productor intenta publicar la parcela.<br>- Then el sistema rechaza la publicación e informa que la ubicación no es válida. | EP01 |
-| **US07** | Solicitud de cotización y negociación directa de volumen | **Como** comerciante,<br>**quiero** enviar una propuesta formal de compra indicando volumen, precio y fecha de entrega,<br>**para** iniciar una negociación directa con el productor agrícola. | **Escenario 1: Envío de propuesta válida**<br>- Given que existe una parcela activa con capacidad productiva disponible.<br>- When el comerciante registra un volumen requerido, precio propuesto y fecha de entrega válidos.<br>- Then el sistema registra la propuesta y notifica al productor.<br><br>**Escenario 2: Volumen superior a la capacidad disponible**<br>- Given que el volumen solicitado supera la capacidad productiva disponible de la parcela.<br>- When el comerciante intenta enviar la propuesta.<br>- Then el sistema rechaza la propuesta e informa que el volumen solicitado excede la capacidad disponible. | EP02 |
-| **US08** | Aceptación de propuesta y firma de contrato digital Escrow | **Como** productor agrícola,<br>**quiero** aceptar las condiciones acordadas y formalizar digitalmente el acuerdo de venta,<br>**para** establecer el compromiso comercial y activar el proceso de custodia de fondos. | **Escenario 1: Firma exitosa**<br>- Given que existe una propuesta con condiciones comerciales acordadas.<br>- When el productor confirma su aceptación mediante el mecanismo de verificación establecido.<br>- Then el sistema registra el contrato como pendiente de depósito Escrow y genera una copia del acuerdo para ambas partes.<br><br>**Escenario 2: Rechazo de condiciones**<br>- Given que el productor no está de acuerdo con las condiciones propuestas.<br>- When rechaza la propuesta y registra sus observaciones.<br>- Then el sistema devuelve la propuesta al comerciante para su modificación. | EP03 |
-| **US09** | Depósito de fondos iniciales en custodia | **Como** comerciante,<br>**quiero** dejar el capital acordado en la bóveda de prueba,<br>**para** que el trabajo del productor quede respaldado en la plataforma. | **Escenario 1: Depósito de demostración**<br>- Given que hay un contrato pendiente de depósito.<br>- When el comerciante registra una tarjeta de prueba y el monto.<br>- Then los fondos quedan En Custodia y el productor ve la confirmación.<br><br>**Escenario 2: Datos incompletos**<br>- Given que faltan el titular o los datos de la tarjeta de prueba.<br>- When intenta guardar.<br>- Then no se registra el depósito y el contrato sigue pendiente. | EP03 |
-| **US10** | Solicitud de prórroga por imprevisto técnico o ambiental | **Como** productor agrícola,<br>**quiero** solicitar la reprogramación de la fecha límite de un hito cuando ocurre un imprevisto justificado,<br>**para** evitar penalizaciones cuando el retraso sea atribuible a causas válidas. | **Escenario 1: Solicitud de prórroga válida**<br>- Given que el productor identifica un retraso justificado en el cumplimiento de un hito.<br>- When registra una nueva fecha estimada y proporciona la justificación correspondiente.<br>- Then el sistema registra la solicitud y la envía al comerciante para su revisión.<br><br>**Escenario 2: Solicitud fuera de plazo**<br>- Given que la fecha límite del hito ha vencido sin una solicitud previa.<br>- When el productor solicita una prórroga.<br>- Then el sistema rechaza la solicitud y registra que el plazo permitido ha expirado. | EP04 |
-| **US11** | Programación de visita presencial a la parcela | **Como** comerciante,<br>**quiero** programar una visita de inspección a la parcela en producción,<br>**para** verificar las condiciones de la cosecha antes del desembolso de la fase final. | **Escenario 1: Fecha disponible**<br>- Given que existe una fecha disponible para inspección y la parcela permite visitas.<br>- When el comerciante solicita la visita para esa fecha.<br>- Then el sistema registra la visita y notifica al productor.<br><br>**Escenario 2: Fecha restringida**<br>- Given que la parcela se encuentra en un periodo en el que no se permiten visitas.<br>- When el comerciante solicita una visita durante ese periodo.<br>- Then el sistema rechaza la solicitud y proporciona las fechas disponibles. | EP05 |
-| **US12** | Gestión de disponibilidad y calendario de siembra | **Como** productor agrícola,<br>**quiero** registrar las fechas estimadas de siembra y cosecha de mi parcela,<br>**para** informar a los comerciantes sobre los periodos de disponibilidad de mi producción. | **Escenario 1: Registro válido**<br>- Given que el productor tiene una parcela registrada.<br>- When registra una fecha de siembra y una fecha de cosecha posteriores a la fecha de siembra.<br>- Then el sistema almacena el periodo de disponibilidad asociado a la parcela.<br><br>**Escenario 2: Fechas inconsistentes**<br>- Given que la fecha de cosecha es anterior o igual a la fecha de siembra.<br>- When el productor registra las fechas.<br>- Then el sistema rechaza la solicitud e informa que el rango de fechas es inconsistente. | EP01 |
-| **US13** | Configuración de cuenta bancaria para recepción de desembolsos | **Como** productor agrícola,<br>**quiero** vincular una cuenta bancaria a mi perfil,<br>**para** recibir los fondos liberados de la custodia Escrow. | **Escenario 1: Cuenta válida**<br>- Given que el productor no tiene una cuenta bancaria activa asociada.<br>- When proporciona datos bancarios válidos y la titularidad coincide con su identidad registrada.<br>- Then el sistema valida la información y asocia la cuenta al perfil.<br><br>**Escenario 2: Titularidad no coincidente**<br>- Given que la titularidad de la cuenta bancaria no coincide con la identidad del productor.<br>- When el sistema valida los datos.<br>- Then rechaza la asociación de la cuenta. | EP03 |
-| **US14** | Revisión y observación técnica de evidencias de hito | **Como** comerciante,<br>**quiero** revisar las evidencias enviadas por el productor y solicitar correcciones cuando sean insuficientes,<br>**para** asegurar que el cultivo cumpla los estándares establecidos antes del desembolso. | **Escenario 1: Evidencia insuficiente**<br>- Given que las evidencias de un hito no cumplen los requisitos establecidos.<br>- When el comerciante registra una observación y solicita una corrección.<br>- Then el sistema cambia el hito al estado "Requiere Corrección" y notifica al productor.<br><br>**Escenario 2: Hito previamente aprobado**<br>- Given que el hito ya fue aprobado y los fondos correspondientes fueron liberados.<br>- When el comerciante intenta modificar el resultado de la validación.<br>- Then el sistema rechaza la modificación porque el resultado se encuentra cerrado. | EP04 |
-| **US26** | Notificaciones de actualización de avance de cultivo | **Como** comerciante,<br>**quiero** recibir notificaciones automáticas cuando el productor registre nuevos avances o evidencias en un hito,<br>**para** hacer seguimiento oportuno al progreso del cultivo y validar los entregables dentro del plazo. | **Escenario 1: Envío de notificación por carga de evidencias**<br>- Given que el productor registra exitosamente las fotografías y datos de avance de un hito (US04).<br>- When el hito pasa al estado "En Revisión".<br>- Then el sistema genera automáticamente una notificación Push y correo electrónico dirigida al comerciante con el resumen del avance y el enlace directo al detalle del hito.<br><br>**Escenario 2: Consolidado de actualizaciones no críticas**<br>- Given que el comerciante configuró su preferencia de notificaciones en modo "Resumen diario".<br>- When el productor realiza múltiples registros de avance durante el día.<br>- Then el sistema no envía notificaciones individuales instantáneas y consolida las novedades en un único reporte al final de la jornada. | EP04 |
-| **US16** | Registro de perfil corporativo y validación fiscal | **Como** comerciante,<br>**quiero** registrar los datos de mi empresa y validar su identificación fiscal,<br>**para** acreditar la formalidad de mi negocio frente a los productores agrícolas. | **Escenario 1: Empresa válida**<br>- Given que el comerciante proporciona un número de identificación fiscal válido.<br>- When el sistema consulta la fuente tributaria correspondiente.<br>- Then valida la existencia de la empresa y confirma que su estado permite operar.<br><br>**Escenario 2: Empresa no habilitada**<br>- Given que el número de identificación fiscal corresponde a una empresa suspendida o inactiva.<br>- When el sistema realiza la validación.<br>- Then rechaza el registro del perfil empresarial. | EP01 |
-| **US19** | Reporte de incidencias y soporte técnico | **Como** productor agrícola,<br>**quiero** reportar incidencias técnicas y solicitar soporte sobre el uso de la plataforma,<br>**para** recibir asistencia ante problemas relacionados con las operaciones realizadas. | **Escenario 1: Registro de incidencia**<br>- Given que el productor identifica una incidencia relacionada con la plataforma.<br>- When registra la descripción del problema y la evidencia disponible.<br>- Then el sistema crea un ticket de soporte y asigna un identificador de seguimiento.<br><br>**Escenario 2: Incidencia sin conectividad**<br>- Given que el productor registra una incidencia mientras no existe conectividad.<br>- When se recupera la conexión.<br>- Then el sistema envía automáticamente la incidencia pendiente al servicio de soporte. | EP05 |
-| **US20** | Suscripción a alertas de disponibilidad de cosechas futuras | **Como** comerciante,<br>**quiero** suscribirme a alertas según cultivos, zonas y volúmenes de interés,<br>**para** recibir información sobre nuevas parcelas que coincidan con mis necesidades de abastecimiento. | **Escenario 1: Coincidencia con una nueva parcela**<br>- Given que el comerciante tiene una suscripción activa con criterios definidos.<br>- When un productor publica una parcela que coincide con dichos criterios.<br>- Then el sistema genera una notificación para el comerciante.<br><br>**Escenario 2: Actualización no relevante**<br>- Given que un productor modifica únicamente información descriptiva de una parcela existente.<br>- When se registra la modificación.<br>- Then el sistema no genera una alerta de nueva disponibilidad. | EP01 |
-| **US21** | Envío de contraofertas durante la negociación | **Como** productor agrícola,<br>**quiero** enviar una contrapropuesta modificando las condiciones económicas o de entrega,<br>**para** negociar los términos comerciales sin rechazar definitivamente la propuesta. | **Escenario 1: Contraoferta válida**<br>- Given que existe una propuesta de compra pendiente.<br>- When el productor modifica el precio, volumen o fecha de entrega dentro de los límites permitidos.<br>- Then el sistema registra la contraoferta y establece un plazo de respuesta de 48 horas.<br><br>**Escenario 2: Falta de respuesta**<br>- Given que el comerciante no responde dentro del plazo establecido.<br>- When finaliza el periodo de 48 horas.<br>- Then el sistema cambia el estado de la negociación a "Vencido" y libera la capacidad comprometida. | EP02 |
-| **US22** | Adendas y modificación de hitos de pago en custodia | **Como** comerciante,<br>**quiero** proponer modificaciones a los montos de los hitos de un contrato activo,<br>**para** adaptar el esquema de desembolsos ante variaciones justificadas del volumen de cosecha. | **Escenario 1: Aprobación de la adenda**<br>- Given que existe un contrato activo y una propuesta de modificación de los hitos.<br>- When el productor acepta la modificación mediante el mecanismo de confirmación establecido.<br>- Then el sistema actualiza los montos de los hitos y el cronograma de pagos.<br><br>**Escenario 2: Rechazo de la adenda**<br>- Given que el productor rechaza la modificación propuesta.<br>- When finaliza el periodo de revisión.<br>- Then el sistema mantiene vigentes los términos y el cronograma originales. | EP03 |
-| **US23** | Registro de insumos agrícolas y trazabilidad técnica | **Como** productor agrícola,<br>**quiero** registrar los insumos utilizados durante cada hito del cultivo,<br>**para** mantener la trazabilidad técnica y demostrar el cumplimiento de los requisitos fitosanitarios. | **Escenario 1: Registro de insumo autorizado**<br>- Given que el productor utiliza un insumo permitido.<br>- When registra el producto, fecha de aplicación y evidencia correspondiente.<br>- Then el sistema almacena el registro y lo asocia al hito correspondiente.<br><br>**Escenario 2: Insumo no autorizado**<br>- Given que el insumo registrado no pertenece a la lista de productos autorizados.<br>- When el productor intenta registrar su aplicación.<br>- Then el sistema marca el registro como pendiente de validación y solicita la documentación técnica requerida. | EP04 |
-| **US24** | Consultar la propuesta de valor de ALLPATEK | **Como** visitante,<br>**quiero** entender qué ofrece ALLPATEK y con qué resultados se presenta,<br>**para** decidir si el modelo de producción garantizada vale la pena antes de dejar mis datos. | **Escenario 1: Consulta de la propuesta inicial**<br>- Given que el visitante ingresa al sitio por primera vez y aún no tiene una cuenta.<br>- When consulta la información introductoria del servicio.<br>- Then el sistema presenta el propósito de conectar comerciantes con agricultores, la protección de pagos por hitos y las métricas de custodia, riesgo de fraude, hectáreas gestionadas y ahorro estimado.<br><br>**Escenario 2: Continuación hacia el detalle de la oferta**<br>- Given que el visitante ya conoció la propuesta inicial.<br>- When decide profundizar en cómo se entrega ese valor.<br>- Then puede continuar hacia el detalle de servicios sin perder el contexto de producción garantizada. | EP06 |
-| **US25** | Solicitar una propuesta técnica desde el sitio | **Como** visitante,<br>**quiero** dejar mis datos de contacto y pedir el desglose de costos y el modelo de custodia,<br>**para** recibir información comercial sin tener que registrarme todavía. | **Escenario 1: Solicitud con datos válidos**<br>- Given que el visitante completa nombres, apellidos, correo y teléfono con valores válidos.<br>- When envía la solicitud de información.<br>- Then el sistema registra la solicitud y confirma que la propuesta técnica será enviada.<br><br>**Escenario 2: Datos incompletos o correo no válido**<br>- Given que falta un dato obligatorio o el correo no tiene un formato válido.<br>- When el visitante intenta enviar la solicitud.<br>- Then el sistema no registra la solicitud e informa que los datos están incompletos o no son válidos. | EP06 |
-| **US42** | Envío automático de dossier informativo al solicitar más información | **Como** comerciante,<br>**quiero** recibir automáticamente en mi correo electrónico el dossier comercial y la propuesta técnica al presionar "Quiero conocer más información",<br>**para** revisar el detalle de la custodia Escrow y costos antes de decidir una contratación. | **Escenario 1: Envío exitoso del dossier informativo por correo**<br>- Given que el comerciante ingresa sus datos válidos en el formulario de la Landing Page.<br>- When presiona el botón "Quiero conocer más información".<br>- Then el sistema registra la solicitud y desencadena el envío automático por correo electrónico del dossier en PDF con la propuesta técnica y comercial de ALLPATEK.<br><br>**Escenario 2: Notificación inmediata en pantalla**<br>- Given que la solicitud se procesó correctamente.<br>- When se confirma el envío del correo.<br>- Then el sistema muestra un mensaje en pantalla indicando que el dossier informativo ha sido enviado a la casilla de correo registrada. | EP06 |
-| **TS03** | API RESTful para consulta del catálogo de parcelas | **Como** developer,<br>**quiero** implementar el endpoint GET /api/v1/parcels,<br>**para** entregar a las aplicaciones cliente el listado filtrado de parcelas disponibles. | **Escenario 1: Consulta exitosa**<br>- Given que la aplicación cliente solicita parcelas con parámetros de búsqueda válidos y existen ofertas activas.<br>- When la API procesa la solicitud.<br>- Then responde con 200 OK y un listado JSON de parcelas que cumplen los filtros.<br><br>**Escenario 2: Sin resultados para los filtros**<br>- Given que no existen parcelas activas que coincidan con los parámetros enviados.<br>- When la API procesa la solicitud.<br>- Then responde con 200 OK y una colección vacía, sin tratar la ausencia de resultados como error de servidor. | EP02 |
-| **US28** | Bloqueo automático de disponibilidad de la parcela | **Como** pequeño agricultor,<br>**quiero** que mi parcela deje de ofrecerse en el mismo momento en que el cliente paga,<br>**para** não quedar con dos reservas sobre la misma temporada. | **Escenario 1: Actualización de estado**<br>- Given que la pasarela confirma la transacción del comerciante.<br>- When el sistema procesa la confirmación.<br>- Then el estado de la parcela pasa a "Contratada" y deja de aparecer en el catálogo público.<br><br>**Escenario 2: Confirmación ausente**<br>- Given que el checkout quedó iniciado pero la pasarela no confirma el cobro.<br>- When el sistema consulta el resultado.<br>- Then la parcela permanece disponible y no se registra un contrato. | EP02 |
-| **US29** | Cancelación y política de reembolso pre-siembra | **Como** comerciante urbano o corporativo,<br>**quiero** cancelar la reserva antes de que empiece la siembra,<br>**para** recuperar los fondos según los términos del servicio. | **Escenario 1: Cancelación dentro del plazo**<br>- Given que el contrato aún no inicia la fase de preparación de tierra.<br>- When el comerciante solicita la cancelación.<br>- Then el sistema procesa la devolución ajustada a los términos y libera la parcela.<br><br>**Escenario 2: Cancelación fuera de plazo**<br>- Given que la parcela ya inició la preparación de tierra o la siembra.<br>- When el comerciante solicita la cancelación.<br>- Then el sistema rechaza la devolución total e informa que el periodo de reembolso pre-siembra ya no aplica. | EP02 |
-| **TS04** | API RESTful para gestión de órdenes de contratación | **Como** developer,<br>**quiero** implementar POST /api/v1/agreements y GET /api/v1/agreements/{id},<br>**para** que los clientes de la plataforma gestionen el ciclo de vida de una temporada contratada. | **Escenario 1: Creación de acuerdo**<br>- Given que el cliente envía los datos de contratación de una parcela disponible (`parcelId` y firma del comerciante).<br>- When el servicio valida la solicitud.<br>- Then crea el acuerdo y responde 201 Created con el identificador del recurso. La firma del agricultor se registra después con POST /api/v1/agreements/{id}/farmer-signature.<br><br>**Escenario 2: Acuerdo inexistente**<br>- Given que el identificador de acuerdo no existe.<br>- When el cliente consulta GET /api/v1/agreements/{id}.<br>- Then el servicio responde 404 Not Found con un JSON de error. | EP02 |
-| **US31** | Recorrer las áreas informativas del sitio | **Como** visitante,<br>**quiero** pasar de la presentación inicial a servicios, hitos, testimonios, planes y contacto,<br>**para** armarme una idea completa de ALLPATEK sin perder el hilo. | **Escenario 1: Recorrido entre áreas del sitio**<br>- Given que el visitante se encuentra en el sitio público.<br>- When elige un área informativa distinta a la actual.<br>- Then el sistema lo lleva a esa área y el contenido correspondiente queda disponible.<br><br>**Escenario 2: Retorno al inicio**<br>- Given que el visitante se encuentra en un área distinta a la presentación inicial.<br>- When solicita volver al inicio.<br>- Then el sistema lo sitúa nuevamente en la propuesta de valor principal. | EP06 |
-| **US32** | Conocer los servicios de producción garantizada | **Como** visitante del segmento comerciante,<br>**quiero** ver cómo ALLPATEK cubre parcela, trazabilidad, custodia y clima,<br>**para** reconocer si el servicio cubre el riesgo que hoy asumo al comprar a campo. | **Escenario 1: Consulta de los cuatro servicios**<br>- Given que el visitante busca entender qué incluye la oferta.<br>- When consulta los servicios publicados.<br>- Then el sistema presenta selección de parcelas verificadas, trazabilidad con evidencias de campo, fondos en custodia por hitos y asistencia climática.<br><br>**Escenario 2: Servicio de custodia como diferenciador**<br>- Given que el visitante compara ALLPATEK con una compra directa sin intermediación formal.<br>- When consulta el servicio de fondos protegidos.<br>- Then entiende que el capital permanece retenido y solo se libera cuando un hito queda cumplido. | EP06 |
-| **US33** | Entender el esquema de pagos por hitos | **Como** visitante,<br>**quiero** conocer las etapas desde el contrato hasta la entrega,<br>**para** saber cuándo entra el dinero a custodia y cuándo se libera. | **Escenario 1: Consulta del flujo completo**<br>- Given que el visitante aún no conoce el modelo Escrow de ALLPATEK.<br>- When consulta cómo funciona el pago por hitos.<br>- Then el sistema presenta las cinco etapas: firma y bloqueo del capital, verificación de siembra, inspección de desarrollo, validación de cosecha y entrega con liberación del saldo.<br><br>**Escenario 2: Relación hito-desembolso**<br>- Given que el visitante ya vio el listado de etapas.<br>- When profundiza en el sentido de cada hito.<br>- Then cada etapa queda asociada a una verificación de campo y a una liberación parcial de fondos, no a un pago único por adelantado. | EP06 |
-| **US34** | Revisar experiencias de comerciantes y productores | **Como** visitante,<br>**quiero** leer lo que ya obtuvieron comerciantes y productores,<br>**para** contrastar la promesa del servicio con resultados contados por quienes ya lo usaron. | **Escenario 1: Consulta de testimonios publicados**<br>- Given que el visitante busca evidencia social antes de contactar.<br>- When consulta las experiencias publicadas.<br>- Then el sistema presenta testimonios de comerciantes y de productores, con el resultado que cada uno destaca y una valoración asociada.<br><br>**Escenario 2: Segmentos visibles en las experiencias**<br>- Given que el visitante necesita verse reflejado en un perfil parecido al suyo.<br>- When revisa el conjunto de testimonios.<br>- Then identifica al menos una experiencia orientada a abastecimiento y otra orientada al cobro o a la operación del productor. | EP06 |
-| **US35** | Comparar planes de producción según escala | **Como** visitante del segmento comerciante corporativo,<br>**quiero** comparar las capacidades de cada plan y su tarifa,<br>**para** ubicar si me alcanza un plan acotado o necesito una conversación comercial. | **Escenario 1: Comparación de planes publicados**<br>- Given que el visitante evalúa contratar más de una parcela o un volumen mayor.<br>- When consulta los planes de producción.<br>- Then el sistema presenta los planes Básico, Pro y Empresarial, con el alcance de parcelas, el tipo de custodia o trazabilidad incluido y la tarifa mensual de cada uno.<br><br>**Escenario 2: Plan que requiere conversación comercial**<br>- Given que el visitante necesita parcelas ilimitadas, integración o un gestor de cuenta.<br>- When identifica el plan Empresarial.<br>- Then el sistema lo deriva a una solicitud de contacto comercial en lugar de un alta inmediata. | EP06 |
-| **US36** | Conocer al equipo detrás de la plataforma | **Como** visitante,<br>**quiero** ver quién construye ALLPATEK,<br>**para** confiar en que hay un equipo técnico real detrás de la custodia y la trazabilidad. | **Escenario 1: Consulta del equipo publicado**<br>- Given que el visitante busca respaldo institucional además de la oferta comercial.<br>- When consulta la información del equipo.<br>- Then el sistema presenta a los integrantes con nombre y rol profesional.<br><br>**Escenario 2: Ausencia de un integrante**<br>- Given que un perfil de equipo deja de estar vigente.<br>- When el visitante consulta el equipo.<br>- Then el sistema no muestra integrantes sin nombre o sin rol, y solo lista perfiles publicados. | EP06 |
-| **US37** | Consultar canales, horarios y datos de atención | **Como** visitante,<br>**quiero** ubicar correo, teléfono, dirección y horario de atención,<br>**para** escribir o llamar si prefiero no dejar el formulario. | **Escenario 1: Consulta de datos de contacto**<br>- Given que el visitante necesita una vía directa de atención.<br>- When consulta la información de contacto del sitio.<br>- Then el sistema presenta dirección, dirección de correo, teléfono y horario laboral.<br><br>**Escenario 2: Conservación de las vías de contacto**<br>- Given que el visitante ya recorrió servicios o planes.<br>- When busca los datos de atención al final del recorrido.<br>- Then esos datos siguen disponibles y coinciden con los publicados en el resto del sitio. | EP06 |
-| **US38** | Consultar el sitio desde un dispositivo móvil | **Como** visitante,<br>**quiero** revisar la propuesta, los planes y el contacto desde el celular,<br>**para** informarme en campo o en desplazamiento sin depender de un computador. | **Escenario 1: Consulta completa en pantalla reducida**<br>- Given que el visitante accede al sitio desde un dispositivo móvil.<br>- When recorre la propuesta, los servicios, los planes y el contacto.<br>- Then el contenido de cada área permanece legible y las acciones de cotizar o solicitar información siguen disponibles.<br><br>**Escenario 2: Navegación en dispositivo móvil**<br>- Given que el visitante usa un dispositivo móvil y el menú de áreas no está desplegado.<br>- When solicita ver las áreas informativas.<br>- Then el sistema presenta esas áreas y, al elegir una, cierra la navegación auxiliar para dejar visible el contenido. | EP06 |
-| **US39** | Iniciar una cotización de parcela | **Como** visitante del segmento comerciante,<br>**quiero** pasar de la presentación del servicio a una solicitud de cotización,<br>**para** pedir una parcela gestionada sin tener que adivinar el siguiente paso. | **Escenario 1: Inicio de cotización desde la propuesta**<br>- Given que el visitante ya entendió la propuesta de producción garantizada.<br>- When solicita cotizar una parcela.<br>- Then el sistema lo lleva a dejar una solicitud de información comercial.<br><br>**Escenario 2: Cotización desde un plan**<br>- Given que el visitante ya comparó un plan de producción.<br>- When solicita empezar o pedir una demostración asociada a ese plan.<br>- Then el sistema lo lleva a la misma solicitud de propuesta técnica. | EP06 |
-| **US40** | Evaluar la protección de fondos antes de comprometer capital | **Como** visitante del segmento comerciante,<br>**quiero** confirmar que el dinero no se entrega completo al inicio,<br>**para** bajar el miedo a un incumplimiento o a un fraude en la compra a campo. | **Escenario 1: Custodia como condición del modelo**<br>- Given que el visitante desconfía de pagar por adelantado a un productor que no conoce.<br>- When consulta la información de fondos protegidos y de pagos por hitos.<br>- Then entiende que el capital se bloquea al firmar y que cada desembolso depende de una verificación de campo.<br><br>**Escenario 2: Ausencia de pago único anticipado**<br>- Given que el visitante busca una alternativa a un prepago total.<br>- When compara el esquema publicado con un pago único al inicio.<br>- Then el sitio no presenta la liberación total del saldo antes de la entrega final. | EP06 |
-| **US41** | Entender cómo se garantiza el cobro al productor | **Como** visitante del segmento productor agrícola,<br>**quiero** ver cuándo y bajo qué condición se me libera el pago,<br>**para** saber si ALLPATEK me cubre si el comerciante se atrasara o no cumpliera. | **Escenario 1: Cobro ligado al hito cumplido**<br>- Given que el productor visita el sitio para evaluar si le conviene ofrecer su parcela.<br>- When consulta el esquema de hitos y los testimonios de productores.<br>- Then entiende que el cobro se libera al verificar siembra, desarrollo, cosecha o entrega, y no queda sujeto solo a la voluntad posterior del comerciante.<br><br>**Escenario 2: Capital ya retenido al inicio**<br>- Given que el productor teme trabajar una temporada sin respaldo de pago.<br>- When consulta la etapa de firma y bloqueo del capital.<br>- Then confirma que el trabajo de campo empieza después de que el capital inicial queda en custodia. | EP06 |
+<div align="center">
 
+| Story ID | Título | Descripción | Criterios de Aceptación | Relacionado con (Epic ID) |
+| :---: | :--- | :--- | :--- | :---: |
+| **US01** | Registro de perfil y verificación de identidad | **Como** productor agrícola,<br>**quiero** registrar mi perfil y verificar mis datos de identidad,<br>**para** transmitir confianza a los comerciantes y ofrecer mis hectáreas de cultivo. | **Escenario 1: Registro exitoso con datos válidos**<br>- Dado que el productor no cuenta con un registro previo en la plataforma.<br>- Cuando proporciona nombres completos, documento de identidad y número telefónico válido.<br>- Entonces el sistema crea la cuenta en estado pendiente de verificación y genera un código de confirmación asociado al número telefónico.<br><br>**Escenario 2: Documento de identidad ya registrado**<br>- Dado que existe un usuario registrado con el mismo número de documento.<br>- Cuando el productor intenta registrar sus datos.<br>- Entonces el sistema rechaza el registro e informa que el documento de identidad ya está asociado a una cuenta existente.<br><br>**Escenario 3: Código de verificación inválido**<br>- Dado que la cuenta está pendiente de verificación y el productor recibió un código.<br>- Cuando ingresa un código incorrecto o vencido.<br>- Entonces el sistema no verifica la identidad e informa que el código no es válido. | EP01 |
+| **TS01** | API RESTful para autenticación y emisión de tokens JWT | **Como** developer,<br>**quiero** implementar un servicio RESTful de autenticación,<br>**para** validar las credenciales de los usuarios y emitir tokens JWT seguros para los clientes de la plataforma. | **Escenario 1: Autenticación correcta**<br>- Dado que el cliente envía una petición POST a /api/v1/tokens con credenciales válidas (`username` y `password`).<br>- Cuando el servicio valida las credenciales.<br>- Entonces responde con 200 OK y un cuerpo JSON que contiene `id`, `username`, `token`, `roles` y `profileId` cuando existe un perfil asociado.<br><br>**Escenario 2: Credenciales inválidas**<br>- Dado que el cliente envía una petición POST a /api/v1/tokens con credenciales inválidas.<br>- Cuando el servicio valida las credenciales.<br>- Entonces responde con 400 Bad Request o 404 Not Found, según corresponda, y un cuerpo JSON que identifica el error de autenticación.<br><br>**Escenario 3: Solicitud incompleta**<br>- Dado que el cliente envía una petición POST a /api/v1/tokens sin `username` o sin `password`.<br>- Cuando el servicio valida el cuerpo de la solicitud.<br>- Entonces responde con 400 Bad Request y un JSON que identifica los campos requeridos faltantes. | EP01 |
+| **US02** | Búsqueda y filtrado de parcelas disponibles | **Como** comerciante,<br>**quiero** filtrar parcelas agrícolas por tipo de cultivo, zona geográfica y extensión de hectáreas,<br>**para** seleccionar la opción que mejor se ajuste a mis necesidades de abastecimiento. | **Escenario 1: Filtrado con resultados**<br>- Dado que existen parcelas activas que coinciden con los criterios de búsqueda.<br>- Cuando el comerciante consulta las parcelas utilizando región y tipo de cultivo.<br>- Entonces el sistema devuelve las parcelas activas que cumplen los criterios especificados.<br><br>**Escenario 2: Sin coincidencias**<br>- Dado que no existen parcelas activas que coincidan con los criterios especificados.<br>- Cuando el comerciante ejecuta la consulta.<br>- Entonces el sistema devuelve un resultado vacío e informa que no existen coincidencias. | EP02 |
+| **US03** | Aprobación de hito y orden de liberación de fondos | **Como** comerciante,<br>**quiero** revisar las evidencias de un hito cumplido y aprobar la liberación parcial de los fondos en custodia,<br>**para** que el productor disponga del capital correspondiente a la etapa completada. | **Escenario 1: Aprobación y liberación**<br>- Dado que un hito se encuentra pendiente de validación y cuenta con las evidencias requeridas.<br>- Cuando el comerciante aprueba el cumplimiento del hito.<br>- Entonces el sistema cambia el estado del hito a aprobado y genera la orden de liberación de los fondos correspondientes.<br><br>**Escenario 2: Fondos insuficientes**<br>- Dado que el saldo disponible en custodia es inferior al monto requerido para la liberación.<br>- Cuando el comerciante aprueba el hito.<br>- Entonces el sistema no ejecuta la liberación y registra que el saldo disponible es insuficiente. | EP03 |
+| **TS02** | API RESTful para consulta e integración del estado Escrow | **Como** developer,<br>**quiero** implementar una API RESTful para consultar el saldo y estado de las cuentas Escrow asociadas a contratos,<br>**para** integrar la custodia de fondos con los servicios de pago y el historial de transacciones. | **Escenario 1: Consulta exitosa**<br>- Dado que el cliente envía una petición GET a /api/v1/wallets con un token JWT válido.<br>- Cuando la API procesa la solicitud.<br>- Entonces responde con 200 OK y un JSON con las billeteras de demostración (`id`, `profileId`, `holder`, `last4`, `openingCents`).<br><br>**Escenario 2: Sin autenticación**<br>- Dado que el cliente no envía la cabecera Authorization o el token no es válido.<br>- Cuando la API procesa la consulta GET a /api/v1/wallets.<br>- Entonces responde con 401 Unauthorized y un objeto JSON estructurado con el error correspondiente. | EP03 |
+| **US04** | Registro y carga de evidencias fotográficas por hito | **Como** productor agrícola,<br>**quiero** registrar evidencias fotográficas de mi cultivo con información de ubicación,<br>**para** demostrar el avance de cada hito y solicitar la liberación de fondos. | **Escenario 1: Registro exitoso de evidencia**<br>- Dado que el productor se encuentra dentro de la ubicación autorizada de la parcela asociada al contrato.<br>- Cuando registra una fotografía y la información correspondiente al hito.<br>- Entonces el sistema almacena la evidencia con las coordenadas GPS verificadas y cambia el estado del hito a "En Revisión".<br><br>**Escenario 2: Ubicación no válida**<br>- Dado que las coordenadas registradas no coinciden con la ubicación autorizada de la parcela.<br>- Cuando el productor intenta registrar la evidencia.<br>- Entonces el sistema rechaza la evidencia e informa la inconsistencia de geolocalización.<br><br>**Escenario 3: Hito no disponible para evidencias**<br>- Dado que el hito no está abierto o el contrato no permite cargar evidencias en esa etapa.<br>- Cuando el productor intenta registrar la fotografía.<br>- Entonces el sistema rechaza el registro e informa que el hito no admite evidencias en su estado actual. | EP04 |
+| **US05** | Recepción de alertas climáticas de riesgo | **Como** comerciante,<br>**quiero** recibir alertas ante eventos climáticos adversos en las parcelas contratadas,<br>**para** coordinar medidas preventivas con el productor. | **Escenario 1: Evento climático crítico**<br>- Dado que una parcela contratada presenta una anomalía climática.<br>- Cuando el evento supera el umbral de riesgo configurado.<br>- Entonces el sistema genera una alerta dirigida al comerciante y al productor e incluye el nivel de riesgo identificado.<br><br>**Escenario 2: Evento de riesgo bajo no notificable**<br>- Dado que el usuario tiene desactivadas las alertas de riesgo bajo.<br>- Cuando se registra un evento climático clasificado como riesgo bajo.<br>- Entonces el sistema no genera una notificación para ese usuario. | EP05 |
+| **US06** | Publicación y geolocalización de lote agrícola | **Como** productor agrícola,<br>**quiero** registrar las dimensiones, características y ubicación de mi parcela,<br>**para** hacer visible mi oferta productiva a los comerciantes. | **Escenario 1: Publicación exitosa**<br>- Dado que el productor tiene un perfil verificado.<br>- Cuando registra las características de la parcela y una ubicación válida.<br>- Entonces el sistema valida la información y publica la parcela como oferta disponible.<br><br>**Escenario 2: Ubicación no válida**<br>- Dado que la ubicación registrada no pertenece a una zona autorizada.<br>- Cuando el productor intenta publicar la parcela.<br>- Entonces el sistema rechaza la publicación e informa que la ubicación no es válida.<br><br>**Escenario 3: Perfil sin verificación**<br>- Dado que el productor aún no tiene el perfil verificado.<br>- Cuando intenta publicar una parcela con datos completos.<br>- Entonces el sistema rechaza la publicación e indica que la verificación de identidad es requerida. | EP01 |
+| **US07** | Solicitud de cotización y negociación directa de volumen | **Como** comerciante,<br>**quiero** enviar una propuesta formal de compra indicando volumen, precio y fecha de entrega,<br>**para** iniciar una negociación directa con el productor agrícola. | **Escenario 1: Envío de propuesta válida**<br>- Dado que existe una parcela activa con capacidad productiva disponible.<br>- Cuando el comerciante registra un volumen requerido, precio propuesto y fecha de entrega válidos.<br>- Entonces el sistema registra la propuesta y notifica al productor.<br><br>**Escenario 2: Volumen superior a la capacidad disponible**<br>- Dado que el volumen solicitado supera la capacidad productiva disponible de la parcela.<br>- Cuando el comerciante intenta enviar la propuesta.<br>- Entonces el sistema rechaza la propuesta e informa que el volumen solicitado excede la capacidad disponible. | EP02 |
+| **US08** | Aceptación de propuesta y firma de contrato digital Escrow | **Como** productor agrícola,<br>**quiero** aceptar las condiciones acordadas y formalizar digitalmente el acuerdo de venta,<br>**para** establecer el compromiso comercial y activar el proceso de custodia de fondos. | **Escenario 1: Firma exitosa**<br>- Dado que existe una propuesta con condiciones comerciales acordadas.<br>- Cuando el productor confirma su aceptación mediante el mecanismo de verificación establecido.<br>- Entonces el sistema registra el contrato como pendiente de depósito Escrow y genera una copia del acuerdo para ambas partes.<br><br>**Escenario 2: Rechazo de condiciones**<br>- Dado que el productor no está de acuerdo con las condiciones propuestas.<br>- Cuando rechaza la propuesta y registra sus observaciones.<br>- Entonces el sistema devuelve la propuesta al comerciante para su modificación. | EP03 |
+| **US09** | Depósito de fondos iniciales en custodia | **Como** comerciante,<br>**quiero** dejar el capital acordado en la bóveda de prueba,<br>**para** que el trabajo del productor quede respaldado en la plataforma. | **Escenario 1: Depósito de demostración**<br>- Dado que hay un contrato pendiente de depósito.<br>- Cuando el comerciante registra una tarjeta de prueba y el monto.<br>- Entonces los fondos quedan En Custodia y el productor ve la confirmación.<br><br>**Escenario 2: Datos incompletos**<br>- Dado que faltan el titular o los datos de la tarjeta de prueba.<br>- Cuando intenta guardar.<br>- Entonces no se registra el depósito y el contrato sigue pendiente.<br><br>**Escenario 3: Monto no válido**<br>- Dado que el contrato está pendiente de depósito.<br>- Cuando el comerciante registra un monto menor o igual a cero.<br>- Entonces el sistema no registra el depósito e indica que el monto debe ser mayor a cero. | EP03 |
+| **US10** | Solicitud de prórroga por imprevisto técnico o ambiental | **Como** productor agrícola,<br>**quiero** solicitar la reprogramación de la fecha límite de un hito cuando ocurre un imprevisto justificado,<br>**para** evitar penalizaciones cuando el retraso sea atribuible a causas válidas. | **Escenario 1: Solicitud de prórroga válida**<br>- Dado que el productor identifica un retraso justificado en el cumplimiento de un hito.<br>- Cuando registra una nueva fecha estimada y proporciona la justificación correspondiente.<br>- Entonces el sistema registra la solicitud y la envía al comerciante para su revisión.<br><br>**Escenario 2: Solicitud fuera de plazo**<br>- Dado que la fecha límite del hito ha vencido sin una solicitud previa.<br>- Cuando el productor solicita una prórroga.<br>- Entonces el sistema rechaza la solicitud y registra que el plazo permitido ha expirado. | EP04 |
+| **US11** | Programación de visita presencial a la parcela | **Como** comerciante,<br>**quiero** programar una visita de inspección a la parcela en producción,<br>**para** verificar las condiciones de la cosecha antes del desembolso de la fase final. | **Escenario 1: Fecha disponible**<br>- Dado que existe una fecha disponible para inspección y la parcela permite visitas.<br>- Cuando el comerciante solicita la visita para esa fecha.<br>- Entonces el sistema registra la visita y notifica al productor.<br><br>**Escenario 2: Fecha restringida**<br>- Dado que la parcela se encuentra en un periodo en el que no se permiten visitas.<br>- Cuando el comerciante solicita una visita durante ese periodo.<br>- Entonces el sistema rechaza la solicitud y proporciona las fechas disponibles. | EP05 |
+| **US12** | Gestión de disponibilidad y calendario de siembra | **Como** productor agrícola,<br>**quiero** registrar las fechas estimadas de siembra y cosecha de mi parcela,<br>**para** informar a los comerciantes sobre los periodos de disponibilidad de mi producción. | **Escenario 1: Registro válido**<br>- Dado que el productor tiene una parcela registrada.<br>- Cuando registra una fecha de siembra y una fecha de cosecha posteriores a la fecha de siembra.<br>- Entonces el sistema almacena el periodo de disponibilidad asociado a la parcela.<br><br>**Escenario 2: Fechas inconsistentes**<br>- Dado que la fecha de cosecha es anterior o igual a la fecha de siembra.<br>- Cuando el productor registra las fechas.<br>- Entonces el sistema rechaza la solicitud e informa que el rango de fechas es inconsistente. | EP01 |
+| **US13** | Configuración de cuenta bancaria para recepción de desembolsos | **Como** productor agrícola,<br>**quiero** vincular una cuenta bancaria a mi perfil,<br>**para** recibir los fondos liberados de la custodia Escrow. | **Escenario 1: Cuenta válida**<br>- Dado que el productor no tiene una cuenta bancaria activa asociada.<br>- Cuando proporciona datos bancarios válidos y la titularidad coincide con su identidad registrada.<br>- Entonces el sistema valida la información y asocia la cuenta al perfil.<br><br>**Escenario 2: Titularidad no coincidente**<br>- Dado que la titularidad de la cuenta bancaria no coincide con la identidad del productor.<br>- Cuando el sistema valida los datos.<br>- Entonces rechaza la asociación de la cuenta. | EP03 |
+| **US14** | Revisión y observación técnica de evidencias de hito | **Como** comerciante,<br>**quiero** revisar las evidencias enviadas por el productor y solicitar correcciones cuando sean insuficientes,<br>**para** asegurar que el cultivo cumpla los estándares establecidos antes del desembolso. | **Escenario 1: Evidencia insuficiente**<br>- Dado que las evidencias de un hito no cumplen los requisitos establecidos.<br>- Cuando el comerciante registra una observación y solicita una corrección.<br>- Entonces el sistema cambia el hito al estado "Requiere Corrección" y notifica al productor.<br><br>**Escenario 2: Hito previamente aprobado**<br>- Dado que el hito ya fue aprobado y los fondos correspondientes fueron liberados.<br>- Cuando el comerciante intenta modificar el resultado de la validación.<br>- Entonces el sistema rechaza la modificación porque el resultado se encuentra cerrado. | EP04 |
+| **US26** | Notificaciones de actualización de avance de cultivo | **Como** comerciante,<br>**quiero** recibir notificaciones automáticas cuando el productor registre nuevos avances o evidencias en un hito,<br>**para** hacer seguimiento oportuno al progreso del cultivo y validar los entregables dentro del plazo. | **Escenario 1: Envío de notificación por carga de evidencias**<br>- Dado que el productor registra exitosamente las fotografías y datos de avance de un hito (US04).<br>- Cuando el hito pasa al estado "En Revisión".<br>- Entonces el sistema genera automáticamente una notificación Push y correo electrónico dirigida al comerciante con el resumen del avance y el enlace directo al detalle del hito.<br><br>**Escenario 2: Consolidado de actualizaciones no críticas**<br>- Dado que el comerciante configuró su preferencia de notificaciones en modo "Resumen diario".<br>- Cuando el productor realiza múltiples registros de avance durante el día.<br>- Entonces el sistema no envía notificaciones individuales instantáneas y consolida las novedades en un único reporte al final de la jornada. | EP04 |
+| **US16** | Registro de perfil corporativo y validación fiscal | **Como** comerciante,<br>**quiero** registrar los datos de mi empresa y validar su identificación fiscal,<br>**para** acreditar la formalidad de mi negocio frente a los productores agrícolas. | **Escenario 1: Empresa válida**<br>- Dado que el comerciante proporciona un número de identificación fiscal válido.<br>- Cuando el sistema consulta la fuente tributaria correspondiente.<br>- Entonces valida la existencia de la empresa y confirma que su estado permite operar.<br><br>**Escenario 2: Empresa no habilitada**<br>- Dado que el número de identificación fiscal corresponde a una empresa suspendida o inactiva.<br>- Cuando el sistema realiza la validación.<br>- Entonces rechaza el registro del perfil empresarial.<br><br>**Escenario 3: Identificación fiscal con formato inválido**<br>- Dado que el comerciante proporciona un número de identificación fiscal con formato incorrecto.<br>- Cuando intenta registrar el perfil empresarial.<br>- Entonces el sistema rechaza el registro antes de consultar la fuente tributaria e informa el formato esperado. | EP01 |
+| **US19** | Reporte de incidencias y soporte técnico | **Como** productor agrícola,<br>**quiero** reportar incidencias técnicas y solicitar soporte sobre el uso de la plataforma,<br>**para** recibir asistencia ante problemas relacionados con las operaciones realizadas. | **Escenario 1: Registro de incidencia**<br>- Dado que el productor identifica una incidencia relacionada con la plataforma.<br>- Cuando registra la descripción del problema y la evidencia disponible.<br>- Entonces el sistema crea un ticket de soporte y asigna un identificador de seguimiento.<br><br>**Escenario 2: Incidencia sin conectividad**<br>- Dado que el productor registra una incidencia mientras no existe conectividad.<br>- Cuando se recupera la conexión.<br>- Entonces el sistema envía automáticamente la incidencia pendiente al servicio de soporte. | EP05 |
+| **US20** | Suscripción a alertas de disponibilidad de cosechas futuras | **Como** comerciante,<br>**quiero** suscribirme a alertas según cultivos, zonas y volúmenes de interés,<br>**para** recibir información sobre nuevas parcelas que coincidan con mis necesidades de abastecimiento. | **Escenario 1: Coincidencia con una nueva parcela**<br>- Dado que el comerciante tiene una suscripción activa con criterios definidos.<br>- Cuando un productor publica una parcela que coincide con dichos criterios.<br>- Entonces el sistema genera una notificación para el comerciante.<br><br>**Escenario 2: Actualización no relevante**<br>- Dado que un productor modifica únicamente información descriptiva de una parcela existente.<br>- Cuando se registra la modificación.<br>- Entonces el sistema no genera una alerta de nueva disponibilidad. | EP01 |
+| **US21** | Envío de contraofertas durante la negociación | **Como** productor agrícola,<br>**quiero** enviar una contrapropuesta modificando las condiciones económicas o de entrega,<br>**para** negociar los términos comerciales sin rechazar definitivamente la propuesta. | **Escenario 1: Contraoferta válida**<br>- Dado que existe una propuesta de compra pendiente.<br>- Cuando el productor modifica el precio, volumen o fecha de entrega dentro de los límites permitidos.<br>- Entonces el sistema registra la contraoferta y establece un plazo de respuesta de 48 horas.<br><br>**Escenario 2: Falta de respuesta**<br>- Dado que el comerciante no responde dentro del plazo establecido.<br>- Cuando finaliza el periodo de 48 horas.<br>- Entonces el sistema cambia el estado de la negociación a "Vencido" y libera la capacidad comprometida. | EP02 |
+| **US22** | Adendas y modificación de hitos de pago en custodia | **Como** comerciante,<br>**quiero** proponer modificaciones a los montos de los hitos de un contrato activo,<br>**para** adaptar el esquema de desembolsos ante variaciones justificadas del volumen de cosecha. | **Escenario 1: Aprobación de la adenda**<br>- Dado que existe un contrato activo y una propuesta de modificación de los hitos.<br>- Cuando el productor acepta la modificación mediante el mecanismo de confirmación establecido.<br>- Entonces el sistema actualiza los montos de los hitos y el cronograma de pagos.<br><br>**Escenario 2: Rechazo de la adenda**<br>- Dado que el productor rechaza la modificación propuesta.<br>- Cuando finaliza el periodo de revisión.<br>- Entonces el sistema mantiene vigentes los términos y el cronograma originales. | EP03 |
+| **US23** | Registro de insumos agrícolas y trazabilidad técnica | **Como** productor agrícola,<br>**quiero** registrar los insumos utilizados durante cada hito del cultivo,<br>**para** mantener la trazabilidad técnica y demostrar el cumplimiento de los requisitos fitosanitarios. | **Escenario 1: Registro de insumo autorizado**<br>- Dado que el productor utiliza un insumo permitido.<br>- Cuando registra el producto, fecha de aplicación y evidencia correspondiente.<br>- Entonces el sistema almacena el registro y lo asocia al hito correspondiente.<br><br>**Escenario 2: Insumo no autorizado**<br>- Dado que el insumo registrado no pertenece a la lista de productos autorizados.<br>- Cuando el productor intenta registrar su aplicación.<br>- Entonces el sistema marca el registro como pendiente de validación y solicita la documentación técnica requerida. | EP04 |
+| **US24** | Consultar la propuesta de valor de ALLPATEK | **Como** visitante,<br>**quiero** entender qué ofrece ALLPATEK y con qué resultados se presenta,<br>**para** decidir si el modelo de producción garantizada vale la pena antes de dejar mis datos. | **Escenario 1: Consulta de la propuesta inicial**<br>- Dado que el visitante ingresa al sitio por primera vez y aún no tiene una cuenta.<br>- Cuando consulta la información introductoria del servicio.<br>- Entonces el sistema presenta el propósito de conectar comerciantes con agricultores, la protección de pagos por hitos y las métricas de custodia, riesgo de fraude, hectáreas gestionadas y ahorro estimado.<br><br>**Escenario 2: Continuación hacia el detalle de la oferta**<br>- Dado que el visitante ya conoció la propuesta inicial.<br>- Cuando decide profundizar en cómo se entrega ese valor.<br>- Entonces puede continuar hacia el detalle de servicios sin perder el contexto de producción garantizada. | EP06 |
+| **US25** | Solicitar una propuesta técnica desde el sitio | **Como** visitante,<br>**quiero** dejar mis datos de contacto y pedir el desglose de costos y el modelo de custodia,<br>**para** recibir información comercial sin tener que registrarme todavía. | **Escenario 1: Solicitud con datos válidos**<br>- Dado que el visitante completa nombres, apellidos, correo y teléfono con valores válidos.<br>- Cuando envía la solicitud de información.<br>- Entonces el sistema registra la solicitud y confirma que la propuesta técnica será enviada.<br><br>**Escenario 2: Datos incompletos o correo no válido**<br>- Dado que falta un dato obligatorio o el correo no tiene un formato válido.<br>- Cuando el visitante intenta enviar la solicitud.<br>- Entonces el sistema no registra la solicitud e informa que los datos están incompletos o no son válidos. | EP06 |
+| **US42** | Envío automático de dossier informativo al solicitar más información | **Como** comerciante,<br>**quiero** recibir automáticamente en mi correo electrónico el dossier comercial y la propuesta técnica al presionar "Quiero conocer más información",<br>**para** revisar el detalle de la custodia Escrow y costos antes de decidir una contratación. | **Escenario 1: Envío exitoso del dossier informativo por correo**<br>- Dado que el comerciante ingresa sus datos válidos en el formulario de la Landing Page.<br>- Cuando presiona el botón "Quiero conocer más información".<br>- Entonces el sistema registra la solicitud y desencadena el envío automático por correo electrónico del dossier en PDF con la propuesta técnica y comercial de ALLPATEK.<br><br>**Escenario 2: Notificación inmediata en pantalla**<br>- Dado que la solicitud se procesó correctamente.<br>- Cuando se confirma el envío del correo.<br>- Entonces el sistema muestra un mensaje en pantalla indicando que el dossier informativo ha sido enviado a la casilla de correo registrada. | EP06 |
+| **TS03** | API RESTful para consulta del catálogo de parcelas | **Como** developer,<br>**quiero** implementar el endpoint GET /api/v1/parcels,<br>**para** entregar a las aplicaciones cliente el listado filtrado de parcelas disponibles. | **Escenario 1: Consulta exitosa**<br>- Dado que la aplicación cliente solicita parcelas con parámetros de búsqueda válidos y existen ofertas activas.<br>- Cuando la API procesa la solicitud.<br>- Entonces responde con 200 OK y un listado JSON de parcelas que cumplen los filtros.<br><br>**Escenario 2: Sin resultados para los filtros**<br>- Dado que no existen parcelas activas que coincidan con los parámetros enviados.<br>- Cuando la API procesa la solicitud.<br>- Entonces responde con 200 OK y una colección vacía, sin tratar la ausencia de resultados como error de servidor. | EP02 |
+| **US28** | Bloqueo automático de disponibilidad de la parcela | **Como** pequeño agricultor,<br>**quiero** que mi parcela deje de ofrecerse en el mismo momento en que el cliente paga,<br>**para** no quedar con dos reservas sobre la misma temporada. | **Escenario 1: Actualización de estado**<br>- Dado que la pasarela confirma la transacción del comerciante.<br>- Cuando el sistema procesa la confirmación.<br>- Entonces el estado de la parcela pasa a "Contratada" y deja de aparecer en el catálogo público.<br><br>**Escenario 2: Confirmación ausente**<br>- Dado que el checkout quedó iniciado pero la pasarela no confirma el cobro.<br>- Cuando el sistema consulta el resultado.<br>- Entonces la parcela permanece disponible y no se registra un contrato. | EP02 |
+| **US29** | Cancelación y política de reembolso pre-siembra | **Como** comerciante urbano o corporativo,<br>**quiero** cancelar la reserva antes de que empiece la siembra,<br>**para** recuperar los fondos según los términos del servicio. | **Escenario 1: Cancelación dentro del plazo**<br>- Dado que el contrato aún no inicia la fase de preparación de tierra.<br>- Cuando el comerciante solicita la cancelación.<br>- Entonces el sistema procesa la devolución ajustada a los términos y libera la parcela.<br><br>**Escenario 2: Cancelación fuera de plazo**<br>- Dado que la parcela ya inició la preparación de tierra o la siembra.<br>- Cuando el comerciante solicita la cancelación.<br>- Entonces el sistema rechaza la devolución total e informa que el periodo de reembolso pre-siembra ya no aplica. | EP02 |
+| **TS04** | API RESTful para gestión de órdenes de contratación | **Como** developer,<br>**quiero** implementar POST /api/v1/agreements y GET /api/v1/agreements/{id},<br>**para** que los clientes de la plataforma gestionen el ciclo de vida de una temporada contratada. | **Escenario 1: Creación de acuerdo**<br>- Dado que el cliente envía los datos de contratación de una parcela disponible (`parcelId` y firma del comerciante).<br>- Cuando el servicio valida la solicitud.<br>- Entonces crea el acuerdo y responde 201 Created con el identificador del recurso. La firma del agricultor se registra después con POST /api/v1/agreements/{id}/farmer-signature.<br><br>**Escenario 2: Acuerdo inexistente**<br>- Dado que el identificador de acuerdo no existe.<br>- Cuando el cliente consulta GET /api/v1/agreements/{id}.<br>- Entonces el servicio responde 404 Not Found con un JSON de error. | EP02 |
+| **US31** | Recorrer las áreas informativas del sitio | **Como** visitante,<br>**quiero** pasar de la presentación inicial a servicios, hitos, testimonios, planes y contacto,<br>**para** armarme una idea completa de ALLPATEK sin perder el hilo. | **Escenario 1: Recorrido entre áreas del sitio**<br>- Dado que el visitante se encuentra en el sitio público.<br>- Cuando elige un área informativa distinta a la actual.<br>- Entonces el sistema lo lleva a esa área y el contenido correspondiente queda disponible.<br><br>**Escenario 2: Retorno al inicio**<br>- Dado que el visitante se encuentra en un área distinta a la presentación inicial.<br>- Cuando solicita volver al inicio.<br>- Entonces el sistema lo sitúa nuevamente en la propuesta de valor principal. | EP06 |
+| **US32** | Conocer los servicios de producción garantizada | **Como** visitante del segmento comerciante,<br>**quiero** ver cómo ALLPATEK cubre parcela, trazabilidad, custodia y clima,<br>**para** reconocer si el servicio cubre el riesgo que hoy asumo al comprar a campo. | **Escenario 1: Consulta de los cuatro servicios**<br>- Dado que el visitante busca entender qué incluye la oferta.<br>- Cuando consulta los servicios publicados.<br>- Entonces el sistema presenta selección de parcelas verificadas, trazabilidad con evidencias de campo, fondos en custodia por hitos y asistencia climática.<br><br>**Escenario 2: Servicio de custodia como diferenciador**<br>- Dado que el visitante compara ALLPATEK con una compra directa sin intermediación formal.<br>- Cuando consulta el servicio de fondos protegidos.<br>- Entonces entiende que el capital permanece retenido y solo se libera cuando un hito queda cumplido. | EP06 |
+| **US33** | Entender el esquema de pagos por hitos | **Como** visitante,<br>**quiero** conocer las etapas desde el contrato hasta la entrega,<br>**para** saber cuándo entra el dinero a custodia y cuándo se libera. | **Escenario 1: Consulta del flujo completo**<br>- Dado que el visitante aún no conoce el modelo Escrow de ALLPATEK.<br>- Cuando consulta cómo funciona el pago por hitos.<br>- Entonces el sistema presenta las cinco etapas: firma y bloqueo del capital, verificación de siembra, inspección de desarrollo, validación de cosecha y entrega con liberación del saldo.<br><br>**Escenario 2: Relación hito-desembolso**<br>- Dado que el visitante ya vio el listado de etapas.<br>- Cuando profundiza en el sentido de cada hito.<br>- Entonces cada etapa queda asociada a una verificación de campo y a una liberación parcial de fondos, no a un pago único por adelantado. | EP06 |
+| **US34** | Revisar experiencias de comerciantes y productores | **Como** visitante,<br>**quiero** leer lo que ya obtuvieron comerciantes y productores,<br>**para** contrastar la promesa del servicio con resultados contados por quienes ya lo usaron. | **Escenario 1: Consulta de testimonios publicados**<br>- Dado que el visitante busca evidencia social antes de contactar.<br>- Cuando consulta las experiencias publicadas.<br>- Entonces el sistema presenta testimonios de comerciantes y de productores, con el resultado que cada uno destaca y una valoración asociada.<br><br>**Escenario 2: Segmentos visibles en las experiencias**<br>- Dado que el visitante necesita verse reflejado en un perfil parecido al suyo.<br>- Cuando revisa el conjunto de testimonios.<br>- Entonces identifica al menos una experiencia orientada a abastecimiento y otra orientada al cobro o a la operación del productor. | EP06 |
+| **US35** | Comparar planes de producción según escala | **Como** visitante del segmento comerciante corporativo,<br>**quiero** comparar las capacidades de cada plan y su tarifa,<br>**para** ubicar si me alcanza un plan acotado o necesito una conversación comercial. | **Escenario 1: Comparación de planes publicados**<br>- Dado que el visitante evalúa contratar más de una parcela o un volumen mayor.<br>- Cuando consulta los planes de producción.<br>- Entonces el sistema presenta los planes Básico, Pro y Empresarial, con el alcance de parcelas, el tipo de custodia o trazabilidad incluido y la tarifa mensual de cada uno.<br><br>**Escenario 2: Plan que requiere conversación comercial**<br>- Dado que el visitante necesita parcelas ilimitadas, integración o un gestor de cuenta.<br>- Cuando identifica el plan Empresarial.<br>- Entonces el sistema lo deriva a una solicitud de contacto comercial en lugar de un alta inmediata. | EP06 |
+| **US36** | Conocer al equipo detrás de la plataforma | **Como** visitante,<br>**quiero** ver quién construye ALLPATEK,<br>**para** confiar en que hay un equipo técnico real detrás de la custodia y la trazabilidad. | **Escenario 1: Consulta del equipo publicado**<br>- Dado que el visitante busca respaldo institucional además de la oferta comercial.<br>- Cuando consulta la información del equipo.<br>- Entonces el sistema presenta a los integrantes con nombre y rol profesional.<br><br>**Escenario 2: Ausencia de un integrante**<br>- Dado que un perfil de equipo deja de estar vigente.<br>- Cuando el visitante consulta el equipo.<br>- Entonces el sistema no muestra integrantes sin nombre o sin rol, y solo lista perfiles publicados. | EP06 |
+| **US37** | Consultar canales, horarios y datos de atención | **Como** visitante,<br>**quiero** ubicar correo, teléfono, dirección y horario de atención,<br>**para** escribir o llamar si prefiero no dejar el formulario. | **Escenario 1: Consulta de datos de contacto**<br>- Dado que el visitante necesita una vía directa de atención.<br>- Cuando consulta la información de contacto del sitio.<br>- Entonces el sistema presenta dirección, dirección de correo, teléfono y horario laboral.<br><br>**Escenario 2: Conservación de las vías de contacto**<br>- Dado que el visitante ya recorrió servicios o planes.<br>- Cuando busca los datos de atención al final del recorrido.<br>- Entonces esos datos siguen disponibles y coinciden con los publicados en el resto del sitio. | EP06 |
+| **US38** | Consultar el sitio desde un dispositivo móvil | **Como** visitante,<br>**quiero** revisar la propuesta, los planes y el contacto desde el celular,<br>**para** informarme en campo o en desplazamiento sin depender de un computador. | **Escenario 1: Consulta completa en pantalla reducida**<br>- Dado que el visitante accede al sitio desde un dispositivo móvil.<br>- Cuando recorre la propuesta, los servicios, los planes y el contacto.<br>- Entonces el contenido de cada área permanece legible y las acciones de cotizar o solicitar información siguen disponibles.<br><br>**Escenario 2: Navegación en dispositivo móvil**<br>- Dado que el visitante usa un dispositivo móvil y el menú de áreas no está desplegado.<br>- Cuando solicita ver las áreas informativas.<br>- Entonces el sistema presenta esas áreas y, al elegir una, cierra la navegación auxiliar para dejar visible el contenido. | EP06 |
+| **US39** | Iniciar una cotización de parcela | **Como** visitante del segmento comerciante,<br>**quiero** pasar de la presentación del servicio a una solicitud de cotización,<br>**para** pedir una parcela gestionada sin tener que adivinar el siguiente paso. | **Escenario 1: Inicio de cotización desde la propuesta**<br>- Dado que el visitante ya entendió la propuesta de producción garantizada.<br>- Cuando solicita cotizar una parcela.<br>- Entonces el sistema lo lleva a dejar una solicitud de información comercial.<br><br>**Escenario 2: Cotización desde un plan**<br>- Dado que el visitante ya comparó un plan de producción.<br>- Cuando solicita empezar o pedir una demostración asociada a ese plan.<br>- Entonces el sistema lo lleva a la misma solicitud de propuesta técnica. | EP06 |
+| **US40** | Evaluar la protección de fondos antes de comprometer capital | **Como** visitante del segmento comerciante,<br>**quiero** confirmar que el dinero no se entrega completo al inicio,<br>**para** bajar el miedo a un incumplimiento o a un fraude en la compra a campo. | **Escenario 1: Custodia como condición del modelo**<br>- Dado que el visitante desconfía de pagar por adelantado a un productor que no conoce.<br>- Cuando consulta la información de fondos protegidos y de pagos por hitos.<br>- Entonces entiende que el capital se bloquea al firmar y que cada desembolso depende de una verificación de campo.<br><br>**Escenario 2: Ausencia de pago único anticipado**<br>- Dado que el visitante busca una alternativa a un prepago total.<br>- Cuando compara el esquema publicado con un pago único al inicio.<br>- Entonces el sitio no presenta la liberación total del saldo antes de la entrega final. | EP06 |
+| **US41** | Entender cómo se garantiza el cobro al productor | **Como** visitante del segmento productor agrícola,<br>**quiero** ver cuándo y bajo qué condición se me libera el pago,<br>**para** saber si ALLPATEK me cubre si el comerciante se atrasara o no cumpliera. | **Escenario 1: Cobro ligado al hito cumplido**<br>- Dado que el productor visita el sitio para evaluar si le conviene ofrecer su parcela.<br>- Cuando consulta el esquema de hitos y los testimonios de productores.<br>- Entonces entiende que el cobro se libera al verificar siembra, desarrollo, cosecha o entrega, y no queda sujeto solo a la voluntad posterior del comerciante.<br><br>**Escenario 2: Capital ya retenido al inicio**<br>- Dado que el productor teme trabajar una temporada sin respaldo de pago.<br>- Cuando consulta la etapa de firma y bloqueo del capital.<br>- Entonces confirma que el trabajo de campo empieza después de que el capital inicial queda en custodia. | EP06 |
+
+</div>
 
 
 
@@ -1473,7 +1482,7 @@ Diseñada para captar la atención, comunicar modernidad y guiar al usuario haci
 
 
 <p align="center">
-  <img src="./assets/chapter-04/paleta-landing.png" alt="Descripción de la imagen" width="900">
+  <img src="./assets/chapter-04/paleta-landing.png" alt="Paleta de colores de la landing" width="900">
 </p>
 
 
@@ -1490,7 +1499,7 @@ Optimizada para reducir la fatiga visual (*Dark Mode*), mantener una jerarquía 
 
 
 <p align="center">
-  <img src="./assets/chapter-04/paleta-web.png" alt="Descripción de la imagen" width="900">
+  <img src="./assets/chapter-04/paleta-web.png" alt="Paleta de colores de la aplicación web" width="900">
 </p>
 
 
@@ -1505,7 +1514,7 @@ Optimizada para reducir la fatiga visual (*Dark Mode*), mantener una jerarquía 
 
 
 <p align="center">
-  <img src="./assets/chapter-04/rejillas.png" alt="Descripción de la imagen" width="900">
+  <img src="./assets/chapter-04/rejillas.png" alt="Rejillas para el diseño adaptable" width="900">
 </p>
 
 
@@ -1696,7 +1705,7 @@ El wireframe organiza el contenido de la landing page antes de aplicar su diseñ
 
 
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_navbar.png" alt="Descripción de la imagen" width="1200">
+  <img src="./assets/chapter-04/wireframe_navbar.png" alt="Wireframe de navegación de la landing" width="1200">
 </p>
 
 
@@ -1706,7 +1715,7 @@ El wireframe organiza el contenido de la landing page antes de aplicar su diseñ
 
 
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_hero.png" alt="Descripción de la imagen" width="800">
+  <img src="./assets/chapter-04/wireframe_hero.png" alt="Wireframe de la sección principal" width="800">
 </p>
 
 ##### 3. Sección de Servicios y Propuestas de Valor (Grid de Tarjetas)
@@ -1717,7 +1726,7 @@ El wireframe organiza el contenido de la landing page antes de aplicar su diseñ
   * **Asistencia Inteligente y Monitoreo Climático:** Explicación del sistema de alertas tempranas (heladas, sequías, plagas) respaldado por datos.
  
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_trazabilidad.png" alt="Descripción de la imagen" width="800">
+  <img src="./assets/chapter-04/wireframe_trazabilidad.png" alt="Wireframe de servicios y trazabilidad" width="800">
 </p>
 
 ##### 4. Sección Garantía de Pagos por Hitos (Diagrama de Proceso)
@@ -1729,14 +1738,14 @@ El wireframe organiza el contenido de la landing page antes de aplicar su diseñ
   * **Hito 5:** Entrega final del lote y liberación del saldo restante.
  
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_hitos.png" alt="Descripción de la imagen" width="800">
+  <img src="./assets/chapter-04/wireframe_hitos.png" alt="Wireframe de pagos por hitos" width="800">
 </p>
 
 ##### 5. Sección de Testimonios (Confianza Respaldada por Resultados)
 * **Descripción:** Bloque de prueba social organizado en tres tarjetas verticales. Presenta testimonios reales de compradores y productores (Carlos Mendoza Ríos, Miguel Huamán, Valeria Benavides), acompañados de su fotografía, rol, calificación en estrellas y métricas de éxito obtenidas al usar la plataforma.
 
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_reseñas.png" alt="Descripción de la imagen" width="800">
+  <img src="./assets/chapter-04/wireframe_reseñas.png" alt="Wireframe de testimonios" width="800">
 </p>
 
 ##### 6. Sección de Planes de Producción (Cuadro Comparativo)
@@ -1747,21 +1756,21 @@ El wireframe organiza el contenido de la landing page antes de aplicar su diseñ
   * Cada tarjeta incluye su respectivo botón de acción (*Empezar Ahora*, *Solicitar Demo*, *Contactar Ventas*).
  
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_planes.png" alt="Descripción de la imagen" width="800">
+  <img src="./assets/chapter-04/wireframe_planes.png" alt="Wireframe de comparación de planes" width="800">
 </p>
 
 ##### 7. Sección de Equipo (El Equipo Detrás de la Plataforma)
 * **Descripción:** Presenta al equipo técnico responsable de la arquitectura del producto. Incluye las tarjetas de los ingenieros de software del proyecto con su fotografía, nombre y rol profesional.
 
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_equipo.png" alt="Descripción de la imagen" width="800">
+  <img src="./assets/chapter-04/wireframe_equipo.png" alt="Wireframe de la sección del equipo" width="800">
 </p>
 
 ##### 8. Sección de Contacto y Solicitud de Propuesta Técnica
 * **Descripción:** Formulario directo integrado sobre una imagen de fondo de campo agrícola. Permite al usuario solicitar el desglose de costos e información del modelo de custodia ingresando Nombre, Apellidos, Correo Electrónico y Teléfono, finalizando con el botón *Recibir Información*.
 
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_contacto.png" alt="Descripción de la imagen" width="800">
+  <img src="./assets/chapter-04/wireframe_contacto.png" alt="Wireframe del formulario de contacto" width="800">
 </p>
 
 
@@ -1773,7 +1782,7 @@ Los Términos explican el modelo de temporada: quién es agricultor y quién com
 La Política de Privacidad dice qué datos se piden (cuenta, parcela, fotos con fecha y lugar, formulario de contacto), que no se venden, que se usan para el contrato y el soporte, y que la persona puede pedir acceso, corrección o baja escribiendo a contacto@allpatek.com, según la Ley 29733.
 
 <p align="center">
-  <img src="./assets/chapter-04/wireframe_footer.png" alt="Descripción de la imagen" width="800">
+  <img src="./assets/chapter-04/wireframe_footer.png" alt="Wireframe del pie de página" width="800">
 </p>
 
 
@@ -1784,7 +1793,7 @@ Los diseños de alta fidelidad muestran la apariencia propuesta para la landing 
 
 
 <p align="center">
-  <img src="./assets/chapter-04/image_header_mockup.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/image_header_mockup.png" alt="Mock-up de la cabecera de la landing" width="700">
 </p>
 
 
@@ -1810,7 +1819,7 @@ Los diseños de alta fidelidad muestran la apariencia propuesta para la landing 
 #### 3. Presentación de los Mock-ups de Alta Fidelidad
 
 <p align="center">
-  <img src="./assets/chapter-04/mockup_completo.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_completo.png" alt="Mock-ups de la landing en escritorio y móvil" width="700">
 </p>
 
 
@@ -1823,11 +1832,11 @@ Los diseños de alta fidelidad muestran la apariencia propuesta para la landing 
 * **Mobile:** Menú compacto con icono hamburguesa que despliega una lista de opciones accesible a pantalla completa.
 
 <p align="center">
-  <img src="./assets/chapter-04/image_header_mockup.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/image_header_mockup.png" alt="Mock-up de la cabecera de la landing" width="700">
 </p>
 
 <p align="center">
-  <img src="./assets/chapter-04/phone1.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/phone1.png" alt="Cabecera de la landing en móvil" width="700">
 </p>
 
 
@@ -1837,11 +1846,11 @@ Los diseños de alta fidelidad muestran la apariencia propuesta para la landing 
 
 
 <p align="center">
-  <img src="./assets/chapter-04/image_servicio_mockup.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/image_servicio_mockup.png" alt="Servicios en escritorio" width="700">
 </p>
 
 <p align="center">
-  <img src="./assets/chapter-04/phone2.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/phone2.png" alt="Servicios en móvil" width="700">
 </p>
 
   
@@ -1851,11 +1860,11 @@ Los diseños de alta fidelidad muestran la apariencia propuesta para la landing 
 * **Flujo del Modelo por Hitos:** Diagrama interactivo paso a paso con conectores visuales que muestran el ciclo de vida del contrato desde el depósito inicial hasta la entrega de la cosecha.
 
 <p align="center">
-  <img src="./assets/chapter-04/image_hitos_mockup.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/image_hitos_mockup.png" alt="Pagos por hitos en escritorio" width="700">
 </p>
 
 <p align="center">
-  <img src="./assets/chapter-04/phone3.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/phone3.png" alt="Pagos por hitos en móvil" width="700">
 </p>
 
 
@@ -1864,11 +1873,11 @@ Los diseños de alta fidelidad muestran la apariencia propuesta para la landing 
 * **Formulario de Propuesta Técnica:** Bloque final con campos de entrada definidos (*inputs* con etiquetas claras y validación visual) para solicitar cotizaciones personalizadas.
 
 <p align="center">
-  <img src="./assets/chapter-04/image_planes_mockup.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/image_planes_mockup.png" alt="Planes en escritorio" width="700">
 </p>
 
 <p align="center">
-  <img src="./assets/chapter-04/phone5.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/phone5.png" alt="Planes en móvil" width="700">
 </p>
 
 
@@ -1883,7 +1892,7 @@ La aplicación web reúne las tareas que agricultores y comerciantes realizan du
 Los wireframes definen la distribución de las pantallas y sus controles antes del diseño de alta fidelidad. Los esquemas móviles priorizan las tareas de acceso, consulta de parcelas y monitoreo climático.
 
  <p align="center">
-  <img src="./assets/chapter-04/wireframe_completo.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/wireframe_completo.png" alt="Wireframes móviles de la aplicación web" width="700">
 </p>
 
   
@@ -1912,7 +1921,7 @@ Los wireframes definen la distribución de las pantallas y sus controles antes d
   * **Selector de Rol:** Botones de opción amplia para conmutar entre *Agricultor* y *Comerciante* antes del alta.
 
  <p align="center">
-  <img src="./assets/chapter-04/wireframe_web_autentication.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/wireframe_web_autentication.png" alt="Wireframe móvil de autenticación" width="700">
 </p>
 
   
@@ -1923,7 +1932,7 @@ Los wireframes definen la distribución de las pantallas y sus controles antes d
   * **Listado de Tarjetas (*Cards*):** Contenedores individuales que representan cada terreno, con espacios reservados para fotografía, estado, extensión y costo.
 
  <p align="center">
-  <img src="./assets/chapter-04/wireframe_web_parcelas.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/wireframe_web_parcelas.png" alt="Wireframe móvil de gestión de parcelas" width="700">
 </p>
 
 
@@ -1933,7 +1942,7 @@ Los wireframes definen la distribución de las pantallas y sus controles antes d
   * **Lista de Alertas:** Bloques horizontales jerarquizados con ícono indicador y espacio para texto explicativo sobre el nivel de riesgo.
 
  <p align="center">
-  <img src="./assets/chapter-04/wireframe_web_clima.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/wireframe_web_clima.png" alt="Wireframe móvil de monitoreo climático" width="700">
 </p>
 
 ### 4.4.2. Web Applications Wireflow Diagrams
@@ -1953,7 +1962,7 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 * **User Goal:** Crear una cuenta en la plataforma seleccionando el rol operativo correspondiente, iniciar sesión para autenticarse y acceder a la sección de perfil para verificar los datos de la cuenta y su estado.
 
 <p align="center">
-  <img src="./assets/chapter-04/Wireflow01.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/Wireflow01.png" alt="Wireflow de registro, selección de rol y perfil" width="700">
 </p>
 
 **Explicación del Flujo Paso a Paso:**
@@ -1968,7 +1977,7 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 * **User Goal:** Registrar un nuevo terreno agrícola ingresando sus especificaciones técnicas, ubicación geográfica en mapa y evidencia fotográfica para ponerlo a disposición de comerciantes en el catálogo de ALLPATEK.
 
 <p align="center">
-  <img src="./assets/chapter-04/Wireflow02.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/Wireflow02.png" alt="Wireflow de publicación de una parcela" width="700">
 </p>
 
 **Explicación del Flujo Paso a Paso:**
@@ -1985,7 +1994,7 @@ Para garantizar consistencia en la arquitectura de información, se definieron p
 * **User Goal:** Revisar los términos legales de una propuesta de arrendamiento agrícola y formalizar el acuerdo mediante firma digital para activar la custodia financiera de fondos en la Bóveda Escrow.
 
 <p align="center">
-  <img src="./assets/chapter-04/Wireflow03.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/Wireflow03.png" alt="Wireflow de contratación y firma del acuerdo" width="700">
 </p>
 
 **Explicación del Flujo Paso a Paso:**
@@ -2006,7 +2015,7 @@ Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parce
   * **Formulario Progresivo Secuencial:** Campos de entrada verticalmente alineados con regla de 8px para captura de datos sin saturación visual.
  
 <p align="center">
-  <img src="./assets/chapter-04/mockup_web_register.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_web_register.png" alt="Mock-up de registro" width="700">
 </p>
 
 
@@ -2016,7 +2025,7 @@ Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parce
   * **Acceso Principal Relevante:** Botón institucional de ancho completo en tono dorado para guiar la interacción principal (*CTA*).
 
 <p align="center">
-  <img src="./assets/chapter-04/mockup_web_login.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_web_login.png" alt="Mock-up de inicio de sesión" width="700">
 </p>
 
 ##### 3. Sección de Gestión de Parcelas Agrícolas (Dashboard en Grid de Tarjetas)
@@ -2025,7 +2034,7 @@ Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parce
   * **Acciones Rápidas:** Opciones directas de edición y eliminación por cada tarjeta, junto al botón principal "Publicar Nueva Parcela".
 
 <p align="center">
-  <img src="./assets/chapter-04/mockup_web_gestion.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_web_gestion.png" alt="Mock-up de gestión de parcelas" width="700">
 </p>
 
 ##### 4. Sección de Registro de Nueva Parcela (Formulario Multipaso)
@@ -2034,7 +2043,7 @@ Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parce
   * **Carga de Evidencia Visual:** Zona *Drag & Drop* para adjuntar imágenes con vista previa y designación de imagen principal.
  
 <p align="center">
-  <img src="./assets/chapter-04/mockup_web_nueva_parcela.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_web_nueva_parcela.png" alt="Mock-up del formulario de nueva parcela" width="700">
 </p>
 
 ##### 5. Sección de Perfil de Usuario (Gestión de Datos y Cuenta)
@@ -2044,7 +2053,7 @@ Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parce
 
  
 <p align="center">
-  <img src="./assets/chapter-04/mockup_web_perfil.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_web_perfil.png" alt="Mock-up del perfil de usuario" width="700">
 </p>
 
 
@@ -2055,7 +2064,7 @@ Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parce
  
  
 <p align="center">
-  <img src="./assets/chapter-04/mockup_web_contrato.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_web_contrato.png" alt="Mock-up de firma y confirmación del contrato" width="700">
 </p>
 
 ##### 7. Sección de Bóveda de Pagos (Custodia Financiera Escrow)
@@ -2064,7 +2073,7 @@ Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parce
   * **Línea de Tiempo de Hitos:** Flujo secuencial de 4 etapas (*Suelo*, *Siembra*, *Desarrollo*, *Cosecha*) con conectores y badges de estado (*Completado*, *En Revisión*, *Bloqueado*).
 
 <p align="center">
-  <img src="./assets/chapter-04/mockup_web_pagos.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_web_pagos.png" alt="Mock-up de la bóveda de pagos" width="700">
 </p>
 
 
@@ -2074,7 +2083,7 @@ Los mock-ups presentan la apariencia de las pantallas de registro, acceso, parce
   * **Feed de Alertas Jerarquizado:** Contenedores de riesgo clasificados por color y nivel de severidad (*Crítica*, *Moderada*, *Normal*) para actuación inmediata.
 
 <p align="center">
-  <img src="./assets/chapter-04/mockup_web_clima.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/mockup_web_clima.png" alt="Mock-up de monitoreo y alertas climáticas" width="700">
 </p>
 
 ### 4.4.4. Web Applications User Flow Diagrams
@@ -2216,7 +2225,7 @@ A continuación, se presentan los enlaces y capturas de los videos explicativos 
 * **Captura de Pantalla:**
   
   <p align="center">
-  <img src="./assets/chapter-04/prototipo_desktop.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/prototipo_desktop.png" alt="Captura del video del prototipo de escritorio" width="700">
 </p>
 
 * **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=85-504&t=DTHiWfYH71axACfB-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=123%3A494&show-proto-sidebar=1">Prototipo Desktop (Figma)</a>
@@ -2227,7 +2236,7 @@ A continuación, se presentan los enlaces y capturas de los videos explicativos 
 * **Captura de Pantalla:**
   
   <p align="center">
-  <img src="./assets/chapter-04/prototipo_movil.png" alt="Descripción de la imagen" width="700">
+  <img src="./assets/chapter-04/prototipo_movil.png" alt="Captura del video del prototipo móvil" width="700">
 </p>
 
 * **Enlace del prototipo:** <a href="https://www.figma.com/proto/qdN2BmM77AaLFlq5OyFSyD/Untitled?node-id=257-10099&t=g4J1J50GPL689wBS-1&scaling=scale-down&content-scaling=fixed&page-id=236%3A5996">Prototipo Mobile (Figma)</a>
@@ -2302,7 +2311,7 @@ La landing page dirige al usuario a la aplicación Angular, que consulta los rec
 | Platform REST API | Java 27 y Spring Boot 4.1.2 | Una unidad de despliegue para los siete contextos y Shared. Ofrece REST, seguridad JWT, persistencia JPA y un adaptador a Open-Meteo. |
 | Base de datos | MySQL | Guarda cuentas, roles, asignaciones de rol, perfiles, parcelas, acuerdos, billeteras y evidencias. |
 
-![Figura 4.6.3. Contenedores desplegables y comunicación de la webapp](assets/chapter-04/architecture/03-containers.png)
+![Figura 4.6.3. Contenedores desplegables y comunicación de la webapp](assets/chapter-04/architecture/diagram.jpeg)
 
 *Figura 4.6.3. Contenedores desplegables y comunicación de la webapp.* [Ampliar en SVG](assets/chapter-04/architecture/03-containers.svg) · [Fuente PlantUML](assets/chapter-04/architecture/03-containers.puml).
 
@@ -2846,18 +2855,12 @@ La landing enlaza la SPA. Los entornos Angular revisados apuntan al mock: JSON S
 #### 7. Consideraciones de Despliegue
 
 - Separar configuración con application-dev.properties y application-prod.properties.
-- Verificar identidad y acceso por recurso antes de publicar datos reales. En la versión revisada iam no implementa autenticación.
 - Conservar las URLs públicas, la versión desplegada y la evidencia de ejecución en 5.2.3.7 cuando estén verificadas.
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
 La implementación de Allpatek avanza desde la presentación pública del servicio hasta la gestión de parcelas, acuerdos, evidencias, pagos de demostración y clima. Los sprints reúnen la planificación, las tareas y las evidencias de desarrollo, ejecución y despliegue de cada iteración.
 
-| Sprint | Producto documentado | Backlog y tablero | Evidencia de ejecución | Colaboración |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | Landing Page | [Sprint Backlog 1](#5213-sprint-backlog-1) | [Sprint Review](#5215-execution-evidence-for-sprint-review) | [GitHub Insights](#5218-team-collaboration-insights-during-sprint) |
-| 2 | Aplicación web y Fake API | [Sprint Backlog 2](#5223-sprint-backlog-2) | [Sprint Review](#5225-execution-evidence-for-sprint-review) | [GitHub Insights](#5228-team-collaboration-insights-during-sprint) |
-| 3 | Web Services | [Sprint Backlog 3](#5233-sprint-backlog-3) | [Sprint Review](#5235-execution-evidence-for-sprint-review) | [GitHub Insights](#5238-team-collaboration-insights-during-sprint) |
 
 ### 5.2.1. Sprint 1
 
@@ -2867,7 +2870,7 @@ El Sprint 1 se centró en la landing page de Allpatek como primer punto de conta
 
 La planificación del Sprint 1 definió el trabajo necesario para presentar Allpatek mediante una landing page pública. Los acuerdos del equipo delimitaron las funciones informativas, su distribución y la organización de la entrega.
 
-<table>
+<table align="center" style="margin: 0 auto;">
   <tr>
     <th colspan="5">Sprint #</th>
     <th colspan="8">Sprint 1</th>
@@ -2983,31 +2986,31 @@ Historias del Sprint 1 con sus puntos, tomados del Product Backlog (suman 34):
 
 A continuación se detalla la descomposición de las Historias de Usuario de la Landing Page asignadas al Sprint 1 en sus respectivas tareas técnicas (*Engineering Tasks / Work-items*), distribuidas según los componentes de la interfaz, lógica de validación e integración con n8n para la captura de solicitudes:
 
-| Sprint | User Story ID | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
-| :---: | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
-| Sprint 1 | US24 | T001 | Inicialización del repositorio y estructura base | Configurar el repositorio oficial, convención de commits y la estructura inicial HTML/CSS/JS con carpeta de assets. | 2 | Mel Andree | Done |
-| Sprint 1 | US24 | T002 | Maquetación HTML de la sección Hero | Construir la estructura semántica del Hero con propuesta de valor, CTA y bloque de métricas. | 2 | Miguel Angel | Done |
-| Sprint 1 | US24 | T003 | Estilos CSS y métricas clave del Hero | Aplicar fondo, tipografía, contraste y el grid de insignias (custodia, fraude, hectáreas, ahorro) en desktop y móvil. | 3 | Miguel Angel | Done |
-| Sprint 1 | US31 | T004 | Maquetación HTML del Header y Navbar | Construir logo, menú de anclas (servicios, hitos, testimonios, planes, equipo, contacto) y CTA de acceso. | 2 | Miguel Angel | Done |
-| Sprint 1 | US31 | T005 | Navegación por anclas y estado activo del menú | Implementar desplazamiento suave entre secciones y resaltar el enlace activo según el scroll. | 2 | Miguel Angel | Done |
-| Sprint 1 | US38 | T006 | Menú hamburguesa y estilos del Header | Estilizar paleta, tipografía y menú desplegable en pantallas pequeñas, con cierre al elegir una sección. | 3 | Miguel Angel | Done |
-| Sprint 1 | US38 | T007 | Media queries globales de la Landing Page | Ajustar tipografía, grillas y espaciado de todas las secciones para móvil y tablet, verificando que CTAs y formulario sigan usables. | 4 | Miguel Angel | Done |
-| Sprint 1 | US32 | T008 | Maquetación HTML e iconografía de Servicios | Estructurar las tarjetas de parcela, trazabilidad, custodia Escrow y clima, con iconos SVG y textos por segmento. | 3 | Alexander Sebastián | Done |
-| Sprint 1 | US40 | T009 | Estilos, hover y apilamiento responsive de Servicios | Aplicar contraste, sombras y microinteracciones; apilar las tarjetas en móvil para dejar clara la custodia de fondos. | 4 | Alexander Sebastián | Done |
-| Sprint 1 | US33 | T010 | Maquetación y contenido de Hitos / Cómo funciona | Construir la secuencia de cinco etapas (firma y bloqueo, siembra, desarrollo, cosecha, entrega) con su texto de desembolso. | 3 | Alexander Sebastián | Done |
-| Sprint 1 | US41 | T011 | Línea de tiempo CSS e indicadores móviles | Diseñar conectores, insignias numeradas y el cambio de orientación de la línea de tiempo en móvil. | 4 | Alexander Sebastián | Done |
-| Sprint 1 | US34 | T012 | Maquetación y estilos de Testimonios | Estructurar tarjetas de comerciante y productor con cita, rol y valoración, más el estilo visual de cada reseña. | 4 | Nayely Macarena | Done |
-| Sprint 1 | US35 | T013 | Maquetación HTML de la sección Planes | Estructurar las tarjetas comparativas Básico, Pro y Empresarial con alcance y tarifa. | 3 | Nayely Macarena | Done |
-| Sprint 1 | US35 | T014 | Estilos y destacado del plan recomendado | Resaltar el plan Pro (badge, borde e indicador de precio) y alinear las tres tarjetas en desktop y móvil. | 3 | Nayely Macarena | Done |
-| Sprint 1 | US39 | T015 | CTAs de cotización hacia el formulario | Enlazar los botones del Hero y de cada plan a la sección de contacto para iniciar la solicitud en un paso. | 2 | Nayely Macarena | Done |
-| Sprint 1 | US36 | T016 | Maquetación y estilos de la sección Equipo | Estructurar perfiles con foto, nombre, rol y enlaces, y aplicar el estilo de tarjetas. | 3 | Mel Andree | Done |
-| Sprint 1 | US25 | T017 | Maquetación HTML del formulario de contacto | Construir los campos obligatorios de nombres, apellidos, correo y teléfono, más el contenedor de confirmación. | 3 | Abigail Nadhim | Done |
-| Sprint 1 | US25 | T018 | Estilos y estados visuales del formulario | Diseñar inputs, hover/focus, errores y mensaje de éxito o datos inválidos. | 3 | Abigail Nadhim | Done |
-| Sprint 1 | US25 | T019 | Validación JS de campos obligatorios | Validar en cliente correo, teléfono y vacíos, e impedir el envío si los datos no cumplen el formato. | 3 | Abigail Nadhim | Done |
-| Sprint 1 | US42 | T020 | Consumo del webhook n8n desde el formulario | Enviar por fetch los datos válidos al webhook al pulsar el CTA de solicitud de información. | 4 | Mel Andree | Done |
-| Sprint 1 | US42 | T021 | Flujo n8n de correo y dossier PDF | Configurar el workflow que recibe el webhook y despacha el correo con la propuesta técnica en PDF. | 5 | Mel Andree | Done |
-| Sprint 1 | US37 | T022 | Maquetación y estilos del Footer | Construir columnas de contacto, enlaces rápidos y copyright, con fondo de contraste y apilamiento en móvil. | 4 | Abigail Nadhim | Done |
-| Sprint 1 | US38 | T023 | Despliegue de la Landing en GitHub Pages | Publicar el sitio estático desde la rama principal, verificar HTTPS y comprobar la navegación en desktop y móvil. | 1 | Mel Andree | Done |
+| Sprint | User Story ID | Story Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
+| Sprint 1 | US24 | Consultar la propuesta de valor de ALLPATEK | T001 | Inicialización del repositorio y estructura base | Configurar el repositorio oficial, convención de commits y la estructura inicial HTML/CSS/JS con carpeta de assets. | 2 | Mel Andree | Done |
+| Sprint 1 | US24 | Consultar la propuesta de valor de ALLPATEK | T002 | Maquetación HTML de la sección Hero | Construir la estructura semántica del Hero con propuesta de valor, CTA y bloque de métricas. | 2 | Miguel Angel | Done |
+| Sprint 1 | US24 | Consultar la propuesta de valor de ALLPATEK | T003 | Estilos CSS y métricas clave del Hero | Aplicar fondo, tipografía, contraste y el grid de insignias (custodia, fraude, hectáreas, ahorro) en desktop y móvil. | 3 | Miguel Angel | Done |
+| Sprint 1 | US31 | Recorrer las áreas informativas del sitio | T004 | Maquetación HTML del Header y Navbar | Construir logo, menú de anclas (servicios, hitos, testimonios, planes, equipo, contacto) y CTA de acceso. | 2 | Miguel Angel | Done |
+| Sprint 1 | US31 | Recorrer las áreas informativas del sitio | T005 | Navegación por anclas y estado activo del menú | Implementar desplazamiento suave entre secciones y resaltar el enlace activo según el scroll. | 2 | Miguel Angel | Done |
+| Sprint 1 | US38 | Consultar el sitio desde un dispositivo móvil | T006 | Menú hamburguesa y estilos del Header | Estilizar paleta, tipografía y menú desplegable en pantallas pequeñas, con cierre al elegir una sección. | 3 | Miguel Angel | Done |
+| Sprint 1 | US38 | Consultar el sitio desde un dispositivo móvil | T007 | Media queries globales de la Landing Page | Ajustar tipografía, grillas y espaciado de todas las secciones para móvil y tablet, verificando que CTAs y formulario sigan usables. | 4 | Miguel Angel | Done |
+| Sprint 1 | US32 | Conocer los servicios de producción garantizada | T008 | Maquetación HTML e iconografía de Servicios | Estructurar las tarjetas de parcela, trazabilidad, custodia Escrow y clima, con iconos SVG y textos por segmento. | 3 | Alexander Sebastián | Done |
+| Sprint 1 | US40 | Evaluar la protección de fondos antes de comprometer capital | T009 | Estilos, hover y apilamiento responsive de Servicios | Aplicar contraste, sombras y microinteracciones; apilar las tarjetas en móvil para dejar clara la custodia de fondos. | 4 | Alexander Sebastián | Done |
+| Sprint 1 | US33 | Entender el esquema de pagos por hitos | T010 | Maquetación y contenido de Hitos / Cómo funciona | Construir la secuencia de cinco etapas (firma y bloqueo, siembra, desarrollo, cosecha, entrega) con su texto de desembolso. | 3 | Alexander Sebastián | Done |
+| Sprint 1 | US41 | Entender cómo se garantiza el cobro al productor | T011 | Línea de tiempo CSS e indicadores móviles | Diseñar conectores, insignias numeradas y el cambio de orientación de la línea de tiempo en móvil. | 4 | Alexander Sebastián | Done |
+| Sprint 1 | US34 | Revisar experiencias de comerciantes y productores | T012 | Maquetación y estilos de Testimonios | Estructurar tarjetas de comerciante y productor con cita, rol y valoración, más el estilo visual de cada reseña. | 4 | Nayely Macarena | Done |
+| Sprint 1 | US35 | Comparar planes de producción según escala | T013 | Maquetación HTML de la sección Planes | Estructurar las tarjetas comparativas Básico, Pro y Empresarial con alcance y tarifa. | 3 | Nayely Macarena | Done |
+| Sprint 1 | US35 | Comparar planes de producción según escala | T014 | Estilos y destacado del plan recomendado | Resaltar el plan Pro (badge, borde e indicador de precio) y alinear las tres tarjetas en desktop y móvil. | 3 | Nayely Macarena | Done |
+| Sprint 1 | US39 | Iniciar una cotización de parcela | T015 | CTAs de cotización hacia el formulario | Enlazar los botones del Hero y de cada plan a la sección de contacto para iniciar la solicitud en un paso. | 2 | Nayely Macarena | Done |
+| Sprint 1 | US36 | Conocer al equipo detrás de la plataforma | T016 | Maquetación y estilos de la sección Equipo | Estructurar perfiles con foto, nombre, rol y enlaces, y aplicar el estilo de tarjetas. | 3 | Mel Andree | Done |
+| Sprint 1 | US25 | Solicitar una propuesta técnica desde el sitio | T017 | Maquetación HTML del formulario de contacto | Construir los campos obligatorios de nombres, apellidos, correo y teléfono, más el contenedor de confirmación. | 3 | Abigail Nadhim | Done |
+| Sprint 1 | US25 | Solicitar una propuesta técnica desde el sitio | T018 | Estilos y estados visuales del formulario | Diseñar inputs, hover/focus, errores y mensaje de éxito o datos inválidos. | 3 | Abigail Nadhim | Done |
+| Sprint 1 | US25 | Solicitar una propuesta técnica desde el sitio | T019 | Validación JS de campos obligatorios | Validar en cliente correo, teléfono y vacíos, e impedir el envío si los datos no cumplen el formato. | 3 | Abigail Nadhim | Done |
+| Sprint 1 | US42 | Envío automático de dossier informativo al solicitar más información | T020 | Consumo del webhook n8n desde el formulario | Enviar por fetch los datos válidos al webhook al pulsar el CTA de solicitud de información. | 4 | Mel Andree | Done |
+| Sprint 1 | US42 | Envío automático de dossier informativo al solicitar más información | T021 | Flujo n8n de correo y dossier PDF | Configurar el workflow que recibe el webhook y despacha el correo con la propuesta técnica en PDF. | 5 | Mel Andree | Done |
+| Sprint 1 | US37 | Consultar canales, horarios y datos de atención | T022 | Maquetación y estilos del Footer | Construir columnas de contacto, enlaces rápidos y copyright, con fondo de contraste y apilamiento en móvil. | 4 | Abigail Nadhim | Done |
+| Sprint 1 | US38 | Consultar el sitio desde un dispositivo móvil | T023 | Despliegue de la Landing en GitHub Pages | Publicar el sitio estático desde la rama principal, verificar HTTPS y comprobar la navegación en desktop y móvil. | 1 | Mel Andree | Done |
 
 
 
@@ -3017,7 +3020,7 @@ A continuación se detalla la descomposición de las Historias de Usuario de la 
 
 Los commits del Sprint 1 registran la construcción de la landing page y permiten relacionar cada cambio con su repositorio, rama, autoría y fecha de integración.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository | Branch | Commit Id | Commit Message | Resumen del cambio | Committed on (Date) |
 | :---: | :---: | :---: | :--- | :--- | :---: |
 | allpatek-website | main | 3a8eb3fc0a4d5d77f5f11fc5858b905740023dea | feat:implementing the basic structure in html | Set up foundational HTML document with semantic boilerplate elements. | 07/09/2026 |
 | allpatek-website | main | d787382ba7a0d210d9468ed9158274697bbe9545 | feat: basic structure for implementing css | Create initial styles.css file and reset basic layout properties. | 07/09/2026 |
@@ -3186,7 +3189,7 @@ El Sprint 2 trasladó la propuesta de Allpatek a una primera aplicación web con
 
 La planificación del Sprint 2 organizó las tareas de la primera aplicación web y su conexión con la API simulada. La distribución del trabajo consideró las funciones que agricultores y comerciantes utilizan durante una temporada.
 
-<table>
+<table align="center" style="margin: 0 auto;">
   <tr>
     <th colspan="5">Sprint #</th>
     <th colspan="8">Sprint 2</th>
@@ -3290,14 +3293,19 @@ Las estimaciones de las historias corresponden al Product Backlog; US05 conserva
 
 **Estado observado y diferencia de conteo**
 
+<div align="center">
+
 | Fuente | Total | Done | En proceso |
 | :--- | :---: | :---: | :---: |
 | Trello, Figura 5.2.2.3.1 | 32 tarjetas | 31 | 1 (T020) |
 | Tabla del informe | 33 tareas | 32 | 1 (T020) |
+</div>
 
 Task y To-Do muestran cero tarjetas. La diferencia de una tarea entre ambas fuentes se conserva explícitamente: esta vista no permite identificar su correspondencia ni verificar individualmente las 31 tarjetas Done. Las 33 tareas y sus estimaciones permanecen documentadas en la tabla.
 
 **Distribución de tareas y esfuerzo estimado**
+
+<div align="center">
 
 | Integrante | Tareas | Estimación total (horas) |
 | :--- | :--- | :---: |
@@ -3307,6 +3315,7 @@ Task y To-Do muestran cero tarjetas. La diferencia de una tarea entre ambas fuen
 | Abigail Nadhim | 4 | 19 |
 | Nayely Macarena | 7 | 29 |
 | **Total** | **33** | **145** |
+</div>
 
 Estos valores se calculan a partir de las tareas detalladas a continuación. Las horas corresponden a estimaciones de trabajo; no representan horas efectivamente consumidas ni equivalen a Story Points.
 
@@ -3314,41 +3323,41 @@ Estos valores se calculan a partir de las tareas detalladas a continuación. Las
 
 Los identificadores de tareas son locales a este Sprint. Estados: **To-Do** (pendiente), **In-Process** (en ejecución), **To-Review** (en revisión) y **Done** (finalizada). La columna In-Progress de Trello se registra como In-Process en esta tabla. T020 se actualiza según la captura; los demás estados se conservan del informe previo.
 
-| Sprint | User Story ID | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
-| :---: | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
-| Sprint 2 | US01 | T001 | Modelo de sesión y perfiles en Shared | Definir entidades de usuario, rol (agricultor/comerciante) y perfil en el kernel shared. | 4 | Mel Andree | Done |
-| Sprint 2 | US01 | T002 | Cliente HTTP de autenticación hacia Fake API | Conectar login/registro con los recursos users y profiles de json-server (/api/v1). | 4 | Mel Andree | Done |
-| Sprint 2 | US01 | T003 | Pantallas de login y registro por rol | Construir las vistas Sign in / Register con selector de rol y validación de campos. | 5 | Mel Andree | Done |
-| Sprint 2 | US01 | T004 | Shell, rutas protegidas e i18n EN/ES | Maquetar sidebar, tarjeta de sesión, selector de idioma y redirección según rol. | 5 | Mel Andree | Done |
-| Sprint 2 | US16 | T005 | Sección de datos personales del perfil | Mostrar nombre, DNI, teléfono, dirección y correo en User Profile. | 4 | Mel Andree | Done |
-| Sprint 2 | US16 | T006 | Sección de datos comerciales de la empresa | Mostrar razón social, RUC y rubro para el perfil comerciante. | 4 | Mel Andree | Done |
-| Sprint 2 | US16 | T007 | Persistencia del perfil en Fake API | Guardar cambios de perfil con PUT al recurso profiles y refrescar la sesión. | 4 | Mel Andree | Done |
-| Sprint 2 | US08 | T008 | Modelo de dominio de agreements-management | Definir acuerdo, código de contrato, montos e hitos Escrow en la capa de dominio. | 4 | Mel Andree | Done |
-| Sprint 2 | US08 | T009 | Infraestructura y store de contratos | Consumir GET/POST/PUT /agreements en Fake API y coordinar listado, borrador y firma. | 5 | Mel Andree | Done |
-| Sprint 2 | US08 | T010 | Vista previa de cláusulas del contrato | Maquetar Contract Signature con partes, cláusulas y plan de desembolsos por hito. | 5 | Mel Andree | Done |
-| Sprint 2 | US08 | T011 | Panel de firma y aceptación de términos | Implementar carga de firma, confirmación de términos y envío de aceptación. | 4 | Mel Andree | Done |
-| Sprint 2 | US06 | T012 | Modelo de dominio de parcel-management | Definir parcela, área, suelo, costo de campaña y medios en la capa de dominio. | 4 | Abigail Nadhim | Done |
-| Sprint 2 | US06 | T013 | Cliente HTTP y store del catálogo de parcelas | Consumir GET/POST/PUT/DELETE /parcels de Fake API y coordinar el catálogo. | 5 | Abigail Nadhim | Done |
-| Sprint 2 | US06 | T014 | Tablero y tarjeta de resumen de parcela | Diseñar My Parcels con imagen, hectáreas, GPS, suelo y costo. | 5 | Abigail Nadhim | Done |
-| Sprint 2 | US06 | T015 | Formulario de alta/edición con GPS y fotos | Implementar Register New Parcel (datos, coordenadas/mapa y carga de fotografías). | 5 | Abigail Nadhim | Done |
-| Sprint 2 | US04 | T016 | Modelo de dominio de tracking-evidence | Definir evidencia de hito, archivo adjunto y estados review / verified / accepted. | 4 | Nayely Macarena | Done |
-| Sprint 2 | US04 | T017 | Cliente HTTP y store de evidencias | Consumir POST/GET /evidence de Fake API y orquestar la carga del agricultor. | 4 | Nayely Macarena | Done |
-| Sprint 2 | US04 | T018 | Línea de tiempo de hitos y dropzone de fotos | Construir Milestone Timeline y la zona de arrastre JPG/PNG con observaciones. | 5 | Nayely Macarena | Done |
-| Sprint 2 | US04 | T019 | Historial de evidencias enviadas | Mostrar tabla/tablero con contadores, tipo de evidencia y estado de auditoría. | 4 | Nayely Macarena | Done |
-| Sprint 2 | US14 | T020 | Vista de revisión técnica para el comerciante | Implementar Evidence Review con la foto, notas y hito asociado. | 4 | Nayely Macarena | In-Process |
-| Sprint 2 | US14 | T021 | Transición de estados de evidencia | Permitir verified / accepted (y devolución a corrección) vía PUT /evidence/{id}. | 4 | Nayely Macarena | Done |
-| Sprint 2 | US14 | T022 | Bloqueo de revisión en hito ya cerrado | Impedir cambiar una evidencia si el hito ya liberó fondos. | 4 | Nayely Macarena | Done |
-| Sprint 2 | US03 | T023 | Modelo de dominio de escrow-payments | Definir wallet, monto en custodia y tarjeta enmascarada en la capa de dominio. | 4 | Miguel Angel | Done |
-| Sprint 2 | US03 | T024 | Cliente HTTP y store de la bóveda | Consumir GET/POST/PUT /wallets de Fake API y calcular retenido vs liberado. | 5 | Miguel Angel | Done |
-| Sprint 2 | US03 | T025 | Dashboard de saldos Escrow | Maquetar Payment Vault con total retenido y porcentaje liberado. | 5 | Miguel Angel | Done |
-| Sprint 2 | US03 | T026 | Seguimiento de desembolsos por hito | Mostrar contrato activo, parcela y avance de las 4 etapas. | 4 | Miguel Angel | Done |
-| Sprint 2 | US09 | T027 | Recurso de depósito en Fake API | Modelar el alta de wallet con titular, last4, expiración y marca. | 4 | Miguel Angel | Done |
-| Sprint 2 | US09 | T028 | Formulario de vinculación de tarjeta | Construir Add card (número, titular, expiración y CVV de demostración). | 5 | Miguel Angel | Done |
-| Sprint 2 | US09 | T029 | Confirmación de fondos en custodia | Registrar el depósito simulado y dejar el contrato en estado En Custodia. | 4 | Miguel Angel | Done |
-| Sprint 2 | US05 | T030 | Modelo de lecturas y alertas climáticas | Definir métricas (temperatura, humedad, precipitación, viento) y nivel de severidad. | 4 | Alexander Sebastián | Done |
-| Sprint 2 | US05 | T031 | Cliente Open-Meteo y Fake API de alertas | Integrar el forecast por coordenadas de parcela y el recurso /alerts. | 5 | Alexander Sebastián | Done |
-| Sprint 2 | US05 | T032 | Panel de métricas climáticas | Diseñar las tarjetas de Climate Alerts con los KPIs en tiempo real. | 5 | Alexander Sebastián | Done |
-| Sprint 2 | US05 | T033 | Feed de alertas de riesgo agronómico | Mostrar Active Risk Alerts con severidad y descripción del evento. | 4 | Alexander Sebastián | Done |
+| Sprint | User Story ID | Story Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
+| Sprint 2 | US01 | Registro de perfil y verificación de identidad | T001 | Modelo de sesión y perfiles en Shared | Definir entidades de usuario, rol (agricultor/comerciante) y perfil en el kernel shared. | 4 | Mel Andree | Done |
+| Sprint 2 | US01 | Registro de perfil y verificación de identidad | T002 | Cliente HTTP de autenticación hacia Fake API | Conectar login/registro con los recursos users y profiles de json-server (/api/v1). | 4 | Mel Andree | Done |
+| Sprint 2 | US01 | Registro de perfil y verificación de identidad | T003 | Pantallas de login y registro por rol | Construir las vistas Sign in / Register con selector de rol y validación de campos. | 5 | Mel Andree | Done |
+| Sprint 2 | US01 | Registro de perfil y verificación de identidad | T004 | Shell, rutas protegidas e i18n EN/ES | Maquetar sidebar, tarjeta de sesión, selector de idioma y redirección según rol. | 5 | Mel Andree | Done |
+| Sprint 2 | US16 | Registro de perfil corporativo y validación fiscal | T005 | Sección de datos personales del perfil | Mostrar nombre, DNI, teléfono, dirección y correo en User Profile. | 4 | Mel Andree | Done |
+| Sprint 2 | US16 | Registro de perfil corporativo y validación fiscal | T006 | Sección de datos comerciales de la empresa | Mostrar razón social, RUC y rubro para el perfil comerciante. | 4 | Mel Andree | Done |
+| Sprint 2 | US16 | Registro de perfil corporativo y validación fiscal | T007 | Persistencia del perfil en Fake API | Guardar cambios de perfil con PUT al recurso profiles y refrescar la sesión. | 4 | Mel Andree | Done |
+| Sprint 2 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | T008 | Modelo de dominio de agreements-management | Definir acuerdo, código de contrato, montos e hitos Escrow en la capa de dominio. | 4 | Mel Andree | Done |
+| Sprint 2 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | T009 | Infraestructura y store de contratos | Consumir GET/POST/PUT /agreements en Fake API y coordinar listado, borrador y firma. | 5 | Mel Andree | Done |
+| Sprint 2 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | T010 | Vista previa de cláusulas del contrato | Maquetar Contract Signature con partes, cláusulas y plan de desembolsos por hito. | 5 | Mel Andree | Done |
+| Sprint 2 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | T011 | Panel de firma y aceptación de términos | Implementar carga de firma, confirmación de términos y envío de aceptación. | 4 | Mel Andree | Done |
+| Sprint 2 | US06 | Publicación y geolocalización de lote agrícola | T012 | Modelo de dominio de parcel-management | Definir parcela, área, suelo, costo de campaña y medios en la capa de dominio. | 4 | Abigail Nadhim | Done |
+| Sprint 2 | US06 | Publicación y geolocalización de lote agrícola | T013 | Cliente HTTP y store del catálogo de parcelas | Consumir GET/POST/PUT/DELETE /parcels de Fake API y coordinar el catálogo. | 5 | Abigail Nadhim | Done |
+| Sprint 2 | US06 | Publicación y geolocalización de lote agrícola | T014 | Tablero y tarjeta de resumen de parcela | Diseñar My Parcels con imagen, hectáreas, GPS, suelo y costo. | 5 | Abigail Nadhim | Done |
+| Sprint 2 | US06 | Publicación y geolocalización de lote agrícola | T015 | Formulario de alta/edición con GPS y fotos | Implementar Register New Parcel (datos, coordenadas/mapa y carga de fotografías). | 5 | Abigail Nadhim | Done |
+| Sprint 2 | US04 | Registro y carga de evidencias fotográficas por hito | T016 | Modelo de dominio de tracking-evidence | Definir evidencia de hito, archivo adjunto y estados review / verified / accepted. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US04 | Registro y carga de evidencias fotográficas por hito | T017 | Cliente HTTP y store de evidencias | Consumir POST/GET /evidence de Fake API y orquestar la carga del agricultor. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US04 | Registro y carga de evidencias fotográficas por hito | T018 | Línea de tiempo de hitos y dropzone de fotos | Construir Milestone Timeline y la zona de arrastre JPG/PNG con observaciones. | 5 | Nayely Macarena | Done |
+| Sprint 2 | US04 | Registro y carga de evidencias fotográficas por hito | T019 | Historial de evidencias enviadas | Mostrar tabla/tablero con contadores, tipo de evidencia y estado de auditoría. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US14 | Revisión y observación técnica de evidencias de hito | T020 | Vista de revisión técnica para el comerciante | Implementar Evidence Review con la foto, notas y hito asociado. | 4 | Nayely Macarena | In-Process |
+| Sprint 2 | US14 | Revisión y observación técnica de evidencias de hito | T021 | Transición de estados de evidencia | Permitir verified / accepted (y devolución a corrección) vía PUT /evidence/{id}. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US14 | Revisión y observación técnica de evidencias de hito | T022 | Bloqueo de revisión en hito ya cerrado | Impedir cambiar una evidencia si el hito ya liberó fondos. | 4 | Nayely Macarena | Done |
+| Sprint 2 | US03 | Aprobación de hito y orden de liberación de fondos | T023 | Modelo de dominio de escrow-payments | Definir wallet, monto en custodia y tarjeta enmascarada en la capa de dominio. | 4 | Miguel Angel | Done |
+| Sprint 2 | US03 | Aprobación de hito y orden de liberación de fondos | T024 | Cliente HTTP y store de la bóveda | Consumir GET/POST/PUT /wallets de Fake API y calcular retenido vs liberado. | 5 | Miguel Angel | Done |
+| Sprint 2 | US03 | Aprobación de hito y orden de liberación de fondos | T025 | Dashboard de saldos Escrow | Maquetar Payment Vault con total retenido y porcentaje liberado. | 5 | Miguel Angel | Done |
+| Sprint 2 | US03 | Aprobación de hito y orden de liberación de fondos | T026 | Seguimiento de desembolsos por hito | Mostrar contrato activo, parcela y avance de las 4 etapas. | 4 | Miguel Angel | Done |
+| Sprint 2 | US09 | Depósito de fondos iniciales en custodia | T027 | Recurso de depósito en Fake API | Modelar el alta de wallet con titular, last4, expiración y marca. | 4 | Miguel Angel | Done |
+| Sprint 2 | US09 | Depósito de fondos iniciales en custodia | T028 | Formulario de vinculación de tarjeta | Construir Add card (número, titular, expiración y CVV de demostración). | 5 | Miguel Angel | Done |
+| Sprint 2 | US09 | Depósito de fondos iniciales en custodia | T029 | Confirmación de fondos en custodia | Registrar el depósito simulado y dejar el contrato en estado En Custodia. | 4 | Miguel Angel | Done |
+| Sprint 2 | US05 | Recepción de alertas climáticas de riesgo | T030 | Modelo de lecturas y alertas climáticas | Definir métricas (temperatura, humedad, precipitación, viento) y nivel de severidad. | 4 | Alexander Sebastián | Done |
+| Sprint 2 | US05 | Recepción de alertas climáticas de riesgo | T031 | Cliente Open-Meteo y Fake API de alertas | Integrar el forecast por coordenadas de parcela y el recurso /alerts. | 5 | Alexander Sebastián | Done |
+| Sprint 2 | US05 | Recepción de alertas climáticas de riesgo | T032 | Panel de métricas climáticas | Diseñar las tarjetas de Climate Alerts con los KPIs en tiempo real. | 5 | Alexander Sebastián | Done |
+| Sprint 2 | US05 | Recepción de alertas climáticas de riesgo | T033 | Feed de alertas de riesgo agronómico | Mostrar Active Risk Alerts con severidad y descripción del evento. | 4 | Alexander Sebastián | Done |
 
 
 
@@ -3358,7 +3367,7 @@ Los identificadores de tareas son locales a este Sprint. Estados: **To-Do** (pen
 Los commits del Sprint 2 permiten seguir los cambios de la aplicación web y sus servicios de apoyo. Cada registro identifica el repositorio, la rama, el mensaje y la fecha de autor en hora de Lima (UTC-05:00).
 
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository | Branch | Commit Id | Commit Message | Resumen del cambio | Committed on (Date) |
 | :---: | :---: | :---: | :--- | :--- | :---: |
 | allpatek-webapp | develop | [b7e0f33](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/b7e0f33ee390) | chore: configure workspace environments and app shell | Set Angular workspace environments and the shared app shell used by every bounded context. | 2026-10-02 |
 | allpatek-webapp | develop | [9b10d1e](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-webapp/commit/9b10d1e53a52) | feat: add shared kernel with session and profiles | Add session and profile support in the shared kernel so feature modules can resolve the signed-in user. | 2026-10-02 |
@@ -3781,7 +3790,7 @@ El Sprint 3 se centró en los servicios del backend de Allpatek con Java, Spring
 
 La planificación del Sprint 3 delimitó la primera versión de los servicios internos de Allpatek. Las tareas se distribuyeron por contexto de negocio para construir los recursos que respaldan parcelas, acuerdos, evidencias, custodia y clima.
 
-<table>
+<table align="center" style="margin: 0 auto;">
   <tr>
     <th colspan="5">Sprint #</th>
     <th colspan="8">Sprint 3</th>
@@ -3880,6 +3889,8 @@ Las estimaciones de las historias corresponden al Product Backlog; US05 conserva
 
 **Distribución de tareas y esfuerzo estimado**
 
+<div align="center">
+
 | Integrante | Tareas | Estimación total (horas) |
 | :--- | :--- | :---: |
 | Alexander Sebastián | 4 | 18 |
@@ -3888,6 +3899,7 @@ Las estimaciones de las historias corresponden al Product Backlog; US05 conserva
 | Abigail Nadhim | 6 | 27 |
 | Nayely Macarena | 6 | 27 |
 | **Total** | **34** | **151** |
+</div>
 
 Estos valores se calculan a partir de las tareas detalladas a continuación. Las horas corresponden a estimaciones de trabajo; no representan horas efectivamente consumidas ni equivalen a Story Points.
 
@@ -3895,42 +3907,42 @@ Estos valores se calculan a partir de las tareas detalladas a continuación. Las
 
 Los identificadores T001, T002, etc. son locales a este Sprint. Los estados de seguimiento son **To-Do** (pendiente), **In-Process** (en ejecución), **To-Review** (en revisión) y **Done** (finalizada). La tabla conserva el estado documentado del informe y las capturas conservan el estado histórico visible en Trello; el enlace al tablero permite consultar su evolución.
 
-| Sprint | User Story ID | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
-| :---: | :---: | :---: | :--- | :--- | :---: | :--- | :---: |
-| Sprint 3 | US06 | T001 | Value objects y agregado Parcel | Modelar nombre, área, ubicación, suelo, costo, cultivos y media sin tipos primitivos sueltos. | 5 | Abigail Nadhim | Done |
-| Sprint 3 | US06 | T002 | Persistencia JPA del catálogo de parcelas | Mapear entidad, embeddables y repositorio Spring Data sobre la tabla parcels. | 5 | Abigail Nadhim | Done |
-| Sprint 3 | US06 | T003 | Servicios de aplicación de parcelas | Implementar comandos de alta/edición/borrado y query de listado con Result. | 4 | Abigail Nadhim | Done |
-| Sprint 3 | US06 | T004 | API REST /api/v1/parcels | Exponer GET, POST, PUT y DELETE (200, 201, 204, 404, 409). | 5 | Abigail Nadhim | Done |
-| Sprint 3 | US06 | T005 | Documentar el tag parcels en Swagger | Publicar verbos, parámetros y ejemplos de respuesta en springdoc. | 4 | Abigail Nadhim | Done |
-| Sprint 3 | US16 | T006 | Value objects de perfil corporativo | Definir EmailAddress, CompanyDetails y el agregado Profile. | 4 | Mel Andree | Done |
-| Sprint 3 | US16 | T007 | Persistencia JPA de profiles | Implementar entidad, converters y adaptador del repositorio. | 5 | Mel Andree | Done |
-| Sprint 3 | US16 | T008 | API REST de perfiles y kernel HTTP | Exponer GET/PUT /profiles/{id}, /health, CORS e i18n Accept-Language. | 5 | Mel Andree | Done |
-| Sprint 3 | US16 | T009 | OpenAPI / Swagger del kernel | Cablear springdoc y comprobar /v3/api-docs en local. | 4 | Mel Andree | Done |
-| Sprint 3 | US08 | T010 | Agregado Agreement y firmas embebidas | Modelar contrato, ids y banderas farmerSigned / merchantSigned. | 4 | Mel Andree | Done |
-| Sprint 3 | US08 | T011 | Persistencia JPA de agreements | Mapear entidad, assembler y repositorio Spring Data. | 5 | Mel Andree | Done |
-| Sprint 3 | US08 | T012 | API REST /api/v1/agreements | Exponer GET/POST y PUT /{id} para registrar la aceptación de ambas partes. | 5 | Mel Andree | Done |
-| Sprint 3 | US08 | T013 | Documentar el tag agreements en Swagger | Publicar cuerpo del acuerdo y respuestas 200/201. | 4 | Mel Andree | Done |
-| Sprint 3 | US03 | T014 | Agregado Wallet y MoneyCents | Modelar identificador, saldo en céntimos y tarjeta de demostración. | 4 | Miguel Angel | Done |
-| Sprint 3 | US03 | T015 | Persistencia JPA de wallets | Mapear wallet, embeddable de tarjeta y adaptador JPA. | 5 | Miguel Angel | Done |
-| Sprint 3 | US03 | T016 | Consulta y actualización de custodia | Exponer GET/POST /wallets y PUT /{id} con monto retenido y tarjeta enmascarada. | 5 | Miguel Angel | Done |
-| Sprint 3 | US03 | T017 | Liberación de fondos al aprobar hito | Actualizar el estado de custodia al aprobar un hito y registrar el monto de demostración. | 4 | Miguel Angel | Done |
-| Sprint 3 | US03 | T018 | Documentar el tag escrow en Swagger | Publicar alta, consulta de saldo y actualización por id. | 4 | Miguel Angel | Done |
-| Sprint 3 | US09 | T019 | Value object PaymentCard | Modelar titular, last4, expiración y marca, sin guardar el PAN completo. | 4 | Miguel Angel | Done |
-| Sprint 3 | US09 | T020 | Alta de wallet con tarjeta de demostración | Implementar POST /wallets para el depósito inicial simulado. | 4 | Miguel Angel | Done |
-| Sprint 3 | US09 | T021 | Enmascaramiento y validación de tarjeta | Devolver last4/brand en el recurso y rechazar un body incompleto. | 4 | Miguel Angel | Done |
-| Sprint 3 | US04 | T022 | Agregado Evidence y archivo embebido | Modelar hito (1–4), notas, fileName, imagen y estado inicial review. | 4 | Nayely Macarena | Done |
-| Sprint 3 | US04 | T023 | Persistencia JPA de evidencias | Mapear entidad, embeddable de archivo y repositorio Spring Data. | 5 | Nayely Macarena | Done |
-| Sprint 3 | US04 | T024 | API REST POST /api/v1/evidence | Registrar la evidencia fotográfica del agricultor (201, estado review). | 5 | Nayely Macarena | Done |
-| Sprint 3 | US14 | T025 | Transiciones de revisión técnica | Permitir PUT a verified / accepted y conservar el vínculo con la parcela. | 5 | Nayely Macarena | Done |
-| Sprint 3 | US14 | T026 | Rechazo de cambio en hito cerrado | No actualizar una evidencia si el desembolso asociado ya se ejecutó. | 4 | Nayely Macarena | Done |
-| Sprint 3 | US14 | T027 | Documentar el tag tracking en Swagger | Publicar GET/POST de evidencias y PUT por id con los estados de revisión. | 4 | Nayely Macarena | Done |
-| Sprint 3 | US05 | T028 | Modelo de lecturas y avisos climáticos | Definir ClimateReading, ClimateWarning y tonos de severidad (helada, inundación, viento). | 4 | Alexander Sebastián | Done |
-| Sprint 3 | US05 | T029 | Cliente Open-Meteo y ACL de parcelas | Obtener coordenadas vía ParcelsContextFacade y consultar el forecast. | 5 | Alexander Sebastián | Done |
-| Sprint 3 | US05 | T030 | API REST GET /api/v1/alerts | Devolver lecturas y avisos con filtro opcional ownerId. | 5 | Alexander Sebastián | Done |
-| Sprint 3 | US05 | T031 | Documentar el tag alerts en Swagger | Publicar query ownerId y ejemplo de respuesta de lecturas. | 4 | Alexander Sebastián | Done |
-| Sprint 3 | US06 | T032 | Dockerfile y perfil de producción | Contenerizar Spring Boot, puerto 8080 y variables DB_URL / DB_USERNAME / DB_PASSWORD. | 4 | Abigail Nadhim | Done |
-| Sprint 3 | US06 | T033 | MySQL 8.4 en Aiven | Aprovisionar la base, SSL y comprobar tablas parcels, profiles, agreements, wallets, evidence. | 4 | Mel Andree | Done |
-| Sprint 3 | US06 | T034 | Despliegue en Render y verificación | Publicar el Web Service, inyectar env vars y comprobar /health, Swagger y POST de parcelas. | 5 | Mel Andree | Done |
+| Sprint | User Story ID | Story Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :---: | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
+| Sprint 3 | US06 | Publicación y geolocalización de lote agrícola | T001 | Value objects y agregado Parcel | Modelar nombre, área, ubicación, suelo, costo, cultivos y media sin tipos primitivos sueltos. | 5 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | Publicación y geolocalización de lote agrícola | T002 | Persistencia JPA del catálogo de parcelas | Mapear entidad, embeddables y repositorio Spring Data sobre la tabla parcels. | 5 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | Publicación y geolocalización de lote agrícola | T003 | Servicios de aplicación de parcelas | Implementar comandos de alta/edición/borrado y query de listado con Result. | 4 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | Publicación y geolocalización de lote agrícola | T004 | API REST /api/v1/parcels | Exponer GET, POST, PUT y DELETE (200, 201, 204, 404, 409). | 5 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | Publicación y geolocalización de lote agrícola | T005 | Documentar el tag parcels en Swagger | Publicar verbos, parámetros y ejemplos de respuesta en springdoc. | 4 | Abigail Nadhim | Done |
+| Sprint 3 | US16 | Registro de perfil corporativo y validación fiscal | T006 | Value objects de perfil corporativo | Definir EmailAddress, CompanyDetails y el agregado Profile. | 4 | Mel Andree | Done |
+| Sprint 3 | US16 | Registro de perfil corporativo y validación fiscal | T007 | Persistencia JPA de profiles | Implementar entidad, converters y adaptador del repositorio. | 5 | Mel Andree | Done |
+| Sprint 3 | US16 | Registro de perfil corporativo y validación fiscal | T008 | API REST de perfiles y kernel HTTP | Exponer GET/PUT /profiles/{id}, /health, CORS e i18n Accept-Language. | 5 | Mel Andree | Done |
+| Sprint 3 | US16 | Registro de perfil corporativo y validación fiscal | T009 | OpenAPI / Swagger del kernel | Cablear springdoc y comprobar /v3/api-docs en local. | 4 | Mel Andree | Done |
+| Sprint 3 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | T010 | Agregado Agreement y firmas embebidas | Modelar contrato, ids y banderas farmerSigned / merchantSigned. | 4 | Mel Andree | Done |
+| Sprint 3 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | T011 | Persistencia JPA de agreements | Mapear entidad, assembler y repositorio Spring Data. | 5 | Mel Andree | Done |
+| Sprint 3 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | T012 | API REST /api/v1/agreements | Exponer GET/POST y PUT /{id} para registrar la aceptación de ambas partes. | 5 | Mel Andree | Done |
+| Sprint 3 | US08 | Aceptación de propuesta y firma de contrato digital Escrow | T013 | Documentar el tag agreements en Swagger | Publicar cuerpo del acuerdo y respuestas 200/201. | 4 | Mel Andree | Done |
+| Sprint 3 | US03 | Aprobación de hito y orden de liberación de fondos | T014 | Agregado Wallet y MoneyCents | Modelar identificador, saldo en céntimos y tarjeta de demostración. | 4 | Miguel Angel | Done |
+| Sprint 3 | US03 | Aprobación de hito y orden de liberación de fondos | T015 | Persistencia JPA de wallets | Mapear wallet, embeddable de tarjeta y adaptador JPA. | 5 | Miguel Angel | Done |
+| Sprint 3 | US03 | Aprobación de hito y orden de liberación de fondos | T016 | Consulta y actualización de custodia | Exponer GET/POST /wallets y PUT /{id} con monto retenido y tarjeta enmascarada. | 5 | Miguel Angel | Done |
+| Sprint 3 | US03 | Aprobación de hito y orden de liberación de fondos | T017 | Liberación de fondos al aprobar hito | Actualizar el estado de custodia al aprobar un hito y registrar el monto de demostración. | 4 | Miguel Angel | Done |
+| Sprint 3 | US03 | Aprobación de hito y orden de liberación de fondos | T018 | Documentar el tag escrow en Swagger | Publicar alta, consulta de saldo y actualización por id. | 4 | Miguel Angel | Done |
+| Sprint 3 | US09 | Depósito de fondos iniciales en custodia | T019 | Value object PaymentCard | Modelar titular, last4, expiración y marca, sin guardar el PAN completo. | 4 | Miguel Angel | Done |
+| Sprint 3 | US09 | Depósito de fondos iniciales en custodia | T020 | Alta de wallet con tarjeta de demostración | Implementar POST /wallets para el depósito inicial simulado. | 4 | Miguel Angel | Done |
+| Sprint 3 | US09 | Depósito de fondos iniciales en custodia | T021 | Enmascaramiento y validación de tarjeta | Devolver last4/brand en el recurso y rechazar un body incompleto. | 4 | Miguel Angel | Done |
+| Sprint 3 | US04 | Registro y carga de evidencias fotográficas por hito | T022 | Agregado Evidence y archivo embebido | Modelar hito (1–4), notas, fileName, imagen y estado inicial review. | 4 | Nayely Macarena | Done |
+| Sprint 3 | US04 | Registro y carga de evidencias fotográficas por hito | T023 | Persistencia JPA de evidencias | Mapear entidad, embeddable de archivo y repositorio Spring Data. | 5 | Nayely Macarena | Done |
+| Sprint 3 | US04 | Registro y carga de evidencias fotográficas por hito | T024 | API REST POST /api/v1/evidence | Registrar la evidencia fotográfica del agricultor (201, estado review). | 5 | Nayely Macarena | Done |
+| Sprint 3 | US14 | Revisión y observación técnica de evidencias de hito | T025 | Transiciones de revisión técnica | Permitir PUT a verified / accepted y conservar el vínculo con la parcela. | 5 | Nayely Macarena | Done |
+| Sprint 3 | US14 | Revisión y observación técnica de evidencias de hito | T026 | Rechazo de cambio en hito cerrado | No actualizar una evidencia si el desembolso asociado ya se ejecutó. | 4 | Nayely Macarena | Done |
+| Sprint 3 | US14 | Revisión y observación técnica de evidencias de hito | T027 | Documentar el tag tracking en Swagger | Publicar GET/POST de evidencias y PUT por id con los estados de revisión. | 4 | Nayely Macarena | Done |
+| Sprint 3 | US05 | Recepción de alertas climáticas de riesgo | T028 | Modelo de lecturas y avisos climáticos | Definir ClimateReading, ClimateWarning y tonos de severidad (helada, inundación, viento). | 4 | Alexander Sebastián | Done |
+| Sprint 3 | US05 | Recepción de alertas climáticas de riesgo | T029 | Cliente Open-Meteo y ACL de parcelas | Obtener coordenadas vía ParcelsContextFacade y consultar el forecast. | 5 | Alexander Sebastián | Done |
+| Sprint 3 | US05 | Recepción de alertas climáticas de riesgo | T030 | API REST GET /api/v1/alerts | Devolver lecturas y avisos con filtro opcional ownerId. | 5 | Alexander Sebastián | Done |
+| Sprint 3 | US05 | Recepción de alertas climáticas de riesgo | T031 | Documentar el tag alerts en Swagger | Publicar query ownerId y ejemplo de respuesta de lecturas. | 4 | Alexander Sebastián | Done |
+| Sprint 3 | US06 | Publicación y geolocalización de lote agrícola | T032 | Dockerfile y perfil de producción | Contenerizar Spring Boot, puerto 8080 y variables DB_URL / DB_USERNAME / DB_PASSWORD. | 4 | Abigail Nadhim | Done |
+| Sprint 3 | US06 | Publicación y geolocalización de lote agrícola | T033 | MySQL 8.4 en Aiven | Aprovisionar la base, SSL y comprobar tablas parcels, profiles, agreements, wallets, evidence. | 4 | Mel Andree | Done |
+| Sprint 3 | US06 | Publicación y geolocalización de lote agrícola | T034 | Despliegue en Render y verificación | Publicar el Web Service, inyectar env vars y comprobar /health, Swagger y POST de parcelas. | 5 | Mel Andree | Done |
 
 
 
@@ -3940,7 +3952,7 @@ Los commits del Sprint 3 registran la construcción de los contextos del backend
 
 En el Sprint 3 se implementó la primera versión de los Web Services en allpatek-platform (Java / Spring Boot). Cada bounded context del Sprint Backlog 3 tiene su rama feature/*; abajo se listan los commits de implementación de ese repositorio.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository | Branch | Commit Id | Commit Message | Resumen del cambio | Committed on (Date) |
 | :---: | :---: | :---: | :--- | :--- | :---: |
 | allpatek-platform | feature/shared | [aa7aa48](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/aa7aa489bdea) | feat: UpdateProfileCommand | UpdateProfileCommand. | 2026-10-28 |
 | allpatek-platform | feature/shared | [74eb16a](https://github.com/upc-pre-202620-1asi0729-7753-Terranova/allpatek-platform/commit/74eb16a419e7) | feat: GetAllProfilesQuery | GetAllProfilesQuery. | 2026-10-29 |
@@ -4286,7 +4298,7 @@ El Sprint 4 incorpora la identidad y el acceso autenticado a los servicios de Al
 
 La planificación del Sprint 4 organiza la incorporación de usuarios, roles y autenticación, junto con la conexión de la aplicación al backend publicado. El objetivo es que los módulos trabajen con la identidad de la cuenta que inicia la sesión.
 
-<table>
+<table align="center" style="margin: 0 auto;">
   <tr>
     <th colspan="5">Sprint #</th>
     <th colspan="8">Sprint 4</th>
@@ -4396,7 +4408,7 @@ El backlog del Sprint 4 reúne las tareas de identidad, autenticación JWT y per
 | **Sprint 4** | **US03** | Aprobación de hito y orden de liberación de fondos | **T011** | Acreditar fondos al liberar un hito | Crear wallets automáticamente y acreditar fondos al liberar la evidencia; mantener las consultas de custodia sobre la wallet del usuario. | 6 | Egocheaga Suyo, Miguel Angel | Done |
 | **Sprint 4** | **US04** | Registro y carga de evidencias fotográficas por hito | **T012** | Verificar y liberar evidencias de hito | Verificar y liberar evidencias en tracking-evidence, y enviar la evidencia del hito con el agricultor autenticado desde la Web App. | 6 | Vera Solsol, Nayely Macarena | Done |
 | **Sprint 4** | **US05** | Recepción de alertas climáticas de riesgo | **T013** | Emitir alertas con parcelas por ACL | Resolver las parcelas mediante ACL para las consultas climáticas y cargar las alertas desde el API de la plataforma en la Web App. | 5 | Atauje Barreto, Alexander Sebastián | Done |
-| **Sprint 4** | **US06** | Publicación y geolocalización de lote agrícola | **T014** | Conectar la Web App al API publicado | Apuntar la Web App al API publicado en Render, permitir el origen de Netlify en CORS y dejar Swagger solo con el servidor de producción. | 4 | Vera Solsol, Nayely Macarena | Done |
+| **Sprint 4** | **US06** | Publicación y geolocalización de lote agrícola | **T014** | Conectar la Web App al API publicado | Apuntar la Web App a la API publicada en Proyecta, permitir el origen de Netlify en CORS y dejar Swagger con el servidor de producción. | 4 | Vera Solsol, Nayely Macarena | Done |
 | **Sprint 4** | **US06** | Publicación y geolocalización de lote agrícola | **T015** | Pulir la interfaz de parcelas y navegación | Agregar estados de hover y foco en el sidebar, las tarjetas, el buscador, el formulario y la galería de parcelas, sin cambiar el diseño del Figma. | 4 | Raymundo Villarroel, Abigail Nadhim | Done |
 | **Sprint 4** | **US06** | Publicación y geolocalización de lote agrícola | **T016** | Integrar las ramas del Sprint 4 en develop | Integrar en develop las ramas feature/iam-and-bounded-contexts, feature/implements-reponse y las de CORS, Swagger y conexión al API publicado. | 4 | Orellana Rodríguez, Mel Andree | Done |
 
@@ -4404,7 +4416,7 @@ El backlog del Sprint 4 reúne las tareas de identidad, autenticación JWT y per
 
 Los commits del Sprint 4 registran la incorporación de identidad, autenticación JWT y perfiles en el backend y su consumo desde `allpatek-webapp`. Las ramas de implementación reúnen los cambios de parcelas, acuerdos, custodia, evidencias y alertas asociados al usuario autenticado.
 
-| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+| Repository | Branch | Commit Id | Commit Message | Resumen del cambio | Committed on (Date) |
 | :---: | :---: | :---: | :--- | :--- | :---: |
 | allpatek-platform | feature/iam-and-bounded-contexts | 859429a | refactor(profiles): extract the Profile bounded context from shared | Extract the Profile bounded context from shared. | 2026-11-25 |
 | allpatek-platform | feature/iam-and-bounded-contexts | c38c933 | feat(profiles): add profile creation, domain events and context facade | Add profile creation, domain events and context facade. | 2026-11-25 |
@@ -4418,7 +4430,7 @@ Los commits del Sprint 4 registran la incorporación de identidad, autenticació
 | allpatek-platform | feature/iam-and-bounded-contexts | c5c7a11 | feat(parcels): move the parcels ACL and extend the parcel API | Move the parcels ACL and extend the parcel API. | 2026-11-25 |
 | allpatek-platform | feature/iam-and-bounded-contexts | 57158a4 | feat(alerts): resolve parcels through ACL for climate queries | Resolve parcels through ACL for climate queries. | 2026-11-25 |
 | allpatek-platform | feature/iam-and-bounded-contexts | 96fb88d | docs(openapi): document JWT security and the new bounded contexts | Document JWT security and the new bounded contexts. | 2026-11-25 |
-| allpatek-platform | develop | d84f28b | Merge branch 'feature/iam-and-bounded-contexts' into develop | Merge branch 'feature/iam-and-bounded-contexts' into develop. | 2026-11-25 |
+| allpatek-platform | develop | d84f28b | Merge brranch 'feature/iam-and-bounded-contexts' into develop | Merge branch 'feature/iam-and-bounded-contexts' into develop. | 2026-11-25 |
 | allpatek-platform | feature/allow-netlify-cors | 055932d | feat: allow the Netlify webapp origin in CORS | Allow the Netlify webapp origin in CORS. | 2026-11-25 |
 | allpatek-platform | develop | 357be19 | Merge branch 'feature/allow-netlify-cors' into develop | Merge branch 'feature/allow-netlify-cors' into develop. | 2026-11-25 |
 | allpatek-platform | feature/allow-netlify-cors | b951d23 | fix(openapi): default Swagger server to the current host | Default Swagger server to the current host. | 2026-11-25 |
@@ -4619,7 +4631,7 @@ El trabajo del Sprint 4 conectó los cambios de identidad y de los contextos del
 
 
 <p align="center">
-  <a href="assets/chapter-05/insight03.png">
+  <a href="assets/chapter-05/insights-04-tb2-platform.png">
     <img src="assets/chapter-05/insights-04-tb2-platform.png" alt="GitHub Contributors de allpatek-platform: contribuciones de los cinco integrantes hasta noviembre" width="900" />
   </a>
 </p>
@@ -4742,7 +4754,7 @@ Los dos enlaces proporcionados apuntan al mismo video del agricultor; el enlace 
   <tbody>
     <tr>
       <td align="center"><b>Título</b></td>
-      <td align="center"><b>Entrevista 3: Rosa Flores</b></td>
+      <td align="center"><b>Entrevista 1: Rosa Flores</b></td>
     </tr>
     <tr>
       <td align="center">Segmento</td>
@@ -5201,7 +5213,7 @@ Mantener el acceso con cuenta propia. No volver al perfil de muestra.
 
 ## 5.4. Video About-the-Product
 
-El video presenta el recorrido de Allpatek por el catálogo de parcelas, la información climática, las aceptaciones del acuerdo y la bóveda de pagos. Los movimientos de custodia corresponden a una demostración; el producto no realiza pagos bancarios reales ni gestiona envíos.
+El video presenta el recorrido de Allpatek por el catálogo de parcelas, la información climática, las aceptaciones del acuerdo y la bóveda de pagos. La versión enlazada dura 4:03 tanto en YouTube como en Microsoft Stream. Los movimientos de custodia corresponden a una demostración; el producto no realiza pagos bancarios reales ni gestiona envíos.
 
 
 <div align="center">
@@ -5247,9 +5259,9 @@ El trabajo de los cinco integrantes se organizó a lo largo de cuatro sprints, c
 - Dar seguimiento a los criterios de éxito del modelo —contratos formalizados, renovación, tiempo de contratación y ahorro— durante la operación con usuarios. Utilizar las observaciones y los resultados medidos para actualizar las prioridades del Product Backlog.
 
 
-# Video About-the-Team
+## Video About-the-Team
 
-El video reúne la experiencia de trabajo de TerraNova en Allpatek, las responsabilidades de sus integrantes y la coordinación del desarrollo web, la arquitectura de dominio y los flujos con n8n.
+El video reúne la experiencia de trabajo de TerraNova en Allpatek, las responsabilidades de sus integrantes y la coordinación del desarrollo web, la arquitectura de dominio y los flujos con n8n. La versión enlazada en el informe dura 10:05. La [versión incrustada en la landing](https://www.youtube.com/watch?v=xTczyWsnCy0) dura 10:06.
 
 <div align="center">
     
@@ -5287,6 +5299,8 @@ Tambet, H., & Stopnitzky, Y. (2021). Climate adaptation and conservation agricul
 
 Los anexos reúnen los recursos de consulta del proyecto: repositorios, productos publicados, tableros, artefactos de diseño, grabaciones y cuentas de prueba.
 
+<div style="page-break-after: always;"></div>
+
 ## Anexo A. Registros de Participación del Equipo (Participant Performance Report)
 
 Los identificadores de los reportes de participación de TerraNova se organizan por entrega para facilitar su consulta junto con la documentación del proyecto.
@@ -5303,6 +5317,8 @@ Los identificadores de los reportes de participación de TerraNova se organizan 
 </div>
 
 ---
+
+<div style="page-break-after: always;"></div>
 
 ## Anexo B. Repositorios de Código Fuente y Control de Versiones
 
@@ -5321,6 +5337,8 @@ Los repositorios de Allpatek reúnen el informe, la landing page, la aplicación
 </div>
 
 ---
+
+<div style="page-break-after: always;"></div>
 
 ## Anexo C. Enlaces de Despliegue en Entornos de Operación (Cloud Deployments)
 
@@ -5342,6 +5360,8 @@ Los enlaces de despliegue permiten acceder a la landing page, la aplicación web
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 ## Anexo D. Gestión del Proyecto y Product Backlog (Trello)
 
 Los tableros de Trello reúnen el Product Backlog y el seguimiento de los cuatro sprints. Permiten consultar las historias y las tareas organizadas durante el desarrollo de Allpatek.
@@ -5358,6 +5378,8 @@ Los tableros de Trello reúnen el Product Backlog y el seguimiento de los cuatro
 </div>
 
 ---
+
+<div style="page-break-after: always;"></div>
 
 ## Anexo E. Artefactos de Descubrimiento y Diseño (Miro y Figma)
 
@@ -5380,6 +5402,8 @@ Referencias dentro del informe: [Lean UX Canvas](#1224-lean-ux-canvas), [Big Pic
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 ## Anexo F. Videos de Entrevistas (Needfinding)
 
 Las grabaciones documentan las entrevistas iniciales con agricultores y comerciantes y permiten consultar las experiencias que sustentan el conocimiento de ambos segmentos.
@@ -5398,6 +5422,8 @@ Las grabaciones documentan las entrevistas iniciales con agricultores y comercia
 
 ---
 
+<div style="page-break-after: always;"></div>
+
 ## Anexo G. Videos de Prototipos y Evidencias de Sprint
 
 Las demostraciones permiten recorrer los prototipos de escritorio y móvil y consultar la evidencia audiovisual de ejecución del Sprint 1.
@@ -5413,6 +5439,8 @@ Las demostraciones permiten recorrer los prototipos de escritorio y móvil y con
 </div>
 
 ---
+
+<div style="page-break-after: always;"></div>
 
 ## Anexo H. Videos de Validación, Producto y Equipo
 
@@ -5431,6 +5459,8 @@ Las grabaciones reúnen las sesiones de validación y las presentaciones de Allp
 </div>
 
 ---
+
+<div style="page-break-after: always;"></div>
 
 ## Anexo I. Usuarios de Prueba
 
