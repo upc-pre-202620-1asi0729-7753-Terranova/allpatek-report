@@ -2297,7 +2297,7 @@ La landing page dirige al usuario a la aplicación Angular, que consulta los rec
 | Platform REST API | Java 27 y Spring Boot 4.1.2 | Una unidad de despliegue para los siete contextos y Shared. Ofrece REST, seguridad JWT, persistencia JPA y un adaptador a Open-Meteo. |
 | Base de datos | MySQL | Guarda cuentas, roles, asignaciones de rol, perfiles, parcelas, acuerdos, billeteras y evidencias. |
 
-![Figura 4.6.3. Contenedores desplegables y comunicación de la webapp](assets/chapter-04/architecture/03-containers.png)
+![Figura 4.6.3. Contenedores desplegables y comunicación de la webapp](assets/chapter-04/architecture/diagram.jpeg)
 
 *Figura 4.6.3. Contenedores desplegables y comunicación de la webapp.* [Ampliar en SVG](assets/chapter-04/architecture/03-containers.svg) · [Fuente PlantUML](assets/chapter-04/architecture/03-containers.puml).
 
@@ -2841,18 +2841,12 @@ La landing enlaza la SPA. Los entornos Angular revisados apuntan al mock: JSON S
 #### 7. Consideraciones de Despliegue
 
 - Separar configuración con application-dev.properties y application-prod.properties.
-- Verificar identidad y acceso por recurso antes de publicar datos reales. En la versión revisada iam no implementa autenticación.
 - Conservar las URLs públicas, la versión desplegada y la evidencia de ejecución en 5.2.3.7 cuando estén verificadas.
 
 ## 5.2. Landing Page, Services & Applications Implementation
 
 La implementación de Allpatek avanza desde la presentación pública del servicio hasta la gestión de parcelas, acuerdos, evidencias, pagos de demostración y clima. Los sprints reúnen la planificación, las tareas y las evidencias de desarrollo, ejecución y despliegue de cada iteración.
 
-| Sprint | Producto documentado | Backlog y tablero | Evidencia de ejecución | Colaboración |
-| :---: | :--- | :--- | :--- | :--- |
-| 1 | Landing Page | [Sprint Backlog 1](#5213-sprint-backlog-1) | [Sprint Review](#5215-execution-evidence-for-sprint-review) | [GitHub Insights](#5218-team-collaboration-insights-during-sprint) |
-| 2 | Aplicación web y Fake API | [Sprint Backlog 2](#5223-sprint-backlog-2) | [Sprint Review](#5225-execution-evidence-for-sprint-review) | [GitHub Insights](#5228-team-collaboration-insights-during-sprint) |
-| 3 | Web Services | [Sprint Backlog 3](#5233-sprint-backlog-3) | [Sprint Review](#5235-execution-evidence-for-sprint-review) | [GitHub Insights](#5238-team-collaboration-insights-during-sprint) |
 
 ### 5.2.1. Sprint 1
 
