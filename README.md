@@ -639,27 +639,21 @@ La propuesta parte de supuestos sobre cómo agricultores y comerciantes contrata
 
 **Supuestos de negocio**
 
-1. Creemos que existen comerciantes urbanos dispuestos a financiar anticipadamente una temporada agrícola a cambio de costos directos de producción, transparencia y trazabilidad.
-
-2. Creemos que las familias agricultoras de valles como el Mantaro aceptarán pasar de la venta tradicional a intermediarios a un modelo de remuneración por labores agrícolas realizadas durante la temporada (Otsuka et al., 2016).
-
-3. Creemos que un modelo de comisión por servicio aplicado a cada contrato será aceptable tanto para agricultores como para comerciantes urbanos.
-
-4. Creemos que la comercialización a costos directos permitirá ofrecer al comerciante un ahorro de al menos el 25 % respecto al precio minorista, sin reducir la remuneración acordada con el agricultor.
-
-5. Creemos que es técnicamente viable desarrollar una plataforma que integre contratación digital, automatización mediante n8n, notificaciones y mecanismos de seguimiento de pagos dentro del alcance del proyecto.
+1.  Creemos que existen comerciantes urbanos y propietarios de negocios gastronómicos dispuestos a financiar anticipadamente una temporada agrícola bajo custodia Escrow a cambio de costos directos de producción, transparencia y trazabilidad.
+   
+2.  Creemos que las familias agricultoras del valle del Mantaro aceptarán migrar de la venta tradicional a intermediarios hacia un modelo de contratación por campaña agrícola con remuneración escalonada por labores y hitos cumplidos.
+   
+3.  Creemos que un esquema de comisión por servicio aplicado a cada contrato formalizado será aceptable tanto para agricultores como para comerciantes urbanos sin desincentivar la contratación.
+   
+4.  Creemos que la contratación directa permitirá ofrecer al comerciante un ahorro mínimo del 25 % respecto al mercado mayorista tradicional, garantizando al mismo tiempo una remuneración justa para el agricultor.
 
 **Supuestos sobre los resultados de negocio**
 
-1. Creemos que la plataforma logrará formalizar al menos 150 contratos agrícolas durante sus primeros ocho meses de operación.
-
-2. Creemos que más del 60 % de los usuarios que hayan contratado una temporada renovará sus acuerdos en temporadas consecutivas.
-
-3. Creemos que la automatización de contratos reducirá el tiempo de formalización administrativa a menos de cinco minutos por transacción.
-
-4. Creemos que los ingresos obtenidos mediante las comisiones por servicio permitirán alcanzar el punto de equilibrio operativo durante el primer año.
-
-5. Creemos que el cumplimiento de los contratos, la transparencia de los pagos y las calificaciones de los usuarios fortalecerán la confianza y favorecerán la incorporación de nuevos agricultores y comerciantes.
+1.  Creemos que la plataforma web logrará formalizar al menos 150 contratos agrícolas durante sus primeros ocho meses de operación.
+   
+2.  Creemos que más del 60 % de los usuarios que contraten una temporada renovarán sus acuerdos en campañas consecutivas.
+   
+3.  Creemos que el 100 % de los hitos agrícolas validados culminarán con la liberación puntual del pago acordado sin disputas escaladas, permitiendo alcanzar el equilibrio operativo durante el primer año.
 
 **Supuestos sobre los usuarios**
 
@@ -685,71 +679,42 @@ La propuesta parte de supuestos sobre cómo agricultores y comerciantes contrata
 
 5. Creemos que ambos segmentos requieren contratos claros, transparencia en los pagos y mecanismos que permitan verificar el cumplimiento de los acuerdos agrícolas.
 
-**Supuestos sobre las funcionalidades**
+**Supuestos sobre las Soluciones**
 
-1. Creemos que un catálogo digital de parcelas que incluya ubicación, tipo de cultivo, duración de la temporada y desglose de costos permitirá al comerciante comparar alternativas y seleccionar una parcela de manera autónoma.
-
-2. Creemos que un módulo de contratación digital que integre mecanismos de pago y custodia Escrow incrementará la confianza de los comerciantes y favorecerá la conversión de reservas frente a la negociación informal.
-
-3. Creemos que la generación y el envío automatizado de contratos en PDF mediante n8n, después de la confirmación del pago correspondiente, reducirán la necesidad de redactar documentos manualmente.
-
-4. Creemos que las notificaciones automatizadas sobre los hitos agrícolas, como la preparación del terreno, la siembra, el riego y la fecha estimada de cosecha, reducirán en al menos un 50 % las consultas directas de los comerciantes hacia los agricultores.
-
-5. Creemos que un panel móvil ligero, compatible con dispositivos Android de gama baja y optimizado para conectividad limitada, facilitará la adopción de la plataforma y el registro de evidencias agrícolas sin requerir procesos extensos de capacitación (Fan & Salas Garcia, 2018).
-
-6. Creemos que un sistema bidireccional de reputación y calificaciones fortalecerá la confianza entre agricultores y comerciantes, favoreciendo la renovación de contratos entre temporadas.
-
-7. Creemos que un calendario de pagos visible desde la formalización del contrato, acompañado de un mecanismo de custodia Escrow y liberación de fondos por hitos validados, proporcionará al agricultor mayor previsibilidad sobre sus ingresos.
-
-8. Creemos que un registro digital de trazabilidad por temporada, que incluya la parcela, el agricultor responsable, los hitos agrícolas y la fecha de cosecha, permitirá al comerciante verificar el origen de los productos contratados.
-
-9. Creemos que un sistema de alertas climáticas basado en información meteorológica permitirá a los agricultores identificar condiciones adversas y tomar decisiones preventivas durante la temporada agrícola.
-
-10. Creemos que un mecanismo de presentación, revisión y validación de evidencias agrícolas incrementará la confianza de los comerciantes y facilitará la autorización de desembolsos asociados al cumplimiento de los hitos contractuales.
+1.  Creemos que un catálogo web de parcelas con ubicación, tipo de cultivo, cronograma de temporada y desglose de costos permitirá al comerciante comparar alternativas y reservar una parcela de forma autónoma.
+   
+2.  Creemos que un módulo web de contratación con custodia de fondos (Escrow) y liberación escalonada por hitos validados incrementará la confianza del comerciante para comprometer capital anticipado.
+   
+3.  Creemos que la generación y envío automatizado de contratos en PDF tras la confirmación del depósito eliminará la carga administrativa manual y formalizará el acuerdo de manera inmediata.
+   
+4.  Creemos que una interfaz web responsiva y ligera para el registro de evidencias fotográficas por hito facilitará que el agricultor reporte avances desde navegadores móviles de gama baja sin requerir capacitación compleja.
+   
+5.  Creemos que el seguimiento web de hitos agrícolas, las alertas climáticas preventivas y un sistema bidireccional de reputación reducirán las consultas informales y fomentarán la renovación de contratos entre temporadas.
 
 #### 1.2.2.3. Lean UX Hypothesis Statements
 
 Las hipótesis relacionan las funciones propuestas para Allpatek con los beneficios que se espera obtener para agricultores y comerciantes. Cada enunciado plantea un resultado que debe contrastarse durante la validación del producto.
 
-**Hipótesis 1: Catálogo de parcelas y temporadas**
+**Hipótesis 1: Catálogo web de parcelas y transparencia de costos (Segmento Comerciante Urbano)**
 
-Creemos que lograremos un incremento del 25 % en la tasa de conversión de visitantes a reservas de parcelas si los comerciantes urbanos pueden acceder a información transparente y comparable sobre la ubicación de las parcelas, los tipos de cultivo, la duración de las temporadas y los costos de producción, mediante un catálogo digital que facilite la búsqueda y evaluación de las alternativas disponibles.
+Creemos que lograremos generar un ahorro promedio de al menos el 25 % en los costos de abastecimiento respecto al mercado mayorista tradicional si los comerciantes urbanos y propietarios de negocios gastronómicos logran comparar alternativas de producción y fijar sus presupuestos de compra desde el inicio de la campaña con un catálogo web de parcelas que detalle ubicación, tipo de cultivo, cronograma de temporada y desglose de costos directos.
 
-**Hipótesis 2: Contratación digital y pagos por temporada**
+**Hipótesis 2: Contratación digital y custodia Escrow por temporada (Ambos Segmentos)**
 
-Creemos que lograremos formalizar al menos 150 contratos agrícolas durante los primeros ocho meses de operación si los comerciantes urbanos y los agricultores familiares disponen de un mecanismo digital para establecer acuerdos comerciales, formalizar la contratación de parcelas y gestionar los pagos correspondientes a cada temporada mediante un sistema de custodia Escrow.
+Creemos que lograremos formalizar al menos 150 contratos agrícolas durante los primeros ocho meses de operación si tanto los comerciantes urbanos como las familias agricultoras del valle del Mantaro logran establecer acuerdos comerciales seguros, transparentes y sin fricción administrativa con un módulo web de contratación digital respaldado por custodia de fondos Escrow y generación automatizada de contratos en PDF mediante n8n.
 
-**Hipótesis 3: Generación automatizada de contratos mediante n8n**
+**Hipótesis 3:Validación web de evidencias y liberación de pagos por hitos (Segmento Productor Agrícola)**
 
-Creemos que lograremos reducir el tiempo de formalización administrativa a menos de cinco minutos por transacción si los agricultores familiares y los comerciantes urbanos pueden recibir sus contratos digitales en formato PDF sin necesidad de realizar trámites manuales, mediante un flujo de automatización con n8n encargado de generar y enviar los documentos una vez confirmado el pago correspondiente.
+Creemos que lograremos que el 100 % de los hitos agrícolas validados culminen con la liberación puntual del pago acordado sin disputas escaladas si las familias agricultoras logran planificar sus labores y obtener liquidez escalonada durante toda la campaña con una interfaz web responsiva y ligera para el registro de evidencias fotográficas por hito vinculada al calendario de desembolsos Escrow.
 
-**Hipótesis 4: Notificaciones de progreso agrícola**
+**Hipótesis 4: Trazabilidad agrícola y notificaciones automatizadas de avance (Segmento Comerciante Urbano)**
 
-Creemos que lograremos reducir en al menos un 50 % las consultas directas de los comerciantes hacia los agricultores si los comerciantes urbanos reciben información oportuna sobre el avance de la siembra, el desarrollo del cultivo, los hitos agrícolas y la fecha estimada de cosecha, mediante un sistema de notificaciones automatizadas por correo electrónico y WhatsApp.
+Creemos que lograremos alcanzar una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas si los comerciantes urbanos logran auditar el origen y progreso real de sus cultivos sin depender de consultas constantes ni visitas al campo con un registro web de trazabilidad por campaña complementado con notificaciones automatizadas de hitos por correo electrónico.
 
-**Hipótesis 5: Panel móvil accesible para agricultores**
+**Hipótesis 5: Alertas climáticas preventivas y reputación bidireccional (Ambos Segmentos)**
 
-Creemos que lograremos una tasa semanal de registro de avances agrícolas superior al 70 % si los agricultores familiares con conocimientos digitales limitados y conectividad intermitente disponen de una interfaz sencilla, adaptable a dispositivos Android de gama baja y optimizada para el consumo reducido de datos, mediante un panel que facilite el registro de hitos y evidencias del trabajo agrícola.
+Creemos que lograremos sostener una tasa de renovación superior al 60 % entre campañas consecutivas si los agricultores familiares y comerciantes urbanos logran mitigar pérdidas operativas y seleccionar contrapartes confiables con un panel web de alertas climáticas preventivas por parcela y un sistema bidireccional de reputación y calificaciones.
 
-**Hipótesis 6: Sistema bidireccional de reputación y calificaciones**
-
-Creemos que lograremos una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas si los comerciantes urbanos y los agricultores familiares pueden consultar el historial de cumplimiento y las experiencias de otros usuarios antes de establecer nuevos acuerdos, mediante un sistema bidireccional de reputación y calificaciones que fortalezca la confianza entre ambas partes.
-
-**Hipótesis 7: Previsibilidad de ingresos mediante pagos por hitos**
-
-Creemos que lograremos que el 100 % de los agricultores que cumplan las labores pactadas reciban la remuneración acordada si disponen de un calendario de pagos transparente desde la formalización del contrato, mediante un sistema de custodia Escrow que contemple la liberación progresiva de fondos conforme se presenten y aprueben las evidencias correspondientes a cada hito agrícola.
-
-**Hipótesis 8: Transparencia de costos y ahorro para comerciantes**
-
-Creemos que lograremos un ahorro de al menos el 25 % para los comerciantes urbanos respecto al precio minorista de productos agrícolas equivalentes si pueden conocer anticipadamente el desglose de los costos directos de producción y las condiciones económicas de cada temporada, mediante una herramienta de comparación de costos integrada al catálogo de parcelas.
-
-**Hipótesis 9: Registro de trazabilidad del origen agrícola**
-
-Creemos que lograremos disponer de registros completos de trazabilidad en al menos el 80 % de las temporadas agrícolas finalizadas si los comerciantes urbanos pueden consultar información verificable sobre el origen y desarrollo de los productos contratados, mediante un registro digital que integre los datos de la parcela, el agricultor responsable, las evidencias de los hitos agrícolas y la fecha de cosecha.
-
-**Hipótesis 10: Alertas climáticas para la prevención de riesgos agrícolas**
-
-Creemos que lograremos una tasa de renovación de contratos superior al 60 % entre temporadas consecutivas si los agricultores familiares pueden identificar condiciones climáticas adversas y tomar decisiones preventivas durante la temporada agrícola, mediante un sistema de alertas climáticas basado en información meteorológica de sus parcelas.
 
 #### 1.2.2.4. Lean UX Canvas
 
