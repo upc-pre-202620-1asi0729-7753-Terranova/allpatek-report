@@ -720,17 +720,17 @@ Creemos que lograremos sostener una tasa de renovación superior al 60 % entre c
 
 El Lean UX Canvas reúne los problemas, los resultados esperados, los usuarios, los beneficios y las ideas de solución de Allpatek. También recoge la hipótesis principal y el experimento mínimo con el que se propone evaluar las incertidumbres del modelo.
 
-*Lean UX Canvas*
+*Lean UX Canvas V3*
 
 <p align="center">
   <a href="assets/chapter-01/lean-ux-canvas1.png">
-    <img src="assets/chapter-01/lean-ux-canvas1.png" alt="Lean UX Canvas de Allpatek" width="800">
+    <img src="assets/chapter-02/lean-ux-v3.png" alt="Lean UX Canvas de Allpatek" width="800">
   </a><br>
   <i>Nota. Elaboración propia.</i>
 </p>
 
 
-<p align="center"> Enlace público del Lean UX Canvas: (<a href="https://miro.com/app/board/uXjVHInt5w4=/">Lean UX (Miro)</a>) </p>
+<p align="center"> Enlace público del Lean UX Canvas: (<a href="https://www.figma.com/board/FPRhgrl9mn2DOpaTM256hh/Lean-Product-Canvas--v3---Community-?node-id=0-1&t=fbim1X9XcJmB525z-1">Lean UX v3 (Figma)</a>) </p>
 
 
 ## 1.3. Segmentos objetivo
